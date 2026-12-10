@@ -1,0 +1,6 @@
+name = "ltlaw"
+version = "0.1.0"
+defaultTargets = ["LtLaw"]
+
+[[lean_lib]]
+name = "LtLaw"

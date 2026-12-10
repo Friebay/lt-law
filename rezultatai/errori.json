@@ -1,0 +1,112 @@
+[
+ {
+  "id": "LT-001",
+  "kategorija": "dalisAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "CK",
+  "cituojantis_straipsnis": "2.55",
+  "cituojamas_aktas": "CK",
+  "cituojamas_straipsnis": "2.44",
+  "cituojama_dalis": "3",
+  "cituojami_punktai": [],
+  "citatos_data": "20261209",
+  "citata": "Filialo dokumentuose, nurodytuose šio kodekso 2.44 straipsnyje, turi būti pateikiama analogiška informacija ir apie juridinį asmenį, išskyrus informaciją, nurodytą šio kodekso 2.44 straipsnio 3 dalyje, jei filialo steigėjas yra užsienio juridinis asmuo ar kita organizacija.",
+  "tikslas_panaikintas": "20120414",
+  "panaikinantis_istatymas": [
+   "XI-1953",
+   "2012-03-29"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "lean_teoremas": "ck_art_2_55_i_ck_2_44_abrogato",
+  "resolver_rezultatas": "ok_current"
+ },
+ {
+  "id": "LT-002",
+  "kategorija": "dalisAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "CK",
+  "cituojantis_straipsnis": "2.58",
+  "cituojamas_aktas": "CK",
+  "cituojamas_straipsnis": "2.44",
+  "cituojama_dalis": "3",
+  "cituojami_punktai": [],
+  "citatos_data": "20261209",
+  "citata": "Atstovybės dokumentuose, nurodytuose šio kodekso 2.44 straipsnyje, turi būti pateikiama tokia pat informacija ir apie juridinį asmenį, išskyrus informaciją, nurodytą šio kodekso 2.44 straipsnio 3 dalyje, jei atstovybės steigėjas yra užsienio juridinis asmuo ar kita organizacija.",
+  "tikslas_panaikintas": "20120414",
+  "panaikinantis_istatymas": [
+   "XI-1953",
+   "2012-03-29"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "lean_teoremas": "ck_art_2_58_i_ck_2_44_abrogato",
+  "resolver_rezultatas": "ok_current"
+ },
+ {
+  "id": "LT-003",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "CK",
+  "cituojantis_straipsnis": "3.38",
+  "cituojamas_aktas": "CK",
+  "cituojamas_straipsnis": "3.21",
+  "cituojama_dalis": "3",
+  "cituojami_punktai": [],
+  "citatos_data": "20261209",
+  "citata": "Reikalauti pripažinti santuoką negaliojančia šio kodekso 3.21 straipsnio 3 dalyje numatytu pagrindu turi teisę sutuoktinis, kuriam iki santuokos sudarymo nebuvo praneštas ligos faktas.",
+  "tikslas_panaikintas": "20170101",
+  "panaikinantis_istatymas": [
+   "XII-2112",
+   "2015-12-03"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.8A39C83848CB",
+  "lean_teoremas": "ck_art_3_38_i_ck_3_21_abrogato",
+  "resolver_rezultatas": "broken_provision_repealed_placeholder"
+ },
+ {
+  "id": "LT-004",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "BK",
+  "cituojantis_straipsnis": "81",
+  "cituojamas_aktas": "BK",
+  "cituojamas_straipsnis": "94",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "20260703",
+  "citata": "Šio kodekso 90–94 straipsnių nuostatos, taip pat 82 straipsnio 1 dalies 1, 2, 3 ir 5 punktuose numatytos auklėjamojo poveikio priemonės gali būti taikomos asmeniui, kuriam nusikalstamos veikos padarymo metu buvo suėję aštuoniolika metų, tačiau nebuvo suėję dvidešimt vieneri metai, jeigu teismas, atsižvelgęs į padarytos nusikalstamos veikos pobūdį, motyvus bei kitas bylos aplinkybes, o prireikus – į specialisto paaiškinimus ar išvadą, nusprendžia, kad toks asmuo pagal socialinę brandą prilygsta nepilnamečiui ir baudžiamosios atsakomybės ypatumų taikymas jam atitiktų šio kodekso 80 straipsnyje numatytą paskirtį.",
+  "tikslas_panaikintas": "20120701",
+  "panaikinantis_istatymas": [
+   "XI-1861",
+   "2011-12-22"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43",
+  "lean_teoremas": "bk_art_81_i_bk_94_abrogato",
+  "resolver_rezultatas": "broken_provision_repealed_placeholder"
+ },
+ {
+  "id": "LT-005",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "ANK",
+  "cituojantis_straipsnis": "608",
+  "cituojamas_aktas": "ANK",
+  "cituojamas_straipsnis": "243-1",
+  "cituojama_dalis": "1",
+  "cituojami_punktai": [],
+  "citatos_data": "20261101",
+  "citata": "Administracinio nusižengimo protokolas gali būti surašytas administracinėn atsakomybėn traukiamam asmeniui nedalyvaujant šiais atvejais: 1) kai administracinėn atsakomybėn traukiamas asmuo šaukiamas neatvyko ir nedalyvavo surašant protokolą; 2) dėl šio kodekso 431 straipsnio 1, 2, 3 ir 4 dalyse numatytų administracinių nusižengimų, taip pat šio kodekso 611 straipsnyje numatytais atvejais; 3) dėl šio kodekso 130 straipsnio 3 ir 9 dalyse, 185 straipsnio 1 ir 2 dalyse, 187 straipsnio 1 ir 2 dalyse, 223 straipsnio 1 ir 2 dalyse, 236 straipsnio 1 ir 5 dalyse, 236-1 straipsnio 2 dalyje, 241 straipsnio 1 dalyje, 243 straipsnio 2 dalyje, 243-1 straipsnio 1 dalyje, 247 straipsnio 31 dalyje, 248 straipsnio 1 dalyje, 248-1 straipsnio 2 ir 4 dalyse, 248-2 straipsnio 2 ir 4 dalyse, 248-3 straipsnio 2 ir 4 dalyse, 249 straipsnio 1 ir 11 dalyse, 250 straipsnio 1 ir 3 dalyse, 252 straipsnio 1 ir 6 dalyse, 254 straipsnio 1 ir 5 dalyse, 255 straipsnio 1 ir 4 dalyse, 293 straipsnio 2 dalyje, 435 straipsnio 1 dalyje, 545 straipsnio 2 ir 3 dalyse numatytų administracinių nusižengimų, kai asmuo traukiamas administracinėn atsakomybėn už ataskaitų, deklaracijų ar kitų dokumentų, kurių pateikimo kompetentingoms institucijoms periodiškumą nustato Lietuvos Respublikos teisės aktai, nepateikimą nustatytais terminais.",
+  "tikslas_panaikintas": "20260801",
+  "panaikinantis_istatymas": [
+   "XV-732",
+   "2025-12-23"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "lean_teoremas": "ank_art_608_i_ank_243_1_abrogato",
+  "resolver_rezultatas": "broken_provision_repealed_placeholder"
+ }
+]

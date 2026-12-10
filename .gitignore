@@ -1,0 +1,13 @@
+.lake/
+__pycache__/
+*.olean
+tar_index.jsonl
+formats/
+current/
+official/
+pilot/
+extracted_v1/
+resolver_v1_results.json
+pilot_results.json
+pilot_out.txt
+Scratch.lean
