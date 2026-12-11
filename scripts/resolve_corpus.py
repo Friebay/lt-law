@@ -22,7 +22,7 @@ classify_at = ns['classify_at']; ACTS9 = ns['ACTS']
 _rpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'resolver.py')
 rsrc = open(_rpath, encoding='utf-8').read().rsplit("\nif __name__", 1)[0]
 rns = {'__file__': _rpath}; exec(rsrc, rns)
-TarIndex = rns['TarIndex']; identifiers = rns['identifiers']; parse_date = rns['parse_date']
+TarIndex = rns['TarIndex']; identifiers = rns['identifiers']; parse_date = rns['parse_date']; content_stems = rns['content_stems']
 
 def part_regions(nt):
     marks = []; exp = 1
@@ -127,12 +127,19 @@ def target_phrase_from_title(t):
             if s2 != s: s = s2; changed = True
     return s.strip()
 
-def amending_target_row(idx, title, articles, ref_date):
-    m = re.search(r'\bNr\.\s*([A-ZIVX\d\-]+)', title or '')
-    if m:
-        row, how = idx.lookup(m.group(1), None, None, ref_date=ref_date)
-        if row: return row, f'title_nr:{m.group(1)}'
+def _amending_target_once(idx, title, articles, ref_date):
     phrase = target_phrase_from_title(title)
+    # titles may cite several acts' numbers; prefer non-amending base act with best phrase overlap
+    nrs = re.findall(r'\bNr\.\s*([A-ZIVX\d\-]+)', title or '')
+    best = None; best_key = None
+    for nr in dict.fromkeys(nrs):
+        row, how = idx.lookup(nr, None, None, ref_date=ref_date)
+        if not row: continue
+        penalty = 1 if is_amending_title(row.get('pavadinimas') or '') else 0
+        overlap = len(content_stems(phrase) & content_stems(row.get('pavadinimas') or ''))
+        key = (penalty, -overlap)
+        if best_key is None or key < best_key: best_key = key; best = (row, f'title_nr:{nr}')
+    if best: return best
     row, how = idx.lookup(None, None, phrase, ref_date=ref_date)
     if row: return row, f'title:{how}:{phrase[:60]}'
     if articles:
@@ -143,6 +150,22 @@ def amending_target_row(idx, title, articles, ref_date):
                 row, how = idx.lookup(None, None, ph, ref_date=ref_date)
                 if row: return row, f'docx:{how}:{ph[:60]}'
     return None, f'unresolved phrase={phrase[:80]}'
+
+def amending_target_row(idx, title, articles, ref_date):
+    """Resolve ultimate target: chase chained amendments (act amending an amending act)."""
+    row, how = _amending_target_once(idx, title, articles, ref_date)
+    seen = set()
+    for _ in range(2):
+        if not row or not is_amending_title(row.get('pavadinimas') or ''):
+            break
+        dok = (row.get('atv_dok_nr') or '').strip()
+        if dok in seen: break
+        seen.add(dok)
+        row2, how2 = _amending_target_once(idx, row.get('pavadinimas') or '', [], ref_date)
+        if not row2 or (row2.get('atv_dok_nr') or '').strip() == dok:
+            break
+        row, how = row2, f'{how}|via_amending:{dok}'
+    return row, how
 
 def main():
     ap = argparse.ArgumentParser()

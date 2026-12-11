@@ -172,14 +172,21 @@ def target_phrase_from_title(t):
     return s.strip()
 
 DOKNR_RE_T = re.compile(r'\b(?:XIV|XV|IX|XI|XII|XIII|VIII|VII|VI|III|IV|II|I)-\d{1,4}\b')
-def amending_target_row(mrow, parsed, ref_date):
+def _amending_target_once(mrow, parsed, ref_date):
     """Resolve target act of an amending law: Nr. in title first, phrase, DOCX fallback."""
     title = mrow.get('pavadinimas') or ''
-    m = re.search(r'\bNr\.\s*([A-ZIVX\d\-]+)', title)
-    if m:
-        row, how = idx.lookup(m.group(1), None, None, ref_date=ref_date)
-        if row: return row, f'title_nr:{m.group(1)}'
     phrase = target_phrase_from_title(title)
+    # titles may cite several acts' numbers; prefer non-amending base act with best phrase overlap
+    nrs = re.findall(r'\bNr\.\s*([A-ZIVX\d\-]+)', title)
+    best = None; best_key = None
+    for nr in dict.fromkeys(nrs):
+        row, how = idx.lookup(nr, None, None, ref_date=ref_date)
+        if not row: continue
+        penalty = 1 if is_amending_title(row.get('pavadinimas') or '') else 0
+        overlap = len(rns['content_stems'](phrase) & rns['content_stems'](row.get('pavadinimas') or ''))
+        key = (penalty, -overlap)
+        if best_key is None or key < best_key: best_key = key; best = (row, f'title_nr:{nr}')
+    if best: return best
     row, how = idx.lookup(None, None, phrase, ref_date=ref_date)
     if row: return row, f'title:{how}:{phrase[:60]}'
     if parsed:
@@ -190,6 +197,22 @@ def amending_target_row(mrow, parsed, ref_date):
                 row, how = idx.lookup(None, None, ph, ref_date=ref_date)
                 if row: return row, f'docx:{how}:{ph[:60]}'
     return None, f'unresolved phrase={phrase[:80]}'
+
+def amending_target_row(mrow, parsed, ref_date):
+    """Chase chained amendments: if resolved target is itself amending, resolve its target."""
+    row, how = _amending_target_once(mrow, parsed, ref_date)
+    seen = set()
+    for _ in range(2):
+        if not row or not is_amending_title(row.get('pavadinimas') or ''):
+            break
+        dok = (row.get('atv_dok_nr') or '').strip()
+        if dok in seen: break
+        seen.add(dok)
+        row2, how2 = _amending_target_once({'pavadinimas': row.get('pavadinimas') or ''}, None, ref_date)
+        if not row2 or (row2.get('atv_dok_nr') or '').strip() == dok:
+            break
+        row, how = row2, f'{how}|via_amending:{dok}'
+    return row, how
 
 def part_regions(nt):
     marks = []; exp = 1
