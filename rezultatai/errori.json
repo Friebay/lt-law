@@ -196,5 +196,61 @@
   "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.F8090E375DA0",
   "lean_teoremas": "i1143_26_i_16_2_abrogato",
   "resolver_rezultatas": "self_repealed_placeholder"
+ },
+ {
+  "id": "LT-010",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "XII-1818",
+  "cituojantis_straipsnis": "87",
+  "cituojamas_aktas": "BVK (IX-994)",
+  "cituojamas_straipsnis": "149 ir 150",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "2015-06-23",
+  "citata": "Laisvės atėmimo iki gyvos galvos bausmę atliekančių nuteistųjų bendrasis ugdymas ir profesinis mokymas organizuojamas šio Kodekso 147, 148, 149 ir 150 straipsniuose nustatyta tvarka.",
+  "tikslas_panaikintas": "2010-03-01",
+  "panaikinantis_istatymas": null,
+  "lean_teoremas": "xii1818_i_bvk149_inesistente",
+  "resolver_rezultatas": "temporal_repealed_before_date_docx_verified",
+  "pastaba": "Inserted BVK text (2015) references arts. 149-150 already repealed 2010-03-01 (2015 edition placeholders; absent in current BVK). Theorems for both keys."
+ },
+ {
+  "id": "LT-011",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "XIV-635",
+  "cituojantis_straipsnis": "60",
+  "cituojamas_aktas": "IX-2135 (Elektroninių ryšių)",
+  "cituojamas_straipsnis": "63",
+  "cituojama_dalis": "3",
+  "cituojami_punktai": [],
+  "citatos_data": "2021-11-11",
+  "citata": "Nustatydama ir pratęsdama radijo dažnių (kanalų) naudojimo terminą, Ryšių reguliavimo tarnyba atsižvelgia į: 1) šio įstatymo 63 straipsnio 3 dalyje nurodytus tikslus; 2) poreikį užtikrinti konkurenciją ir efektyvų radijo dažnių (kanalų) naudojimą; 3) poreikį skatinti inovacijas bei investicijas ir suteikti pakankamai laiko investicijoms atsipirkti.",
+  "tikslas_panaikintas": null,
+  "panaikinantis_istatymas": null,
+  "lean_teoremas": "xiv635_60_i_63p3_inesistente",
+  "resolver_rezultatas": "temporal_repealed_before_date_docx_verified",
+  "pastaba": "Art. 63 has parts 1-2 only in 2021 edition and current corpus; part 3 never existed in checked editions."
+ },
+ {
+  "id": "LT-012",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "XIV-2406",
+  "cituojantis_straipsnis": "2",
+  "cituojamas_aktas": "VIII-450 (Profesinio mokymo)",
+  "cituojamas_straipsnis": "11",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "2023-12-19",
+  "citata": "Valstybės finansuojamose profesinio mokymo vietose mokęsi asmenys švietimo, mokslo ir sporto ministro nustatyta tvarka privalo į valstybės biudžetą grąžinti profesiniam mokymui valstybės finansuojamose profesinio mokymo vietose apmokėti skirtas lėšas arba jų dalį, jeigu šie asmenys nutraukia profesinį mokymą savo noru (išskyrus atvejus, kai pirminis profesinis mokymas profesinei kvalifikacijai įgyti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat kai asmenys pašalinami iš profesinio mokymo įstaigos švietimo, mokslo ir sporto ministro nustatyta tvarka.",
+  "tikslas_panaikintas": "2023-09-01",
+  "panaikinantis_istatymas": [
+   "XIV-1732",
+   "2022-12-22"
+  ],
+  "lean_teoremas": "xiv2406_i_viii450_11_abrogato",
+  "resolver_rezultatas": "temporal_repealed_before_date_docx_verified"
  }
 ]

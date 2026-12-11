@@ -12,10 +12,10 @@ found by the full-corpus scale run. The Python pipeline has been run over **all 
 Seimas laws**: 2,064 base/approval acts (26,405 articles, 21,300 references) and 10,343
 amending laws (69,472 articles, 92,332 references) — see `docs/SCALE_REPORT.md`,
 `docs/AMENDING_REPORT.md`, `docs/TEMPORAL_REPORT.md`.
-Result: **9 verified broken references** (references to repealed articles/parts),
+Result: **12 verified broken references** (references to repealed articles/parts),
 each hand-verified against the official text and proved in Lean. See `rezultatai/errori.json`.
 
-## Rasti klaidų (9)
+## Rasti klaidų (12)
 
 | ID | Kur | Kas negerai | Panaikinta |
 |---|---|---|---|
@@ -28,6 +28,9 @@ each hand-verified against the official text and proved in Lean. See `rezultatai
 | LT-007 | PVM įst. (IX-751) 88-1 → 122(3) | straipsnis panaikintas | 2008-01-01 (X-1251) |
 | LT-008 | Užsieniečių įst. (IX-2206) 140-8 → 140¹⁶ (×2) | straipsnis panaikintas | 2025-01-01 (XIV-816) |
 | LT-009 | Tabako įst. (I-1143) 26 → 16² | straipsnis panaikintas | 2021-05-01 (XIII-3378) |
+| LT-010 | XII-1818 (BVK pak.) → BVK 149/150 | straipsniai panaikinti | 2010-03-01 |
+| LT-011 | XIV-635 art.60 → IX-2135 63(3) | dalis neegzistuoja | — |
+| LT-012 | XIV-2406 → VIII-450 11 | straipsnis panaikintas | 2023-09-01 (XIV-1732) |
 
 Teorema įrodo teiginį apie perskaitytą tekstą; kad perskaitymas teisingas, kiekviena
 klaida patikrinta oficialiame e-TAR tekste (citata + nuoroda į `rezultatai/errori.json`).

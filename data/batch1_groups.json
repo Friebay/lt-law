@@ -1,0 +1,1983 @@
+[
+ {
+  "act": "VIII-1927",
+  "dok_nr": "VIII-1927",
+  "from_article": "2",
+  "target_dok": "VIII-1030",
+  "target_did": "TAR.FAFBBF47946B",
+  "keys": [
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "part": null,
+  "repeal_date": "1999-04-23",
+  "ref_date": "2000-09-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "1999-04-23T00:00:00",
+  "edition_to": "2000-12-31T00:00:00",
+  "ctxs": [
+   "Šio įstatymo įsigaliojimo tvarką nustato Administracinių teismų įsteigimo įstatymo 2, 3, 4, 5, 6 straipsnių pakeitimo ir papildymo įstatymo ir Administracini"
+  ]
+ },
+ {
+  "act": "XI-1347",
+  "dok_nr": "XI-1347",
+  "from_article": "3",
+  "target_dok": "VIII-1099",
+  "target_did": "TAR.B8B6AFC2BFF1",
+  "keys": [
+   "42"
+  ],
+  "part": "1",
+  "repeal_date": "2004-05-01",
+  "ref_date": "2011-04-21",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2010-01-01T00:00:00",
+  "edition_to": "2011-05-02T00:00:00",
+  "ctxs": [
+   "Papildyti 42 straipsnio 1 dalį 6 punktu: „6) ūkio subjekto prekių, tiesio"
+  ]
+ },
+ {
+  "act": "XI-1480",
+  "dok_nr": "XI-1480",
+  "from_article": "111",
+  "target_dok": "IX-743",
+  "target_did": "TAR.2E7C18F61454",
+  "keys": [
+   "169"
+  ],
+  "part": "2",
+  "repeal_date": "2014-01-01",
+  "ref_date": "2018-12-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-12-14T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "Papildyti 169 straipsnio 2 dalį 13 punktu: „13) kita, teismo posėdžio pirm"
+  ]
+ },
+ {
+  "act": "XI-1480",
+  "dok_nr": "XI-1480",
+  "from_article": "112",
+  "target_dok": "IX-743",
+  "target_did": "TAR.2E7C18F61454",
+  "keys": [
+   "170"
+  ],
+  "part": "3",
+  "repeal_date": "2014-01-01",
+  "ref_date": "2018-12-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-12-14T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 170 straipsnio 3 dalį ir ją išdėstyti taip: „3. Kiekviename teis"
+  ]
+ },
+ {
+  "act": "XI-1480",
+  "dok_nr": "XI-1480",
+  "from_article": "267",
+  "target_dok": "IX-743",
+  "target_did": "TAR.2E7C18F61454",
+  "keys": [
+   "563"
+  ],
+  "part": "3",
+  "repeal_date": "2012-07-01",
+  "ref_date": "2018-12-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-12-14T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "563 straipsnio 3 dalyje vietoj žodžių „nuorašas išsiunčiamas“ įr"
+  ]
+ },
+ {
+  "act": "XI-1480",
+  "dok_nr": "XI-1480",
+  "from_article": "268",
+  "target_dok": "IX-743",
+  "target_did": "TAR.2E7C18F61454",
+  "keys": [
+   "564"
+  ],
+  "part": "1",
+  "repeal_date": "2012-07-01",
+  "ref_date": "2018-12-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-12-14T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "564 straipsnio 1 dalyje vietoj žodžio „nuorašo“ įrašyti žodžius "
+  ]
+ },
+ {
+  "act": "XI-1510",
+  "dok_nr": "XI-1510",
+  "from_article": "1",
+  "target_dok": "VIII-1159",
+  "target_did": "TAR.769B541DD7F7",
+  "keys": [
+   "10"
+  ],
+  "part": "5",
+  "repeal_date": "2009-03-05",
+  "ref_date": "2011-06-23",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2010-10-02T00:00:00",
+  "edition_to": "2011-08-31T00:00:00",
+  "ctxs": [
+   "10 straipsnio 5 dalį pripažinti netekusia galios."
+  ]
+ },
+ {
+  "act": "XI-1987",
+  "dok_nr": "XI-1987",
+  "from_article": "18",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "69"
+  ],
+  "part": "3",
+  "repeal_date": "2012-01-28",
+  "ref_date": "2012-04-24",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2012-01-28T00:00:00",
+  "edition_to": "2012-05-07T00:00:00",
+  "ctxs": [
+   "stai dėl objektyvių aplinkybių negali būti parengti valstybinėse aukštosiose mokyklose.“ 2. Buvusią 69 straipsnio 3 dalį laikyti 4 dalimi."
+  ]
+ },
+ {
+  "act": "XI-2077",
+  "dok_nr": "XI-2077",
+  "from_article": "8",
+  "target_dok": "I-172",
+  "target_did": "TAR.C0FF21832A85",
+  "keys": [
+   "15"
+  ],
+  "part": "1",
+  "repeal_date": "2006-01-12",
+  "ref_date": "2012-06-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2010-11-23T00:00:00",
+  "edition_to": "2012-12-31T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 15 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio į"
+  ]
+ },
+ {
+  "act": "XI-2077",
+  "dok_nr": "XI-2077",
+  "from_article": "8",
+  "target_dok": "I-172",
+  "target_did": "TAR.C0FF21832A85",
+  "keys": [
+   "15"
+  ],
+  "part": "2",
+  "repeal_date": "2006-01-12",
+  "ref_date": "2012-06-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2010-11-23T00:00:00",
+  "edition_to": "2012-12-31T00:00:00",
+  "ctxs": [
+   "yti taip: „1) šio įstatymo 3 straipsnio 3 dalyje nurodyta visuomenei naudinga veikla;“. 2. Pakeisti 15 straipsnio 2 dalį ir ją išdėstyti taip: „2. Paramos gavėj"
+  ]
+ },
+ {
+  "act": "XI-2077",
+  "dok_nr": "XI-2077",
+  "from_article": "8",
+  "target_dok": "I-172",
+  "target_did": "TAR.C0FF21832A85",
+  "keys": [
+   "15"
+  ],
+  "part": "3",
+  "repeal_date": "2006-01-12",
+  "ref_date": "2012-06-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2010-11-23T00:00:00",
+  "edition_to": "2012-12-31T00:00:00",
+  "ctxs": [
+   "idinių asmenų registro nuostatuose, kuriuos tvirtina Lietuvos Respublikos Vyriausybė.“ 3. Papildyti 15 straipsnio 3 dalį 6 punktu: „6) asmuo per 3 metus nuo šio"
+  ]
+ },
+ {
+  "act": "XI-216",
+  "dok_nr": "XI-216",
+  "from_article": "18",
+  "target_dok": "VIII-1099",
+  "target_did": "TAR.B8B6AFC2BFF1",
+  "keys": [
+   "42"
+  ],
+  "part": "2",
+  "repeal_date": "2004-05-01",
+  "ref_date": "2009-04-09",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2008-03-01T00:00:00",
+  "edition_to": "2009-04-24T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 42 straipsnio 2 dalį ir ją išdėstyti taip: „2. Atsakomybę lengv"
+  ]
+ },
+ {
+  "act": "XII-1234",
+  "dok_nr": "XII-1234",
+  "from_article": "18",
+  "target_dok": "I-722",
+  "target_did": "TAR.29FB2C8807FE",
+  "keys": [
+   "26"
+  ],
+  "part": "2",
+  "repeal_date": "2015-03-01",
+  "ref_date": "2015-03-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-03-01T00:00:00",
+  "edition_to": "2015-04-30T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 26 straipsnio 2 dalį."
+  ]
+ },
+ {
+  "act": "XII-1296",
+  "dok_nr": "XII-1296",
+  "from_article": "2",
+  "target_dok": "I-172",
+  "target_did": "TAR.C0FF21832A85",
+  "keys": [
+   "15"
+  ],
+  "part": "3",
+  "repeal_date": "2006-01-12",
+  "ref_date": "2014-11-06",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2014-10-04T00:00:00",
+  "edition_to": "2014-12-31T00:00:00",
+  "ctxs": [
+   "Pakeisti 15 straipsnio 3 dalies 4 punktą ir jį išdėstyti taip: „4) asmuo"
+  ]
+ },
+ {
+  "act": "XII-1818",
+  "dok_nr": "XII-1818",
+  "from_article": "87",
+  "target_dok": "IX-994",
+  "target_did": "TAR.A0A0CCC6B997",
+  "keys": [
+   "149",
+   "150"
+  ],
+  "part": null,
+  "repeal_date": "2010-03-01",
+  "ref_date": "2015-06-23",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-04-01T00:00:00",
+  "edition_to": "2015-08-31T00:00:00",
+  "ctxs": [
+   "atliekančių nuteistųjų bendrasis ugdymas ir profesinis mokymas organizuojamas šio Kodekso 147, 148, 149 ir 150 straipsniuose nustatyta tvarka. 3. Laisvės atėmim"
+  ]
+ },
+ {
+  "act": "XII-2137",
+  "dok_nr": "XII-2137",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2015-12-08",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2015-07-01T00:00:00",
+  "edition_to": "2015-12-31T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 2 straipsnio 3 dalies 8 punktą ir jį išdėstyti taip: „8) Seimo",
+   "lstybės biudžeto, vadovams (išskyrus policijos generalinį komisarą) bei pareigūnams;“. 2. Papildyti 2 straipsnio 3 dalį 12 punktu: „12) Specialiųjų tyrimų tarny"
+  ]
+ },
+ {
+  "act": "XII-2302",
+  "dok_nr": "XII-2302",
+  "from_article": "2",
+  "target_dok": "VIII-1641",
+  "target_did": "TAR.2A629A227788",
+  "keys": [
+   "2"
+  ],
+  "part": "13",
+  "repeal_date": "2010-12-31",
+  "ref_date": "2016-04-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2016-01-01T00:00:00",
+  "edition_to": "2016-07-31T00:00:00",
+  "ctxs": [
+   "Pakeisti 2 straipsnio 13 dalį ir ją išdėstyti taip: „13. Šiame įstatyme"
+  ]
+ },
+ {
+  "act": "XII-2427",
+  "dok_nr": "XII-2427",
+  "from_article": "2",
+  "target_dok": "I-1340",
+  "target_did": "TAR.D66F6A760DE7",
+  "keys": [
+   "2"
+  ],
+  "part": "23",
+  "repeal_date": "2015-05-01",
+  "ref_date": "2016-06-16",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-05-01T00:00:00",
+  "edition_to": "2016-06-30T00:00:00",
+  "ctxs": [
+   " proporcingumo, skaidrumo, objektyvumo, aiškumo ir nedviprasmiškumo principų laikymąsi.“ 2. Buvusią 2 straipsnio 23 dalį laikyti 24 dalimi. 3. Pakeisti 2 straip"
+  ]
+ },
+ {
+  "act": "XII-2427",
+  "dok_nr": "XII-2427",
+  "from_article": "2",
+  "target_dok": "I-1340",
+  "target_did": "TAR.D66F6A760DE7",
+  "keys": [
+   "2"
+  ],
+  "part": "24",
+  "repeal_date": "2015-05-01",
+  "ref_date": "2016-06-16",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-05-01T00:00:00",
+  "edition_to": "2016-06-30T00:00:00",
+  "ctxs": [
+   "edviprasmiškumo principų laikymąsi.“ 2. Buvusią 2 straipsnio 23 dalį laikyti 24 dalimi. 3. Pakeisti 2 straipsnio 24 dalį ir ją išdėstyti taip: „24. Kitos šiame "
+  ]
+ },
+ {
+  "act": "XII-2430",
+  "dok_nr": "XII-2430",
+  "from_article": "2",
+  "target_dok": "I-1593",
+  "target_did": "TAR.E9CE9C91C255",
+  "keys": [
+   "4"
+  ],
+  "part": "1",
+  "repeal_date": "2016-09-01",
+  "ref_date": "2018-06-06",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-06-06T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusiu galios 4 straipsnio 1 dalies 2 punktą."
+  ]
+ },
+ {
+  "act": "XII-2488",
+  "dok_nr": "XII-2488",
+  "from_article": "2",
+  "target_dok": "IX-2152",
+  "target_did": "TAR.6EA8AC8A483B",
+  "keys": [
+   "4"
+  ],
+  "part": "1",
+  "repeal_date": "2011-10-08",
+  "ref_date": "2016-06-23",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-11-01T00:00:00",
+  "edition_to": "2016-06-30T00:00:00",
+  "ctxs": [
+   "Pakeisti 4 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) nedis"
+  ]
+ },
+ {
+  "act": "XII-2489",
+  "dok_nr": "XII-2489",
+  "from_article": "15",
+  "target_dok": "VIII-723",
+  "target_did": "TAR.15C705E93776",
+  "keys": [
+   "64"
+  ],
+  "part": "1",
+  "repeal_date": "2015-04-21",
+  "ref_date": "2016-06-23",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2016-01-01T00:00:00",
+  "edition_to": "2016-06-30T00:00:00",
+  "ctxs": [
+   "yje išdėstytos Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 64 straipsnio 1 dalies nuostata taikoma po 2016 m. liepos 1 "
+  ]
+ },
+ {
+  "act": "XII-2609",
+  "dok_nr": "XII-2609",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "29-2",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2016-09-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2016-01-01T00:00:00",
+  "edition_to": "2016-09-19T00:00:00",
+  "ctxs": [
+   "dalyvis), ar vadovui – gauti leidimą gyventi Lietuvos Respublikoje.“ 3. Pripažinti netekusia galios 2 straipsnio 29-2 dalį. 4. Pakeisti 2 straipsnio 31 dalį ir "
+  ]
+ },
+ {
+  "act": "XII-2695",
+  "dok_nr": "XII-2695",
+  "from_article": "6",
+  "target_dok": "IX-2112",
+  "target_did": "TAR.3EB34933E485",
+  "keys": [
+   "87"
+  ],
+  "part": "14",
+  "repeal_date": "2016-01-01",
+  "ref_date": "2016-11-03",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2016-10-01T00:00:00",
+  "edition_to": "2016-12-31T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 87 straipsnio 14 dalį."
+  ]
+ },
+ {
+  "act": "XIII-101",
+  "dok_nr": "XIII-101",
+  "from_article": "1",
+  "target_dok": "VIII-1682",
+  "target_did": "TAR.29EEB33AFCD0",
+  "keys": [
+   "29"
+  ],
+  "part": "3",
+  "repeal_date": "2015-05-01",
+  "ref_date": "2016-12-15",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-12-03T00:00:00",
+  "edition_to": "2016-12-31T00:00:00",
+  "ctxs": [
+   " suma turi būti sukaupta ne vėliau kaip iki 2028 m. sausio 1 d. 9. Centrinių kredito unijų įstatymo 29 straipsnio 3 dalies nuostata dėl minimalaus pagrindinio p"
+  ]
+ },
+ {
+  "act": "XIII-102",
+  "dok_nr": "XIII-102",
+  "from_article": "1",
+  "target_dok": "I-796",
+  "target_did": "TAR.DE0B1FF26D01",
+  "keys": [
+   "2",
+   "4",
+   "5",
+   "9",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "18",
+   "22",
+   "23",
+   "24",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "42",
+   "45",
+   "47",
+   "52",
+   "53",
+   "58",
+   "61",
+   "62",
+   "64",
+   "65",
+   "70",
+   "74"
+  ],
+  "part": null,
+  "repeal_date": "2014-11-01",
+  "ref_date": "2016-12-15",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-12-03T00:00:00",
+  "edition_to": "2016-12-31T00:00:00",
+  "ctxs": [
+   "o dienos.“ 29. Pripažinti netekusiomis galios Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 4, 5, 9, 10, 12, 13, 14, 15, 16, 18, 22, 23, 24, 26, 27, "
+  ]
+ },
+ {
+  "act": "XIII-1376",
+  "dok_nr": "XIII-1376",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2018-06-29",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-01-01T00:00:00",
+  "edition_to": "2018-06-30T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusiu galios 2 straipsnio 3 dalies 10 punktą."
+  ]
+ },
+ {
+  "act": "XIII-1376",
+  "dok_nr": "XIII-1376",
+  "from_article": "3",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "1",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2018-06-29",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-01-01T00:00:00",
+  "edition_to": "2018-06-30T00:00:00",
+  "ctxs": [
+   "1. Šis įstatymas, išskyrus 2 straipsnio 1 dalį, įsigalioja 2019 m. sausio 1 d. 2. Šio įst"
+  ]
+ },
+ {
+  "act": "XIII-1415",
+  "dok_nr": "XIII-1415",
+  "from_article": "7",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "24"
+  ],
+  "part": "1",
+  "repeal_date": "2019-01-01",
+  "ref_date": "2019-01-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-01-01T00:00:00",
+  "edition_to": "2019-04-24T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 24 straipsnio 1 dalį."
+  ]
+ },
+ {
+  "act": "XIII-1456",
+  "dok_nr": "XIII-1456",
+  "from_article": "23",
+  "target_dok": "VIII-1881",
+  "target_did": "TAR.F57794B7899F",
+  "keys": [
+   "21",
+   "22"
+  ],
+  "part": null,
+  "repeal_date": "2015-07-01",
+  "ref_date": "2018-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-05-01T00:00:00",
+  "edition_to": "2018-08-31T00:00:00",
+  "ctxs": [
+   " Respublikos elektros energetikos įstatymo 67 straipsnio 7 dalies 3 punkto ir 7-1 dalies nuostatos, 21 ir 22 straipsniai įsigalioja 2019 m. sausio 1 d. 3. Šio į"
+  ]
+ },
+ {
+  "act": "XIII-1481",
+  "dok_nr": "XIII-1481",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2018-09-18",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-07-06T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "Papildyti 2 straipsnio 3 dalį 13 punktu: „13) Vyriausybės atstovams.“"
+  ]
+ },
+ {
+  "act": "XIII-149",
+  "dok_nr": "XIII-149",
+  "from_article": "1",
+  "target_dok": "IX-1904",
+  "target_did": "TAR.FDF42614DE52",
+  "keys": [
+   "3"
+  ],
+  "part": "8",
+  "repeal_date": "2009-08-01",
+  "ref_date": "2016-12-20",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2015-01-01T00:00:00",
+  "edition_to": "2016-12-31T00:00:00",
+  "ctxs": [
+   "spublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.“ 2. Pakeisti 3 straipsnio 8 dalį ir ją išdėstyti taip: „8. Nedarbo draudi"
+  ]
+ },
+ {
+  "act": "XIII-1858",
+  "dok_nr": "XIII-1858",
+  "from_article": "37",
+  "target_dok": "IX-2152",
+  "target_did": "TAR.6EA8AC8A483B",
+  "keys": [
+   "8"
+  ],
+  "part": null,
+  "repeal_date": "2011-10-08",
+  "ref_date": "2019-07-04",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-07-04T00:00:00",
+  "edition_to": "2019-12-07T00:00:00",
+  "ctxs": [
+   "20 ir 26 dalis, 2 straipsnio 2 dalį, 3 straipsnį, 6 straipsnio 1, 4, 5, 7 ir 11 dalis, 7 straipsnį, 8 straipsnio 1–6 dalis, 9 straipsnį, 10 straipsnio 3, 4, 7–1"
+  ]
+ },
+ {
+  "act": "XIII-1864",
+  "dok_nr": "XIII-1864",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "11-2",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2018-12-20",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2018-10-01T00:00:00",
+  "edition_to": "2018-12-31T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 2 straipsnio 11-2 dalį."
+  ]
+ },
+ {
+  "act": "XIII-1972",
+  "dok_nr": "XIII-1972",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2019-02-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-01-01T00:00:00",
+  "edition_to": "2019-06-30T00:00:00",
+  "ctxs": [
+   "Pakeisti 2 straipsnio 3 dalies 9 punktą ir jį išdėstyti taip: „9) Seimo"
+  ]
+ },
+ {
+  "act": "XIII-2017",
+  "dok_nr": "XIII-2017",
+  "from_article": "11",
+  "target_dok": "XI-1375",
+  "target_did": "TAR.FC7AB69BE291",
+  "keys": [
+   "54"
+  ],
+  "part": "2",
+  "repeal_date": "2017-11-01",
+  "ref_date": "2019-03-21",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-01-01T00:00:00",
+  "edition_to": "2019-04-30T00:00:00",
+  "ctxs": [
+   "Pakeisti 54 straipsnio 2 dalies 4 punktą ir jį išdėstyti taip: „4) priem"
+  ]
+ },
+ {
+  "act": "XIII-219",
+  "dok_nr": "XIII-219",
+  "from_article": "5",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "57"
+  ],
+  "part": "5",
+  "repeal_date": "2017-01-01",
+  "ref_date": "2017-03-14",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2017-01-01T00:00:00",
+  "edition_to": "2017-04-30T00:00:00",
+  "ctxs": [
+   "us metus, išskyrus užsienietį, kuris atvyksta dirbti kaip stažuotojas ar praktikantas.“ 3. Pakeisti 57 straipsnio 5 dalį ir ją išdėstyti taip: „5. Leidimo dirbt"
+  ]
+ },
+ {
+  "act": "XIII-2264",
+  "dok_nr": "XIII-2264",
+  "from_article": "19",
+  "target_dok": "IX-994",
+  "target_did": "TAR.A0A0CCC6B997",
+  "keys": [
+   "108",
+   "110"
+  ],
+  "part": null,
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-07-01T00:00:00",
+  "edition_to": "2021-12-31T00:00:00",
+  "ctxs": [
+   "jų teisės ir pareigos 1. Areštą atliekantys nuteistieji turi šio Kodekso 11–15, 100, 101, 105, 106, 108–110 straipsniuose nustatytas teises ir pareigas. 2. Areš"
+  ]
+ },
+ {
+  "act": "XIII-2264",
+  "dok_nr": "XIII-2264",
+  "from_article": "45",
+  "target_dok": "IX-994",
+  "target_did": "TAR.A0A0CCC6B997",
+  "keys": [
+   "110"
+  ],
+  "part": "1",
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-07-01T00:00:00",
+  "edition_to": "2021-12-31T00:00:00",
+  "ctxs": [
+   "1. Pripažinti netekusiu galios 110 straipsnio 1 dalies 4 punktą. 2. Pakeisti 110 straipsnio 2 d"
+  ]
+ },
+ {
+  "act": "XIII-2264",
+  "dok_nr": "XIII-2264",
+  "from_article": "45",
+  "target_dok": "IX-994",
+  "target_did": "TAR.A0A0CCC6B997",
+  "keys": [
+   "110"
+  ],
+  "part": "2",
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-07-01",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2020-07-01T00:00:00",
+  "edition_to": "2021-12-31T00:00:00",
+  "ctxs": [
+   "1. Pripažinti netekusiu galios 110 straipsnio 1 dalies 4 punktą. 2. Pakeisti 110 straipsnio 2 dalies 3 punktą ir jį išdėstyti taip: „3) varto",
+   "gatus, taip pat vartoti be gydytojo leidimo medikamentus, naudoti toksines priemones;“. 3. Pakeisti 110 straipsnio 2 dalies 4 punktą ir jį išdėstyti taip: „4) p"
+  ]
+ },
+ {
+  "act": "XIII-2338",
+  "dok_nr": "XIII-2338",
+  "from_article": "28",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "20"
+  ],
+  "part": null,
+  "repeal_date": "2013-01-01",
+  "ref_date": "2020-11-21",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-11-21T00:00:00",
+  "edition_to": "2020-12-31T00:00:00",
+  "ctxs": [
+   " Lietuvos Respublikos darbo rinkos poreikius, jeigu nėra išnaudota kvota, 13, 16 ir 19 straipsnius, 20 straipsnio 2 ir 4 dalis, 29 straipsnį ir šio straipsnio 1"
+  ]
+ },
+ {
+  "act": "XIII-2661",
+  "dok_nr": "XIII-2661",
+  "from_article": "13",
+  "target_dok": "VIII-1897",
+  "target_did": "TAR.8FBB384266D1",
+  "keys": [
+   "39"
+  ],
+  "part": "8",
+  "repeal_date": "2019-01-01",
+  "ref_date": "2019-12-12",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-01-01T00:00:00",
+  "edition_to": "2020-04-30T00:00:00",
+  "ctxs": [
+   "ančius atlikti atitinkamos laivų priešgaisrinių priemonių įrangos patikrą ar remontą.“ 2. Papildyti 39 straipsnio 8 dalį 6 punktu: „6) užtikrinti, kad terminala"
+  ]
+ },
+ {
+  "act": "XIII-2670",
+  "dok_nr": "XIII-2670",
+  "from_article": "2",
+  "target_dok": "I-1593",
+  "target_did": "TAR.E9CE9C91C255",
+  "keys": [
+   "4"
+  ],
+  "part": "2",
+  "repeal_date": "2016-09-01",
+  "ref_date": "2019-12-12",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2019-01-01T00:00:00",
+  "edition_to": "2019-12-31T00:00:00",
+  "ctxs": [
+   "Pakeisti 4 straipsnio 2 dalies 3 punktą ir jį išdėstyti taip: „3) ištar"
+  ]
+ },
+ {
+  "act": "XIII-268",
+  "dok_nr": "XIII-268",
+  "from_article": "1",
+  "target_dok": "IX-2152",
+  "target_did": "TAR.6EA8AC8A483B",
+  "keys": [
+   "4"
+  ],
+  "part": "1",
+  "repeal_date": "2011-10-08",
+  "ref_date": "2017-03-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2017-01-01T00:00:00",
+  "edition_to": "2017-04-07T00:00:00",
+  "ctxs": [
+   "Pakeisti 4 straipsnio 1 dalį ir ją išdėstyti taip: „1. Geležinkelių tra"
+  ]
+ },
+ {
+  "act": "XIII-2869",
+  "dok_nr": "XIII-2869",
+  "from_article": "39",
+  "target_dok": "XI-1375",
+  "target_did": "TAR.FC7AB69BE291",
+  "keys": [
+   "15"
+  ],
+  "part": "1",
+  "repeal_date": "2019-05-01",
+  "ref_date": "2020-04-28",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-01-01T00:00:00",
+  "edition_to": "2020-05-06T00:00:00",
+  "ctxs": [
+   "tymas, išskyrus 1 straipsnį, 2 straipsnio 1, 2, 4, 6, 10–14 dalis, 5 ir 6 straipsnius, 8 straipsnį, 15 straipsnio 1 dalį, 22, 23, 24, 26, 27, 29–35, 38 straipsn"
+  ]
+ },
+ {
+  "act": "XIII-2972",
+  "dok_nr": "XIII-2972",
+  "from_article": "6",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "16"
+  ],
+  "part": "4",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2020-05-21",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-02-01T00:00:00",
+  "edition_to": "2020-11-20T00:00:00",
+  "ctxs": [
+   "rkos supaprastinimo numatytais atvejais nagrinėjimą; 12) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 13) "
+  ]
+ },
+ {
+  "act": "XIII-2972",
+  "dok_nr": "XIII-2972",
+  "from_article": "6",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "16"
+  ],
+  "part": "5",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2020-05-21",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2020-02-01T00:00:00",
+  "edition_to": "2020-11-20T00:00:00",
+  "ctxs": [
+   "straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 13) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 5 dalyje numatytais atvejais, kai prašymus pat",
+   "stybė Lietuvos Respublikos piliečiams taiko ne mažiau palankias sąlygas, negu numatyta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 14) prašymų išduoti Šen"
+  ]
+ },
+ {
+  "act": "XIII-2972",
+  "dok_nr": "XIII-2972",
+  "from_article": "6",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "16"
+  ],
+  "part": "6",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2020-05-21",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-02-01T00:00:00",
+  "edition_to": "2020-11-20T00:00:00",
+  "ctxs": [
+   "ta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 14) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 6 dalyje numatytais atvejais nagrinėjimą konsu"
+  ]
+ },
+ {
+  "act": "XIII-3023",
+  "dok_nr": "XIII-3023",
+  "from_article": "23",
+  "target_dok": "IX-994",
+  "target_did": "TAR.A0A0CCC6B997",
+  "keys": [
+   "110"
+  ],
+  "part": "1",
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-06-04",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-05-01T00:00:00",
+  "edition_to": "2020-06-19T00:00:00",
+  "ctxs": [
+   "Pakeisti 110 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) pasib"
+  ]
+ },
+ {
+  "act": "XIII-3025",
+  "dok_nr": "XIII-3025",
+  "from_article": "16",
+  "target_dok": "I-1175",
+  "target_did": "TAR.11A8B08A7405",
+  "keys": [
+   "32"
+  ],
+  "part": "1",
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-06-04",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-01-01T00:00:00",
+  "edition_to": "2020-06-19T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 32 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) pasib"
+  ]
+ },
+ {
+  "act": "XIII-3025",
+  "dok_nr": "XIII-3025",
+  "from_article": "16",
+  "target_dok": "I-1175",
+  "target_did": "TAR.11A8B08A7405",
+  "keys": [
+   "32"
+  ],
+  "part": "3",
+  "repeal_date": "2019-07-06",
+  "ref_date": "2020-06-04",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-01-01T00:00:00",
+  "edition_to": "2020-06-19T00:00:00",
+  "ctxs": [
+   ") pasibaigus pasivaikščiojimui ir pasimatymui, sutvarkyti tam skirtą vietą ar patalpą.“ 2. Pakeisti 32 straipsnio 3 dalį ir ją išdėstyti taip: „3. Suimtiesiems "
+  ]
+ },
+ {
+  "act": "XIII-3390",
+  "dok_nr": "XIII-3390",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "20"
+  ],
+  "part": "4",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2020-11-10",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-02-01T00:00:00",
+  "edition_to": "2020-11-20T00:00:00",
+  "ctxs": [
+   "ti 28 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio įstatymo 8 straipsnio 2 dalis, 16 straipsnis, 20 straipsnio 4 dalis įsigalioja Jungtinės Didžiosios Britan"
+  ]
+ },
+ {
+  "act": "XIII-3412",
+  "dok_nr": "XIII-3412",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "17-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2020-11-10",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2020-02-01T00:00:00",
+  "edition_to": "2020-11-20T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėlių "
+  ]
+ },
+ {
+  "act": "XIII-382",
+  "dok_nr": "XIII-382",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "17-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2017-05-25",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2017-05-01T00:00:00",
+  "edition_to": "2017-06-30T00:00:00",
+  "ctxs": [
+   " perkeliamam įmonės viduje užsieniečiui – gauti leidimą gyventi Lietuvos Respublikoje.“ 2. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+  ]
+ },
+ {
+  "act": "XIII-899",
+  "dok_nr": "XIII-899",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2017-12-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2017-12-14T00:00:00",
+  "edition_to": "2017-12-31T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusiu galios 2 straipsnio 3 dalies 1 punktą."
+  ]
+ },
+ {
+  "act": "XIII-939",
+  "dok_nr": "XIII-939",
+  "from_article": "1",
+  "target_dok": "VIII-1904",
+  "target_did": "TAR.7E60B29052C0",
+  "keys": [
+   "2"
+  ],
+  "part": "3",
+  "repeal_date": "2008-11-15",
+  "ref_date": "2017-12-19",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2017-12-14T00:00:00",
+  "edition_to": "2017-12-31T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 2 straipsnio 3 dalies 8 punktą ir jį išdėstyti taip: „8) Seimo",
+   "jų tyrimų tarnybos direktorių ir jo pavaduotojus) bei pareigūnams;“. 2. Pripažinti netekusiu galios 2 straipsnio 3 dalies 12 punktą."
+  ]
+ },
+ {
+  "act": "XIV-114",
+  "dok_nr": "XIV-114",
+  "from_article": "1",
+  "target_dok": "I-480",
+  "target_did": "TAR.522B3E415B52",
+  "keys": [
+   "14",
+   "15",
+   "16"
+  ],
+  "part": null,
+  "repeal_date": "2012-07-01",
+  "ref_date": "2020-12-22",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2020-06-30T00:00:00",
+  "edition_to": "2020-12-28T00:00:00",
+  "ctxs": [
+   ". Pakeisti 38 straipsnio 2 dalį ir ją išdėstyti taip: „2. Šio įstatymo 10 straipsnio 2, 3, 4 dalys, 14, 15, 16 straipsniai įsigalioja 2022 m. sausio 1 d.“ 2. Pa",
+   ". Pakeisti 38 straipsnio 5 dalį ir ją išdėstyti taip: „5. Šio įstatymo 10 straipsnio 2, 3, 4 dalys, 14, 15, 16 straipsniai taikomi asmenims, dalyvaujantiems pre"
+  ]
+ },
+ {
+  "act": "XIV-1258",
+  "dok_nr": "XIV-1258",
+  "from_article": "2",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "9"
+  ],
+  "part": "2",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2022-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2022-05-01T00:00:00",
+  "edition_to": "2022-08-31T00:00:00",
+  "ctxs": [
+   "ip: „2. Šio įstatymo 3 straipsnio 2 dalis, 4 straipsnis, 5 straipsnio 2 dalis, 6, 7, 8 straipsniai, 9 straipsnio 2 dalis, 10 ir 11 straipsniai, 12 straipsnio 2,"
+  ]
+ },
+ {
+  "act": "XIV-1262",
+  "dok_nr": "XIV-1262",
+  "from_article": "3",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "9"
+  ],
+  "part": "1",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2022-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2022-05-01T00:00:00",
+  "edition_to": "2022-08-31T00:00:00",
+  "ctxs": [
+   "io 6 dalį, įsigalioja 2022 m. sausio 1 d.“ 2. Papildyti 16 straipsnį 1-2 dalimi: „1-2. Šio įstatymo 9 straipsnio 1 dalis įsigalioja 2023 m. sausio 1 d.“ 3. Pake"
+  ]
+ },
+ {
+  "act": "XIV-1262",
+  "dok_nr": "XIV-1262",
+  "from_article": "3",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "9"
+  ],
+  "part": "2",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2022-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2022-05-01T00:00:00",
+  "edition_to": "2022-08-31T00:00:00",
+  "ctxs": [
+   "ip: „2. Šio įstatymo 3 straipsnio 2 dalis, 4 straipsnis, 5 straipsnio 2 dalis, 6, 7, 8 straipsniai, 9 straipsnio 2 dalis, 10, 11 straipsniai, 12 straipsnio 2, 3"
+  ]
+ },
+ {
+  "act": "XIV-1277",
+  "dok_nr": "XIV-1277",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "17-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2022-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2022-04-01T00:00:00",
+  "edition_to": "2022-07-14T00:00:00",
+  "ctxs": [
+   "tvykti į Lietuvos Respublikos teritoriją ir būti joje visą vizos galiojimo laikotarpį.“ 3. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+  ]
+ },
+ {
+  "act": "XIV-1697",
+  "dok_nr": "XIV-1697",
+  "from_article": "3",
+  "target_dok": "XI-1375",
+  "target_did": "TAR.FC7AB69BE291",
+  "keys": [
+   "15",
+   "17"
+  ],
+  "part": null,
+  "repeal_date": "2019-05-01",
+  "ref_date": "2022-12-20",
+  "source_file": "amending",
+  "count": 2,
+  "edition_from": "2022-11-01T00:00:00",
+  "edition_to": "2022-12-29T00:00:00",
+  "ctxs": [
+   "ir ją išdėstyti taip: „1. Šio įstatymo 2 straipsnio 1 ir 2 dalys, 3 straipsnio 1–4 dalys, 5, 7, 10, 15 ir 17 straipsniai įsigalioja 2022 m. liepos 1 d., kai yra",
+   " registro tvarkytoją apie šio įstatymo 2 straipsnio 1 ir 2 dalių, 3 straipsnio 1–4 dalių, 5, 7, 10, 15 ir 17 straipsnių įsigaliojimo datą po Europos Komisijos p"
+  ]
+ },
+ {
+  "act": "XIV-1732",
+  "dok_nr": "XIV-1732",
+  "from_article": "18",
+  "target_dok": "VIII-450",
+  "target_did": "TAR.44FA08A7226F",
+  "keys": [
+   "11"
+  ],
+  "part": null,
+  "repeal_date": "2023-09-01",
+  "ref_date": "2023-12-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-09-01T00:00:00",
+  "edition_to": "2023-12-31T00:00:00",
+  "ctxs": [
+   "yti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat k"
+  ]
+ },
+ {
+  "act": "XIV-2059",
+  "dok_nr": "XIV-2059",
+  "from_article": "2",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "22",
+   "25"
+  ],
+  "part": null,
+  "repeal_date": "2019-01-01",
+  "ref_date": "2023-06-15",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-01-01T00:00:00",
+  "edition_to": "2023-06-30T00:00:00",
+  "ctxs": [
+   " Pakeisti 29 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio įstatymo 1 straipsnio 2 dalis, 17, 20, 22 ir 25 straipsniai įsigalioja 2023 m. liepos 1 d.“ 2. Papi"
+  ]
+ },
+ {
+  "act": "XIV-2059",
+  "dok_nr": "XIV-2059",
+  "from_article": "2",
+  "target_dok": "XI-242",
+  "target_did": "TAR.C595FF45F869",
+  "keys": [
+   "16",
+   "18",
+   "19",
+   "21",
+   "23",
+   "24"
+  ],
+  "part": null,
+  "repeal_date": "2019-01-01",
+  "ref_date": "2023-06-15",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-01-01T00:00:00",
+  "edition_to": "2023-06-30T00:00:00",
+  "ctxs": [
+   "2023 m. liepos 1 d.“ 2. Papildyti 29 straipsnį 3-1 dalimi: „3-1. Šio įstatymo 1 straipsnio 1 dalis, 16, 18, 19, 21, 23, 24 straipsniai įsigalioja 2024 m. sausio"
+  ]
+ },
+ {
+  "act": "XIV-2312",
+  "dok_nr": "XIV-2312",
+  "from_article": "1",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "4"
+  ],
+  "part": null,
+  "repeal_date": "2022-01-01",
+  "ref_date": "2023-12-05",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-11-22T00:00:00",
+  "edition_to": "2023-12-14T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+  ]
+ },
+ {
+  "act": "XIV-2406",
+  "dok_nr": "XIV-2406",
+  "from_article": "2",
+  "target_dok": "VIII-450",
+  "target_did": "TAR.44FA08A7226F",
+  "keys": [
+   "11"
+  ],
+  "part": null,
+  "repeal_date": "2023-09-01",
+  "ref_date": "2023-12-19",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-09-01T00:00:00",
+  "edition_to": "2023-12-31T00:00:00",
+  "ctxs": [
+   "yti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat k"
+  ]
+ },
+ {
+  "act": "XIV-2673",
+  "dok_nr": "XIV-2673",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "17-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2024-05-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-01-01T00:00:00",
+  "edition_to": "2024-06-07T00:00:00",
+  "ctxs": [
+   "espublikoje.“ 4. Buvusią 2 straipsnio 14-1 dalį laikyti 14-3 dalimi. 5. Pripažinti netekusia galios 2 straipsnio 17-1 dalį. 6. Papildyti 2 straipsnį nauja 23-1 "
+  ]
+ },
+ {
+  "act": "XIV-2673",
+  "dok_nr": "XIV-2673",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "25-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2024-05-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-01-01T00:00:00",
+  "edition_to": "2024-06-07T00:00:00",
+  "ctxs": [
+   "s 2 straipsnio 23-1–23-3dalis laikyti atitinkamai 23-2–23-4 dalimis. 8. Pripažinti netekusia galios 2 straipsnio 25-1 dalį. 9. Pakeisti 2 straipsnio 31 dalį ir "
+  ]
+ },
+ {
+  "act": "XIV-2729",
+  "dok_nr": "XIV-2729",
+  "from_article": "3",
+  "target_dok": "I-1593",
+  "target_did": "TAR.E9CE9C91C255",
+  "keys": [
+   "4"
+  ],
+  "part": "2",
+  "repeal_date": "2016-09-01",
+  "ref_date": "2025-12-31",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-01-01T00:00:00",
+  "edition_to": "2025-12-31T00:00:00",
+  "ctxs": [
+   "Papildyti 4 straipsnio 2 dalį 6 punktu: „6) ne mažiau kaip 90 dienų daly"
+  ]
+ },
+ {
+  "act": "XIV-2783",
+  "dok_nr": "XIV-2783",
+  "from_article": "29",
+  "target_dok": "XI-329",
+  "target_did": "TAR.B77E00EAEBEB",
+  "keys": [
+   "23"
+  ],
+  "part": "1",
+  "repeal_date": "2021-01-01",
+  "ref_date": "2024-06-20",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2022-01-01T00:00:00",
+  "edition_to": "2024-07-14T00:00:00",
+  "ctxs": [
+   " vieta); 2) bylos dėl ekonominės sankcijos skyrimo nagrinėjimo vieta, data, laikas; 3) šio įstatymo 23 straipsnio 1 dalies 1 punkte nurodyti pažeidėjo duomenys;"
+  ]
+ },
+ {
+  "act": "XIV-2784",
+  "dok_nr": "XIV-2784",
+  "from_article": "41",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "13"
+  ],
+  "part": null,
+  "repeal_date": "2013-01-01",
+  "ref_date": "2024-06-20",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-06-08T00:00:00",
+  "edition_to": "2024-06-30T00:00:00",
+  "ctxs": [
+   "1. Šis įstatymas, išskyrus 2 straipsnį, 6 straipsnio 3, 5 ir 7 dalis, 7, 10 straipsnį, 13 straipsnio 1, 2, 5 ir 7 dalis, 16, 17, 18 ir 22 straipsnius,"
+  ]
+ },
+ {
+  "act": "XIV-2935",
+  "dok_nr": "XIV-2935",
+  "from_article": "1",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "4"
+  ],
+  "part": null,
+  "repeal_date": "2022-01-01",
+  "ref_date": "2024-07-16",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-01T00:00:00",
+  "edition_to": "2024-07-25T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+  ]
+ },
+ {
+  "act": "XIV-3023",
+  "dok_nr": "XIV-3023",
+  "from_article": "1",
+  "target_dok": "XI-2000",
+  "target_did": "TAR.4CF08CA2BA45",
+  "keys": [
+   "13"
+  ],
+  "part": "5",
+  "repeal_date": "2020-01-01",
+  "ref_date": "2024-10-15",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-04-24T00:00:00",
+  "edition_to": "2024-10-24T00:00:00",
+  "ctxs": [
+   "Pakeisti 13 straipsnio 5 dalį ir ją išdėstyti taip: „5. Šio įstatymo 9 s"
+  ]
+ },
+ {
+  "act": "XIV-3128",
+  "dok_nr": "XIV-3128",
+  "from_article": "1",
+  "target_dok": "X-709",
+  "target_did": "TAR.FF33B3BF23DD",
+  "keys": [
+   "2"
+  ],
+  "part": "63",
+  "repeal_date": "2023-11-01",
+  "ref_date": "2024-11-12",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-05-01T00:00:00",
+  "edition_to": "2024-12-31T00:00:00",
+  "ctxs": [
+   "1. Pripažinti netekusia galios 2 straipsnio 63 dalį. 2. Pripažinti netekusia galios 2 straips"
+  ]
+ },
+ {
+  "act": "XIV-3128",
+  "dok_nr": "XIV-3128",
+  "from_article": "1",
+  "target_dok": "X-709",
+  "target_did": "TAR.FF33B3BF23DD",
+  "keys": [
+   "2"
+  ],
+  "part": "64",
+  "repeal_date": "2023-11-01",
+  "ref_date": "2024-11-12",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-05-01T00:00:00",
+  "edition_to": "2024-12-31T00:00:00",
+  "ctxs": [
+   "1. Pripažinti netekusia galios 2 straipsnio 63 dalį. 2. Pripažinti netekusia galios 2 straipsnio 64 dalį."
+  ]
+ },
+ {
+  "act": "XIV-627",
+  "dok_nr": "XIV-627",
+  "from_article": "3",
+  "target_dok": "VIII-1881",
+  "target_did": "TAR.F57794B7899F",
+  "keys": [
+   "5"
+  ],
+  "part": "1",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2026-07-16",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2026-07-01T00:00:00",
+  "edition_to": "2026-09-14T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 5 straipsnio 1 dalį."
+  ]
+ },
+ {
+  "act": "XIV-635",
+  "dok_nr": "XIV-635",
+  "from_article": "60",
+  "target_dok": "IX-2135",
+  "target_did": "TAR.82D8168D3049",
+  "keys": [
+   "63"
+  ],
+  "part": "3",
+  "repeal_date": "2011-08-01",
+  "ref_date": "2021-11-11",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2021-08-02T00:00:00",
+  "edition_to": "2021-11-30T00:00:00",
+  "ctxs": [
+   " radijo dažnių (kanalų) naudojimo terminą, Ryšių reguliavimo tarnyba atsižvelgia į: 1) šio įstatymo 63 straipsnio 3 dalyje nurodytus tikslus; 2) poreikį užtikri"
+  ]
+ },
+ {
+  "act": "XIV-785",
+  "dok_nr": "XIV-785",
+  "from_article": "16",
+  "target_dok": "XII-1869",
+  "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "keys": [
+   "591"
+  ],
+  "part": null,
+  "repeal_date": "2023-06-01",
+  "ref_date": "2024-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-01T00:00:00",
+  "edition_to": "2024-07-01T00:00:00",
+  "ctxs": [
+   "psnio nuostatos netaikomos, jeigu administracinio nusižengimo bylos teisena nutraukiama šio kodekso 591 straipsnio 6 ir 8 punktuose nustatytais pagrindais.“"
+  ]
+ },
+ {
+  "act": "XIV-785",
+  "dok_nr": "XIV-785",
+  "from_article": "22",
+  "target_dok": "XII-1869",
+  "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "keys": [
+   "591"
+  ],
+  "part": null,
+  "repeal_date": "2023-06-01",
+  "ref_date": "2024-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-01T00:00:00",
+  "edition_to": "2024-07-01T00:00:00",
+  "ctxs": [
+   "608 straipsnio 6 dalyje nurodyto nutarimo nutraukti administracinio nusižengimo teiseną šio kodekso 591 straipsnio 1 punkte numatytu pagrindu kopija (nuorašas) "
+  ]
+ },
+ {
+  "act": "XIV-785",
+  "dok_nr": "XIV-785",
+  "from_article": "23",
+  "target_dok": "XII-1869",
+  "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "keys": [
+   "591"
+  ],
+  "part": null,
+  "repeal_date": "2023-06-01",
+  "ref_date": "2024-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-01T00:00:00",
+  "edition_to": "2024-07-01T00:00:00",
+  "ctxs": [
+   "ų atstovai), o šio kodekso 592 straipsnio 5 dalyje nurodytais atvejais – ir prokuroras. Šio kodekso 591 straipsnio 1 punkte nustatytu pagrindu priimtus šio kode"
+  ]
+ },
+ {
+  "act": "XIV-785",
+  "dok_nr": "XIV-785",
+  "from_article": "24",
+  "target_dok": "XII-1869",
+  "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "keys": [
+   "591"
+  ],
+  "part": null,
+  "repeal_date": "2023-06-01",
+  "ref_date": "2024-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-01T00:00:00",
+  "edition_to": "2024-07-01T00:00:00",
+  "ctxs": [
+   "as atliko administracinio nusižengimo tyrimą, nukentėjusysis (ar jų atstovai), taip pat šio kodekso 591 straipsnio 1 punkte nustatytu pagrindu priimtą šio kodek"
+  ]
+ },
+ {
+  "act": "XIV-816",
+  "dok_nr": "XIV-816",
+  "from_article": "1",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "2"
+  ],
+  "part": "17-1",
+  "repeal_date": "2015-12-01",
+  "ref_date": "2021-12-23",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2021-08-12T00:00:00",
+  "edition_to": "2021-12-31T00:00:00",
+  "ctxs": [
+   "likoje ir (arba) socialinių išmokų skyrimas šioms reikmėms, taip pat piniginė pašalpa.“ 2. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+  ]
+ },
+ {
+  "act": "XV-111",
+  "dok_nr": "XV-111",
+  "from_article": "4",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "8"
+  ],
+  "part": "1",
+  "repeal_date": "2025-02-01",
+  "ref_date": "2025-07-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-07-01T00:00:00",
+  "edition_to": "2025-12-15T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 8 straipsnio 1 dalį."
+  ]
+ },
+ {
+  "act": "XV-155",
+  "dok_nr": "XV-155",
+  "from_article": "25",
+  "target_dok": "IX-751",
+  "target_did": "TAR.ED68997709F5",
+  "keys": [
+   "122"
+  ],
+  "part": "3",
+  "repeal_date": "2008-01-01",
+  "ref_date": "2025-04-10",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2023-05-01T00:00:00",
+  "edition_to": "2025-04-30T00:00:00",
+  "ctxs": [
+   "toje valstybėje narėje buvo patiektos iš kitos valstybės narės įsigytos prekės taikant šio Įstatymo 122 straipsnio 3 dalies nuostatas, ir PVM mokėtojus, kuriems"
+  ]
+ },
+ {
+  "act": "XV-33",
+  "dok_nr": "XV-33",
+  "from_article": "1",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "4"
+  ],
+  "part": null,
+  "repeal_date": "2022-01-01",
+  "ref_date": "2024-12-05",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2024-07-26T00:00:00",
+  "edition_to": "2024-12-12T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+  ]
+ },
+ {
+  "act": "XV-330",
+  "dok_nr": "XV-330",
+  "from_article": "49",
+  "target_dok": "XI-1375",
+  "target_did": "TAR.FC7AB69BE291",
+  "keys": [
+   "65"
+  ],
+  "part": "3",
+  "repeal_date": "2017-11-01",
+  "ref_date": "2026-05-05",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2026-05-05T00:00:00",
+  "edition_to": "2026-07-15T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 65 straipsnio 3 dalį."
+  ]
+ },
+ {
+  "act": "XV-348",
+  "dok_nr": "XV-348",
+  "from_article": "5",
+  "target_dok": "IX-1691",
+  "target_did": "TAR.1F58348F79F7",
+  "keys": [
+   "6"
+  ],
+  "part": "6",
+  "repeal_date": "2026-01-01",
+  "ref_date": "2026-01-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2026-01-01T00:00:00",
+  "edition_to": "2026-12-31T00:00:00",
+  "ctxs": [
+   "Pakeisti 6 straipsnio 6 dalį ir ją išdėstyti taip: „6. Asmenys, išskyru"
+  ]
+ },
+ {
+  "act": "XV-348",
+  "dok_nr": "XV-348",
+  "from_article": "32",
+  "target_dok": "IX-1691",
+  "target_did": "TAR.1F58348F79F7",
+  "keys": [
+   "6"
+  ],
+  "part": "6",
+  "repeal_date": "2026-01-01",
+  "ref_date": "2026-01-01",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2026-01-01T00:00:00",
+  "edition_to": "2026-12-31T00:00:00",
+  "ctxs": [
+   "kymo dalyvauti pensijų kaupime pagal iki 2025 m. gruodžio 31 d. galiojusią Pensijų kaupimo įstatymo 6 straipsnio 6 dalį procedūros baigiamos vadovaujantis iki 2"
+  ]
+ },
+ {
+  "act": "XV-373",
+  "dok_nr": "XV-373",
+  "from_article": "6",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "8"
+  ],
+  "part": "3",
+  "repeal_date": "2025-02-01",
+  "ref_date": "2025-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-02-01T00:00:00",
+  "edition_to": "2025-06-30T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 8 straipsnio 3 dalį."
+  ]
+ },
+ {
+  "act": "XV-374",
+  "dok_nr": "XV-374",
+  "from_article": "3",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "3"
+  ],
+  "part": "2",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2025-06-30",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-02-01T00:00:00",
+  "edition_to": "2025-06-30T00:00:00",
+  "ctxs": [
+   "Pripažinti netekusia galios 3 straipsnio 2 dalį."
+  ]
+ },
+ {
+  "act": "XV-512",
+  "dok_nr": "XV-512",
+  "from_article": "38",
+  "target_dok": "VIII-1881",
+  "target_did": "TAR.F57794B7899F",
+  "keys": [
+   "5"
+  ],
+  "part": "1",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2025-11-13",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-10-02T00:00:00",
+  "edition_to": "2025-11-28T00:00:00",
+  "ctxs": [
+   " Šis įstatymas, išskyrus 1 straipsnio 5, 6, 7, 8, 9 dalis, 3 straipsnį, 4 straipsnio 2, 5, 6 dalis, 5 straipsnio 1 dalį, 6 straipsnį, 10 straipsnio 5, 6, 7, 8 d"
+  ]
+ },
+ {
+  "act": "XV-634",
+  "dok_nr": "XV-634",
+  "from_article": "1",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "4"
+  ],
+  "part": null,
+  "repeal_date": "2022-01-01",
+  "ref_date": "2025-12-09",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-07-01T00:00:00",
+  "edition_to": "2025-12-15T00:00:00",
+  "ctxs": [
+   "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+  ]
+ },
+ {
+  "act": "XV-663",
+  "dok_nr": "XV-663",
+  "from_article": "2",
+  "target_dok": "VIII-2032",
+  "target_did": "TAR.A7D82E8EDC6B",
+  "keys": [
+   "4"
+  ],
+  "part": "8",
+  "repeal_date": "2022-01-01",
+  "ref_date": "2025-12-11",
+  "source_file": "amending",
+  "count": 1,
+  "edition_from": "2025-07-01T00:00:00",
+  "edition_to": "2025-12-15T00:00:00",
+  "ctxs": [
+   "Pakeisti 4 straipsnio 8 dalį ir ją išdėstyti taip: „8. Pakeisti 9 strai"
+  ]
+ },
+ {
+  "act": "VIII-1725",
+  "dok_nr": "VIII-1725",
+  "from_article": "6",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "16"
+  ],
+  "part": "4",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2026-07-01",
+  "source_file": "base",
+  "count": 1,
+  "edition_from": "2026-07-01T00:00:00",
+  "edition_to": "2026-10-31T00:00:00",
+  "ctxs": [
+   "dalyje nustatytą minimalų valstybės rinkliavos dydį; 25) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) "
+  ]
+ },
+ {
+  "act": "VIII-1725",
+  "dok_nr": "VIII-1725",
+  "from_article": "6",
+  "target_dok": "IX-2206",
+  "target_did": "TAR.42837E5A79DD",
+  "keys": [
+   "16"
+  ],
+  "part": "5",
+  "repeal_date": "2013-01-01",
+  "ref_date": "2026-07-01",
+  "source_file": "base",
+  "count": 2,
+  "edition_from": "2026-07-01T00:00:00",
+  "edition_to": "2026-10-31T00:00:00",
+  "ctxs": [
+   "straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 5 dalyje numatytais atvejais, kai prašymus pat",
+   "stybė Lietuvos Respublikos piliečiams taiko ne mažiau palankias sąlygas, negu numatyta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 27) Neteko galios nuo 2"
+  ]
+ }
+]

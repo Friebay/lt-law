@@ -30,6 +30,8 @@ passes at repo root (Lean 4.36.0, no `sorry`/`native_decide`). Reports: `docs/ST
 
 LT-006..009: corpus-scale discoveries, Lean in `LtLaw/RepertiNew.lean`, generator
 `scripts/gen_lean_new.py` (dedupes spurious empty duplicate headings; IX-751 has one).
+LT-010..012: batch-1 temporal promotions, Lean in `LtLaw/RepertiBatch1.lean`,
+generator `scripts/gen_lean_batch1.py` (see `docs/BATCH1_REPORT.md`).
 
 Retracted earlier claim: DK art. 137 is **not** missing (HTML digit-split artefact;
 exists in DOCX). All other Step-1 routing errors were parser artefacts — see STEP1_REPORT.
@@ -112,13 +114,15 @@ regenerable data above.
    (4,192 temporal artefacts confirmed; 103 repealed-before-date + 2,964 absent-at-date
    candidates pending adjudication); LT-006..009 Lean-proved. `lake build` 38 jobs OK.
 
-1. **Adjudicate temporal candidates** (backlog, `docs/TEMPORAL_REPORT.md`): sample ~100
-   genuine rows stratified by class, hand-check against e-TAR edition DOCX (via
-   `suvestines_id` actualedition URLs from `suvestine_targets.json`), promote only
-   hand-verified rows via `scripts/gen_lean_new.py` pattern; group by repealing act.
-   Known artefact mechanisms inside genuine rows: wrong-target fuzzy matches,
-   same-law-created provisions, early-edition HTML extraction misses, bibliography/
-   entry-into-force final provisions.
+1. **Temporal candidates:** batch 1 DONE (2026-12-11, `docs/BATCH1_REPORT.md`):
+   103 repealed-before-date rows → 96 groups → 3 promoted (LT-010 XII-1818→BVK 149/150,
+   LT-011 XIV-635→IX-2135 63(3), LT-012 XIV-2406→VIII-450 art.11; Lean in
+   `LtLaw/RepertiBatch1.lean`, `scripts/gen_lean_batch1.py`, 46-job build OK).
+   Key adjudication rule learned: use citing act **adoption** date vs repeal date
+   (XI-1480/XIV-785 demoted: adopted before repeal = spent instructions, not errors);
+   demote same-law repealers, entry-into-force lists, unnumbered-article conventions.
+   Next: batch 2 = absent-at-date rows (2,964) with same method (scripts/batch1_*.py
+   patterns; evidence `data/batch1_verdicts.json`).
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified
