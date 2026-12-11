@@ -111,7 +111,11 @@ deadline arithmetic: +1 verified impossible date S-002 XI-1923 (Kėdainių LEZ).
 3. Proper duplicate-definition check (sentence-aligned definitional sentences).
 4. Deadline arithmetic in final provisions (entry dates vs adoption — XI-1924 pattern).
 
-### C. Lexifina-style deep semantic pilot (scoped)
+### C. Lexifina-style deep semantic pilot (scoped) — DONE (DK scope, negative result)
+
+DK double-read (`docs/SEMANTIC_DK_REPORT.md`): 53 definitions, 0 duplicate-definition
+conflicts, 7 benign cycle pairs, deadline families consistent; consistency theorems
+in `LtLaw/SemanticDK.lean` (48-job build). No conflicts found to prove.
 
 Pick 1–2 codes (e.g. DK or ANK): double-read extraction (LLM + human, or two passes)
 of definitions/obligations/deadlines into Lean structures; prove 2–3 conflicts.

@@ -19,3 +19,4 @@ import LtLaw.Gen.IX994
 import LtLaw.Gen.IX2135
 import LtLaw.Gen.VIII450
 import LtLaw.RepertiBatch1
+import LtLaw.SemanticDK

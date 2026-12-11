@@ -1,0 +1,498 @@
+{
+ "definitions_extracted": 53,
+ "distinct_terms": 53,
+ "duplicate_candidates": [],
+ "cycles2": [
+  {
+   "a": "verslo perdavėjas",
+   "b": "verslo perėmėjas"
+  },
+  {
+   "a": "laikinasis darbuotojas",
+   "b": "laikinojo įdarbinimo įmonė"
+  },
+  {
+   "a": "laikinojo darbo naudotojas",
+   "b": "laikinasis darbuotojas"
+  },
+  {
+   "a": "laikinojo darbo naudotojas",
+   "b": "Laikinojo darbo sutartis"
+  },
+  {
+   "a": "laikinojo darbo naudotojas",
+   "b": "laikinojo įdarbinimo įmonė"
+  },
+  {
+   "a": "Laikinojo darbo sutartis",
+   "b": "laikinasis darbuotojas"
+  },
+  {
+   "a": "Laikinojo darbo sutartis",
+   "b": "laikinojo įdarbinimo įmonė"
+  }
+ ],
+ "period_sentences": [
+  {
+   "art": "72-1",
+   "n": 10,
+   "unit": "darbo dienų",
+   "sentence": "Valstybinė darbo inspekcija per 10 darbo dienų nuo šio prašymo gavimo dienos priima vieną iš šių sprendimų ir ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo dienos praneša darbdaviui, kad: 1) darbdavys atitinka šio straipsnio 1 dalies 1–6 punktuose nurodytus kriterijus ir bus įrašytas į laikinojo įdarbinimo įmonių sąrašą; 2) darbdavys nea"
+  },
+  {
+   "art": "72-1",
+   "n": 2,
+   "unit": "darbo dienas",
+   "sentence": "Valstybinė darbo inspekcija per 10 darbo dienų nuo šio prašymo gavimo dienos priima vieną iš šių sprendimų ir ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo dienos praneša darbdaviui, kad: 1) darbdavys atitinka šio straipsnio 1 dalies 1–6 punktuose nurodytus kriterijus ir bus įrašytas į laikinojo įdarbinimo įmonių sąrašą; 2) darbdavys nea"
+  }
+ ],
+ "definitions_sample": [
+  {
+   "term": "šis kodeksas",
+   "key": [
+    "sis",
+    "kodeks"
+   ],
+   "art": "1",
+   "sentence": "Lietuvos Respublikos darbo kodeksas (toliau – šis kodeksas) reglamentuoja individualiuosius darbo santykius, kurie atsiranda sudarius darbo sutartį šio kodekso nustatyta tvarka.",
+   "source": "marker"
+  },
+  {
+   "term": "Lietuvos Respublikos darbo kodeksas (toliau",
+   "key": [
+    "lietuv",
+    "respublik",
+    "darb",
+    "kodeks",
+    "tol"
+   ],
+   "art": "1",
+   "sentence": "Lietuvos Respublikos darbo kodeksas (toliau – šis kodeksas) reglamentuoja individualiuosius darbo santykius, kurie atsiranda sudarius darbo sutartį šio kodekso nustatyta tvarka.",
+   "source": "dash"
+  },
+  {
+   "term": "vaikas",
+   "key": [
+    "vaik"
+   ],
+   "art": "2",
+   "sentence": "Darbo santykiai reglamentuojami vadovaujantis teisinio apibrėžtumo, teisėtų lūkesčių apsaugos ir visokeriopos darbo teisių gynybos, saugių ir sveikatai nekenksmingų darbo sąlygų sudarymo, darbo santykių stabilumo, laisvės pasirinkti darbą, teisingo apmokėjimo už darbą, darbo teisės subjektų lygybės, nepaisant jų lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos, sveikatos būklės, ketinimo turėti vaiką (vaikų), įvaikį (įvaikių), globotinį (globotinių), rūpintinį (rūpintinių) (toliau – vaikas), santuokinės ir šeiminės padėties, priklausymo politinėms partijoms, profesinėms sąjungoms ir asociacijoms, aplinkybių, nesusijusių su darbuotojų dalykinėmis savybėmis, asociacijų laisvės, laisvų kolektyvinių derybų ir teisės imtis kolektyvinių veiksmų principais.",
+   "source": "marker"
+  },
+  {
+   "term": "Ieškinio senatis",
+   "key": [
+    "ieskin",
+    "senat"
+   ],
+   "art": "15",
+   "sentence": "Ieškinio senatis – įstatymų nustatytas laiko tarpas (terminas), per kurį asmuo gali apginti savo pažeistas teises pareikšdamas ieškinį ar pateikdamas prašymą išnagrinėti darbo ginčą.",
+   "source": "dash"
+  },
+  {
+   "term": "Valstybinė darbo inspekcija",
+   "key": [
+    "valstybin",
+    "darb",
+    "inspekcij"
+   ],
+   "art": "18",
+   "sentence": "Šio kodekso ir kitų darbo teisės normų vykdymą pagal teisės aktų nustatytą kompetenciją kontroliuoja ir jų pažeidimų prevenciją vykdo Lietuvos Respublikos valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinė darbo inspekcija) ir kitos institucijos.",
+   "source": "marker"
+  },
+  {
+   "term": "Vidutinis darbdavio darbuotojų skaičius",
+   "key": [
+    "vidutin",
+    "darbdav",
+    "darbuotoj",
+    "skaic"
+   ],
+   "art": "22",
+   "sentence": "Vidutinis darbdavio darbuotojų skaičius – su darbdaviu galiojančiais darbo santykiais ilgiau kaip tris mėnesius susijusių darbuotojų skaičius.",
+   "source": "dash"
+  },
+  {
+   "term": "Vidutinis darbovietės darbuotojų skaičius",
+   "key": [
+    "vidutin",
+    "darboviet",
+    "darbuotoj",
+    "skaic"
+   ],
+   "art": "22",
+   "sentence": "Vidutinis darbovietės darbuotojų skaičius – su darbdaviu galiojančiais darbo santykiais ilgiau kaip tris mėnesius susijusių toje darbovietėje dirbančių darbuotojų skaičius.",
+   "source": "dash"
+  },
+  {
+   "term": "Darbdavys, kurio vidutinis darbuotojų skaičius",
+   "key": [
+    "darbdav",
+    "kur",
+    "vidutin",
+    "darbuotoj",
+    "skaic"
+   ],
+   "art": "23",
+   "sentence": "Darbdavys, kurio vidutinis darbuotojų skaičius – daugiau kaip dvidešimt, pareikalavus darbo tarybai, o jeigu jos nėra, – darbdavio lygmeniu veikiančiai profesinei sąjungai, privalo teikti bent kartą per metus atnaujinamą informaciją: 1) apie darbuotojų, išskyrus vadovaujamas pareigas einančius darbuotojus, nuasmenintus duomenis apie vidutinį darbo užmokestį pagal pareigybių grupes ir lytį, jeigu p",
+   "source": "dash"
+  },
+  {
+   "term": "Vienas darbo užmokesčio sąlygas nustatantis šaltinis",
+   "key": [
+    "vien",
+    "darb",
+    "uzmokest",
+    "salyg",
+    "nustatyt",
+    "saltin"
+   ],
+   "art": "26",
+   "sentence": "Vienas darbo užmokesčio sąlygas nustatantis šaltinis – toks šaltinis, pagal kurį daugiau nei vienai patronuojančios bendrovės, kaip ji apibrėžiama Lietuvos Respublikos akcinių bendrovių įstatyme, dukterinei bendrovei ar įmonei centralizuotai nustatomos atitinkamos lyginant darbuotojus svarbios darbo užmokesčio sąlygos, nurodytos šio kodekso 140 straipsnyje; 3) jeigu darbovietėje nėra kito tokį pat",
+   "source": "dash"
+  },
+  {
+   "term": "Būtinosios darbo sutarties sąlygos",
+   "key": [
+    "butin",
+    "darb",
+    "sutart",
+    "salygot"
+   ],
+   "art": "33",
+   "sentence": "Būtinosios darbo sutarties sąlygos – sąlygos (darbo funkcija, darbo apmokėjimo sąlygos ir darbovietė), dėl kurių susitarus laikoma, kad darbo sutartis yra sudaryta.",
+   "source": "dash"
+  },
+  {
+   "term": "Papildomos darbo sutarties sąlygos",
+   "key": [
+    "papildom",
+    "darb",
+    "sutart",
+    "salygot"
+   ],
+   "art": "33",
+   "sentence": "Papildomos darbo sutarties sąlygos – darbo sutarties šalių susitarimu nustatomos darbo sąlygos, kurios sukonkretina darbo teisės normas arba įtvirtina joms neprieštaraujantį darbo sutarties šalių susitarimą dėl darbo.",
+   "source": "dash"
+  },
+  {
+   "term": "Pagrindas darbdaviui nustatyti dalinį darbą",
+   "key": [
+    "pagrind",
+    "darbdav",
+    "nustatyt",
+    "dalin",
+    "darb"
+   ],
+   "art": "48",
+   "sentence": "Pagrindas darbdaviui nustatyti dalinį darbą – Valstybinio socialinio draudimo fondo administravimo įstaigos sprendimas dėl dalinio darbo išmokos skyrimo.",
+   "source": "dash"
+  },
+  {
+   "term": "verslo perdavėjas",
+   "key": [
+    "versl",
+    "perdavej"
+   ],
+   "art": "51",
+   "sentence": "Jeigu sandorio, teisės akto ar kelių sandorių arba teisės aktų pagrindu verslas ar jo dalis iš vieno darbdavio (toliau – verslo perdavėjas) pereina kitam subjektui (toliau – verslo perėmėjas), jam savaime pereina to verslo ar jo dalies darbuotojų darbo santykiai.",
+   "source": "marker"
+  },
+  {
+   "term": "verslo perėmėjas",
+   "key": [
+    "versl",
+    "peremej"
+   ],
+   "art": "51",
+   "sentence": "Jeigu sandorio, teisės akto ar kelių sandorių arba teisės aktų pagrindu verslas ar jo dalis iš vieno darbdavio (toliau – verslo perdavėjas) pereina kitam subjektui (toliau – verslo perėmėjas), jam savaime pereina to verslo ar jo dalies darbuotojų darbo santykiai.",
+   "source": "marker"
+  },
+  {
+   "term": "senatvės pensijos amžius",
+   "key": [
+    "senatv",
+    "pensij",
+    "amz"
+   ],
+   "art": "56",
+   "sentence": "– specialusis nuolatinės slaugos ar specialusis nuolatinės priežiūros (pagalbos) poreikis); 4) pagal neterminuotą darbo sutartį dirbantis darbuotojas sukako socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius) dirbdamas pas tą darbdavį.",
+   "source": "marker"
+  },
+  {
+   "term": "Užimtumo tarnyba",
+   "key": [
+    "uzimtum",
+    "tarnyb"
+   ],
+   "art": "63",
+   "sentence": "Apie numatomą grupės darbuotojų atleidimą darbdavys privalo raštu pranešti Užimtumo tarnybai prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka, pasibaigus konsultacijoms su darbo taryba ar darbdavio lygmeniu veikiančia profesine sąjunga, ir ne vėliau kaip prieš trisdešimt dienų iki darbo santykių pasibaigimo, bet ne vėliau kaip įspėdamas grupės darbuotojus apie jų atleidimą.",
+   "source": "marker"
+  },
+  {
+   "term": "Mirus darbdaviui",
+   "key": [
+    "mir",
+    "darbdav"
+   ],
+   "art": "65",
+   "sentence": "Mirus darbdaviui – fiziniam asmeniui, darbo sutarties pasibaigimas įforminamas Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka.",
+   "source": "dash"
+  },
+  {
+   "term": "Terminuota darbo sutartis",
+   "key": [
+    "terminuot",
+    "darb",
+    "sutart"
+   ],
+   "art": "67",
+   "sentence": "Terminuota darbo sutartis – darbo sutartis, sudaroma tam tikram laikui arba tam tikrų darbų atlikimo laikui.",
+   "source": "dash"
+  },
+  {
+   "term": "laikinasis darbuotojas",
+   "key": [
+    "laikin",
+    "darbuotoj"
+   ],
+   "art": "72",
+   "sentence": "Laikinojo darbo sutartis – darbuotojo (toliau – laikinasis darbuotojas) ir darbdavio (toliau – laikinojo įdarbinimo įmonė) susitarimas, pagal kurį laikinasis darbuotojas įsipareigoja tam tikrą laiką atlikti darbo veiklą laikinojo įdarbinimo įmonės nurodyto asmens (toliau –laikinojo darbo naudotojas) naudai ir jam būdamas pavaldus, o laikinojo įdarbinimo įmonė įsipareigoja už tai atlyginti.",
+   "source": "marker"
+  },
+  {
+   "term": "laikinojo įdarbinimo įmonė",
+   "key": [
+    "laikin",
+    "idarbinim",
+    "imon"
+   ],
+   "art": "72",
+   "sentence": "Laikinojo darbo sutartis – darbuotojo (toliau – laikinasis darbuotojas) ir darbdavio (toliau – laikinojo įdarbinimo įmonė) susitarimas, pagal kurį laikinasis darbuotojas įsipareigoja tam tikrą laiką atlikti darbo veiklą laikinojo įdarbinimo įmonės nurodyto asmens (toliau –laikinojo darbo naudotojas) naudai ir jam būdamas pavaldus, o laikinojo įdarbinimo įmonė įsipareigoja už tai atlyginti.",
+   "source": "marker"
+  },
+  {
+   "term": "laikinojo darbo naudotojas",
+   "key": [
+    "laikin",
+    "darb",
+    "naudotoj"
+   ],
+   "art": "72",
+   "sentence": "Laikinojo darbo sutartis – darbuotojo (toliau – laikinasis darbuotojas) ir darbdavio (toliau – laikinojo įdarbinimo įmonė) susitarimas, pagal kurį laikinasis darbuotojas įsipareigoja tam tikrą laiką atlikti darbo veiklą laikinojo įdarbinimo įmonės nurodyto asmens (toliau –laikinojo darbo naudotojas) naudai ir jam būdamas pavaldus, o laikinojo įdarbinimo įmonė įsipareigoja už tai atlyginti.",
+   "source": "marker"
+  },
+  {
+   "term": "Laikinojo darbo sutartis",
+   "key": [
+    "laikin",
+    "darb",
+    "sutart"
+   ],
+   "art": "72",
+   "sentence": "Laikinojo darbo sutartis – darbuotojo (toliau – laikinasis darbuotojas) ir darbdavio (toliau – laikinojo įdarbinimo įmonė) susitarimas, pagal kurį laikinasis darbuotojas įsipareigoja tam tikrą laiką atlikti darbo veiklą laikinojo įdarbinimo įmonės nurodyto asmens (toliau –laikinojo darbo naudotojas) naudai ir jam būdamas pavaldus, o laikinojo įdarbinimo įmonė įsipareigoja už tai atlyginti.",
+   "source": "dash"
+  },
+  {
+   "term": "pameistrys",
+   "key": [
+    "pameistr"
+   ],
+   "art": "81",
+   "sentence": "Pameistrystės darbo sutartis sudaroma priimant į darbą asmenį, siekiantį darbo vietoje įgyti profesijai reikalingą kvalifikaciją ar kompetencijų pameistrystės mokymo organizavimo forma (toliau – pameistrys).",
+   "source": "marker"
+  },
+  {
+   "term": "juridinio asmens vadovas",
+   "key": [
+    "juridin",
+    "asm",
+    "vadov"
+   ],
+   "art": "101",
+   "sentence": "Su juridinio asmens vienasmeniu valdymo organu – fiziniu asmeniu (toliau – juridinio asmens vadovas), dirbančiu atlygintinai, privalo būti sudaryta darbo sutartis, išskyrus mažųjų bendrijų ir individualiųjų įmonių vadovus.",
+   "source": "marker"
+  },
+  {
+   "term": "Su juridinio asmens vienasmeniu valdymo organu",
+   "key": [
+    "su",
+    "juridin",
+    "asm",
+    "vien",
+    "valdym",
+    "organ"
+   ],
+   "art": "101",
+   "sentence": "Su juridinio asmens vienasmeniu valdymo organu – fiziniu asmeniu (toliau – juridinio asmens vadovas), dirbančiu atlygintinai, privalo būti sudaryta darbo sutartis, išskyrus mažųjų bendrijų ir individualiųjų įmonių vadovus.",
+   "source": "dash"
+  },
+  {
+   "term": "Su fiziniais asmenimis",
+   "key": [
+    "su",
+    "fizin",
+    "asm"
+   ],
+   "art": "101",
+   "sentence": "Su fiziniais asmenimis – juridinio asmens kolegialaus valdymo ar priežiūros organų nariais – darbo sutartys nesudaromos.",
+   "source": "dash"
+  },
+  {
+   "term": "Darbo laikas",
+   "key": [
+    "darb",
+    "laik"
+   ],
+   "art": "111",
+   "sentence": "Darbo laikas – bet koks laikas, kuriuo darbuotojas yra darbdavio žinioje ar atlieka pareigas pagal darbo sutartį.",
+   "source": "dash"
+  },
+  {
+   "term": "Darbo laiko režimas",
+   "key": [
+    "darb",
+    "laik",
+    "rezim"
+   ],
+   "art": "113",
+   "sentence": "Darbo laiko režimas – darbo laiko normos paskirstymas per darbo dieną (pamainą), savaitę, mėnesį ar kitą apskaitinį laikotarpį, kuris negali viršyti trijų paeiliui einančių mėnesių.",
+   "source": "dash"
+  },
+  {
+   "term": "Nakties laikas",
+   "key": [
+    "nakt",
+    "laik"
+   ],
+   "art": "117",
+   "sentence": "Nakties laikas – kalendorinis laikas nuo dvidešimt antros valandos iki šeštos valandos.",
+   "source": "dash"
+  },
+  {
+   "term": "Maksimali viršvalandžių trukmė per metus",
+   "key": [
+    "maksimal",
+    "virsvalandz",
+    "trukm",
+    "per",
+    "met"
+   ],
+   "art": "119",
+   "sentence": "Maksimali viršvalandžių trukmė per metus – vienas šimtas aštuoniasdešimt valandų.",
+   "source": "dash"
+  },
+  {
+   "term": "Poilsio laikas",
+   "key": [
+    "poils",
+    "laik"
+   ],
+   "art": "122",
+   "sentence": "Poilsio laikas – laisvas nuo darbo laikas.",
+   "source": "dash"
+  },
+  {
+   "term": "Poilsio diena",
+   "key": [
+    "poils",
+    "dien"
+   ],
+   "art": "124",
+   "sentence": "Poilsio diena – diena, kurią nedirbama pagal darbo laiko režimą.",
+   "source": "dash"
+  },
+  {
+   "term": "Kasmetinės atostogos",
+   "key": [
+    "kasmetin",
+    "atostog"
+   ],
+   "art": "126",
+   "sentence": "Kasmetinės atostogos – laisvas nuo darbo laikas, suteikiamas darbuotojui pailsėti ir darbingumui susigrąžinti, mokant jam atostoginius.",
+   "source": "dash"
+  },
+  {
+   "term": "Darbuotojoms suteikiamos nėštumo ir gimdymo atostogos",
+   "key": [
+    "darbuotoj",
+    "suteikt",
+    "nestum",
+    "ir",
+    "gimdym",
+    "atostog"
+   ],
+   "art": "132",
+   "sentence": "Darbuotojoms suteikiamos nėštumo ir gimdymo atostogos – septyniasdešimt kalendorinių dienų iki gimdymo ir penkiasdešimt šešios kalendorinės dienos po gimdymo (komplikuoto gimdymo atveju arba gimus dviem ir daugiau vaikų – septyniasdešimt kalendorinių dienų).",
+   "source": "dash"
+  },
+  {
+   "term": "Darbo užmokestis",
+   "key": [
+    "darb",
+    "uzmokest"
+   ],
+   "art": "139",
+   "sentence": "Darbo užmokestis – atlyginimas už darbą, darbuotojo atliekamą pagal darbo sutartį.",
+   "source": "dash"
+  },
+  {
+   "term": "Toks pats darbas",
+   "key": [
+    "toks",
+    "pats",
+    "darb"
+   ],
+   "art": "140",
+   "sentence": "Toks pats darbas – atlikimas darbo veiklos, pagal objektyvius kriterijus vienodos ar tiek panašios į kitą darbo veiklą, kad abu darbuotojai gali būti sukeisti vietomis ir darbdavys dėl to nepatirtų didesnių sąnaudų.",
+   "source": "dash"
+  },
+  {
+   "term": "Vienodos vertės darbas",
+   "key": [
+    "vien",
+    "vertet",
+    "darb"
+   ],
+   "art": "140",
+   "sentence": "Vienodos vertės darbas – darbas, kuris, vertinant pagal šio straipsnio 3 dalyje nustatytus objektyvius ir lyties požiūriu neutralius kriterijus, laikomas tokios pat vertės kaip kitas palyginamasis darbas.",
+   "source": "dash"
+  },
+  {
+   "term": "Socialinės partnerystės šalimis",
+   "key": [
+    "socialin",
+    "partneryst",
+    "sal"
+   ],
+   "art": "162",
+   "sentence": "Socialinės partnerystės šalimis – socialiniais partneriais – laikomi darbuotojų atstovai ir darbdavių atstovai bei jų organizacijos, o partnerystės darbdavio (ar atitinkamais atvejais – darbovietės) lygmeniu – darbdavys ir darbuotojų atstovai.",
+   "source": "dash"
+  },
+  {
+   "term": "darbuotojų atstovavimą įgyvendinantys asmenys",
+   "key": [
+    "darbuotoj",
+    "atstovavim",
+    "igyvendint",
+    "asm"
+   ],
+   "art": "168",
+   "sentence": "Darbdavio lygmeniu veikiančių profesinių sąjungų valdymo organų ir darbo tarybų nariai, taip pat darbuotojų patikėtinis (toliau – darbuotojų atstovavimą įgyvendinantys asmenys) pareigas paprastai atlieka darbo metu.",
+   "source": "marker"
+  },
+  {
+   "term": "Darbdavys sudaro sąlygas savo darbuotojų",
+   "key": [
+    "darbdav",
+    "sudaryt",
+    "salyg",
+    "sav",
+    "darbuotoj"
+   ],
+   "art": "168",
+   "sentence": "Darbdavys sudaro sąlygas savo darbuotojų – darbuotojų atstovavimą įgyvendinančių asmenų – mokymui ir švietimui.",
+   "source": "dash"
+  }
+ ]
+}
