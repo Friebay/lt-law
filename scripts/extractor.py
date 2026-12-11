@@ -257,8 +257,9 @@ EU_PHRASES = ['reglamento', 'reglamentas', 'direktyvos', 'direktyva', 'pagrindų
               'europos sąjungos sutarties', 'europos sąjungos veikimo sutarties']
 # generic named-act indicator: "<X> įstatymo/kodekso" followed by quote / Nr. / article number /
 # capitalised title word. Excludes "šio įstatymo" (SELF handled by TARGET_PHRASES).
-GENERIC_LAW_RE = re.compile(r'(?<!šio )(?<!šiame )(?<![A-Za-zĄČĘĖĮŠŲŪŽ])(?:įstatym\w*|kodeks\w*)(?:\s+(?:„[^“]{2,}“|"[^"]{2,}"|nr\.?\s*[A-Z0-9]|\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*(?:\s+ir\s+\d[\d.\-]*)?\s+straipsni|[IVX]{1,5}\s+skyriaus\b[^0-9]{0,60}?\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*\s+straipsni|[A-ZĄČĘĖĮŠŲŪŽ][A-Za-zĄČĘĖĮŠŲŪŽ]+\s+(?:įstatym|kodeks)))', re.I)
+GENERIC_LAW_RE = re.compile(r'(?<!šio )(?<!šiame )(?<![A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž])(?:[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž][A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž\-]*[\s,]+){1,3}?(?:įstatym\w*|kodeks\w*)(?:\s+(?:„[^“]{2,}“|"[^"]{2,}"|nr\.?\s*[A-Z0-9]|\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*(?:\s+ir\s+\d[\d.\-]*)?\s+straipsni|[IVX]{1,5}\s+skyriaus\b[^0-9]{0,60}?\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*\s+straipsni))')
 BARE_KODEKSO_RE = re.compile(r'(?<![A-Za-zĄČĘĖĮŠŲŪŽ])Kodekso(?![A-Za-zĄČĘĖĮŠŲŪŽ])')
+BARE_ISTATYMO_RE = re.compile(r'(?<![A-Za-zĄČĘĖĮŠŲŪŽ])Įstatym\w*')
 SAMPLE_CODES = {'CK', 'BK', 'BPK', 'CPK', 'DK', 'ANK', 'KEL', 'VVT'}
 
 def classify_at_v1(s, pos, selfkey):
@@ -330,12 +331,12 @@ def classify_at(s, pos, selfkey, ctx=None):
     # generic named act (any "X įstatymo ..."), low priority: sample/SELF phrases win ties.
     # Match on text extended past pos: the required following context ("6 straipsnio")
     # is the reference itself, so it is not inside seg. Head must end at/before pos.
-    seg_ext = s[ss:pos + 80].lower()
+    seg_ext = s[ss:pos + 80]
     gen_end = -1
     for mm in GENERIC_LAW_RE.finditer(seg_ext):
-        mhead = re.match(r'(?:įstatym\w*|kodeks\w*)', seg_ext[mm.start():])
-        if mhead and mm.start() + len(mhead.group(0)) <= len(seg):
-            gen_end = max(gen_end, mm.start() + len(mhead.group(0)))
+        mhead = re.search(r'(?:įstatym\w*|kodeks\w*)', mm.group(0))
+        if mhead and mm.start() + mhead.end() <= len(seg):
+            gen_end = max(gen_end, mm.start() + mhead.end())
     if gen_end >= 0: cands.append((gen_end, 1, 'OTHERLAW'))
     # bare capitalised "Kodekso" = own code when citing act is a code (G1)
     bk = None
@@ -343,6 +344,13 @@ def classify_at(s, pos, selfkey, ctx=None):
         bk = mm.end()
     if bk is not None:
         cands.append((bk, 2, 'SELF' if self_is_code else 'OTHERLAW'))
+    # bare capitalised "Įstatymo" = generic this-law reference (never a named other law);
+    # in amending quoted text the quote rule below remaps SELF -> TARGET
+    bi = None
+    for mm in BARE_ISTATYMO_RE.finditer(seg):
+        bi = mm.end()
+    if bi is not None:
+        cands.append((bi, 2, 'SELF'))
     best = None; best_key = (-1, -1)
     for end, pri, t in cands:
         if (end, pri) > best_key: best_key = (end, pri); best = t
@@ -371,11 +379,11 @@ def classify_at(s, pos, selfkey, ctx=None):
             p = win.rfind(phrase)
             if p >= 0 and (p + len(phrase), 3) > (be2, b2pri): be2 = p + len(phrase); b2pri = 3; b2 = target
         gen2 = -1
-        win_ext = s[win_start:pos + 80].lower()
+        win_ext = s[win_start:pos + 80]
         for mm in GENERIC_LAW_RE.finditer(win_ext):
-            mhead = re.match(r'(?:įstatym\w*|kodeks\w*)', win_ext[mm.start():])
-            if mhead and mm.start() + len(mhead.group(0)) <= len(win):
-                gen2 = max(gen2, mm.start() + len(mhead.group(0)))
+            mhead = re.search(r'(?:įstatym\w*|kodeks\w*)', mm.group(0))
+            if mhead and mm.start() + mhead.end() <= len(win):
+                gen2 = max(gen2, mm.start() + mhead.end())
         if gen2 > be2: b2 = 'OTHERLAW'; be2 = gen2
         for x in EU_PHRASES:
             p = win.rfind(x)

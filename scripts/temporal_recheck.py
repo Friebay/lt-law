@@ -63,9 +63,9 @@ def main():
                 f, t = d10(e.get('from')), d10(e.get('to'))
                 if ref_date and (not f or f <= ref_date) and (not t or ref_date <= t):
                     ed = e; break
-            if ed is None:
-                rec['temporal_class'] = 'no_edition_at_date'
-                rows_out.append(rec); counts['no_edition_at_date'] += 1; continue
+            if ed is None or not ed.get('articles'):
+                rec['temporal_class'] = 'extraction_empty_edition'
+                rows_out.append(rec); counts['extraction_empty_edition'] += 1; continue
             rec['edition_from'] = ed.get('from'); rec['edition_to'] = ed.get('to')
             cls = None
             for k in r['keys']:

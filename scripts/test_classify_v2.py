@@ -27,6 +27,8 @@ CASES = [
     ('pair under named law', 'nutrauktos Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 37 ir 38 straipsniuose numatytais pagrindais', '37', 'rand_VIII-724', {}, 'OTHERLAW'),
     ('BPK308 multi-comma list', 'pagal BPK 258 straipsnio 2 dalį ir Bausmių vykdymo kodekso 67, 68, 69 straipsniuose numatytą tvarką', '67', 'BPK', {}, 'OTHERLAW'),
     ('G9 skyriaus intervening', 'skundą dėl Lietuvos Respublikos elektroninių ryšių įstatymo IX skyriaus, išskyrus 73 straipsnio 5 dalį, 76 straipsnio 7 dalį', '73', 'rand_I-1374', {}, 'OTHERLAW'),
+    ('bare Įstatymo base -> self', 'išmokamos Įstatymo 4 straipsnio 4 dalies 1 punkte nurodytos sumos', '4', 'rand_X', {}, 'SELF'),
+    ('bare Įstatymo amending quote -> TARGET', 'Pakeisti 53 straipsnio 3 dalį ir ją išdėstyti taip: „2. Įstatymo 2 straipsnio 18 dalies nuostatos įsigalioja“', '2', 'rand_X', {'amending_target': 'T'}, 'TARGET'),
 ]
 
 def test_identifiers():
