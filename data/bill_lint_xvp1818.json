@@ -1,0 +1,387 @@
+{
+ "bill": "XVP-1818(2)",
+ "title": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo Nr. I-1495 1, 2, 3, 5, 7, 8 straipsnių, 1 ir 2 priedų pakeitimo įstatymas",
+ "ref_date": "2026-11-12",
+ "source_url": "https://e-seimas.lrs.lt/rs/legalact/TAP/00eef630de9511f1a41b93970e21a366/format/MSO2010_DOCX/",
+ "amending_target": {
+  "dok_nr": "I-1495",
+  "how": "title_nr:I-1495"
+ },
+ "articles_parsed": 8,
+ "refs": 20,
+ "counts_prefix": {
+  "resolved_target_in_force|prov_ok": 15,
+  "resolved_otherlaw_in_force|prov_ok": 1,
+  "resolved_otherlaw_in_force|prov_repealed_placeholder": 4
+ },
+ "flag_count": 4,
+ "temporal_counts": {
+  "temporal_artefact_exists_at_date": 15,
+  "no_target_table": 1,
+  "genuine_repealed_before_date": 4
+ },
+ "results": [
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "1"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 1 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio įstatymo nuo",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "6"
+   ],
+   "target": "OTHERLAW",
+   "part": null,
+   "points": [],
+   "ctx": "astruktūros, nurodytos Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 6 straipsnio 10 punkte nurodytame sąraše, statybai, šioje kari",
+   "target_row": {
+    "dok_nr": "I-1623",
+    "pavadinimas": "Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_ok",
+   "temporal": "no_target_table"
+  },
+  {
+   "from_article": "2",
+   "kind": "single",
+   "keys": [
+    "2"
+   ],
+   "target": "TARGET",
+   "part": "17",
+   "points": [],
+   "ctx": "1. Pripažinti netekusia galios 2 straipsnio 17 dalį. 2. Pakeisti 2 straipsnio 18 dalį ir ją i",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "2",
+   "kind": "single",
+   "keys": [
+    "2"
+   ],
+   "target": "TARGET",
+   "part": "18",
+   "points": [],
+   "ctx": "1. Pripažinti netekusia galios 2 straipsnio 17 dalį. 2. Pakeisti 2 straipsnio 18 dalį ir ją išdėstyti taip: „18. Kitos šiame įs",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "3"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 3 straipsnio 1 dalies 3 punktą ir jį išdėstyti taip: „3) planu",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "3"
+   ],
+   "target": "TARGET",
+   "part": "8-1",
+   "points": [],
+   "ctx": "ministro nustatyta tvarka nustatoma, kad šis poveikis aplinkai gali būti reikšmingas;“. 2. Pakeisti 3 straipsnio 8-1 dalį ir ją išdėstyti taip: „8-1. Fizinis asmu",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "17"
+   ],
+   "target": "OTHERLAW",
+   "part": "3",
+   "points": [],
+   "ctx": "atlikta atranka dėl poveikio aplinkai vertinimo ir galioja bent viena iš Aplinkos apsaugos įstatymo 17 straipsnio 3 dalyje nurodytų sąlygų, privalo atlikti šio įst",
+   "target_row": {
+    "dok_nr": "I-2223",
+    "pavadinimas": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:17",
+   "temporal": "genuine_repealed_before_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "6"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": " iš Aplinkos apsaugos įstatymo 17 straipsnio 3 dalyje nurodytų sąlygų, privalo atlikti šio įstatymo 6 straipsnio 2 dalyje nustatytas funkcijas, privalomas atlieka",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "17"
+   ],
+   "target": "OTHERLAW",
+   "part": "3",
+   "points": [],
+   "ctx": "užtikrinti, kad atranka dėl poveikio aplinkai vertinimo būtų atlikta per Aplinkos apsaugos įstatymo 17 straipsnio 3 dalyje nurodytą terminą.“ 3. Pakeisti 3 straips",
+   "target_row": {
+    "dok_nr": "I-2223",
+    "pavadinimas": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:17",
+   "temporal": "genuine_repealed_before_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "3"
+   ],
+   "target": "TARGET",
+   "part": "8-2",
+   "points": [],
+   "ctx": "o būtų atlikta per Aplinkos apsaugos įstatymo 17 straipsnio 3 dalyje nurodytą terminą.“ 3. Pakeisti 3 straipsnio 8-2 dalį ir ją išdėstyti taip: „8-2. Fizinis ar j",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "17"
+   ],
+   "target": "OTHERLAW",
+   "part": "4",
+   "points": [],
+   "ctx": "ka nebuvo atliktas poveikio aplinkai vertinimas ir galioja bent viena iš Aplinkos apsaugos įstatymo 17 straipsnio 4 dalyje nurodytų sąlygų, privalo atlikti šio įst",
+   "target_row": {
+    "dok_nr": "I-2223",
+    "pavadinimas": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:17",
+   "temporal": "genuine_repealed_before_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "6"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": " iš Aplinkos apsaugos įstatymo 17 straipsnio 4 dalyje nurodytų sąlygų, privalo atlikti šio įstatymo 6 straipsnio 2 dalyje nustatytas funkcijas, privalomas atlieka",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "17"
+   ],
+   "target": "OTHERLAW",
+   "part": "5",
+   "points": [],
+   "ctx": "edūras ir užtikrinti, kad poveikio aplinkai vertinimas būtų atliktas per Aplinkos apsaugos įstatymo 17 straipsnio 5 dalyje nurodytą terminą. Rengiant poveikio apli",
+   "target_row": {
+    "dok_nr": "I-2223",
+    "pavadinimas": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:17",
+   "temporal": "genuine_repealed_before_date"
+  },
+  {
+   "from_article": "4",
+   "kind": "single",
+   "keys": [
+    "5"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [
+    "2"
+   ],
+   "ctx": "Pakeisti 5 straipsnio 1 dalies 2 punkto e papunktį ir jį išdėstyti taip",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "7"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Kai planuojamą ū",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "7"
+   ],
+   "target": "TARGET",
+   "part": "6",
+   "points": [],
+   "ctx": "i atliekamas poveikio aplinkai vertinimas be atrankos dėl poveikio aplinkai vertinimo.“ 2. Pakeisti 7 straipsnio 6 dalį ir ją išdėstyti taip: „6. Atsakingoji inst",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "6"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "ikio aplinkai vertinimo subjektų pasiūlymus, pateiktus ne pagal kompetenciją, nurodytą šio įstatymo 6 straipsnio 5 dalyje, neatsižvelgiama, neatsižvelgimo motyvai",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "8"
+   ],
+   "target": "TARGET",
+   "part": "8",
+   "points": [],
+   "ctx": "1. Pakeisti 8 straipsnio 8 dalį ir ją išdėstyti taip: „8. Atsakingoji inst",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "8"
+   ],
+   "target": "TARGET",
+   "part": "12",
+   "points": [],
+   "ctx": "subjektų išvadų dėl programos gavimo dienos priima sprendimą dėl programos tvirtinimo.“ 2. Pakeisti 8 straipsnio 12 dalį ir ją išdėstyti taip: „12. Jeigu atsaking",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "6"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "imo subjektams. Į poveikio aplinkai vertinimo subjektų ne pagal kompetenciją, nurodytą šio įstatymo 6 straipsnio 5 dalyje, pateiktus reikalavimus pataisyti ir (ar",
+   "target_row": {
+    "dok_nr": "I-1495",
+    "pavadinimas": "Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas",
+    "how": "title_nr:I-1495"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  }
+ ]
+}

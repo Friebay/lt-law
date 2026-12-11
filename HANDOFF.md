@@ -157,7 +157,11 @@ regenerable data above.
    deadline arithmetic +S-002 XI-1923. Note: lemmatizer does NOT fix resolver
    banko/bankų shadowing (both lemmatize to *bankas*) — resolver needs phrase-level
    disambiguation if pursued.
-6. **Bill linting demo:** run tiers 1–2 on a draft law (Lexifina H.R. 930 analogue).
+6. **Bill linting demo — DONE 2026-12-12** (`docs/BILL_LINT_DEMO.md`, `scripts/bill_lint.py`):
+   XVP-1818(2) DOCX from e-seimas (`/rs/legalact/TAP/<guid>/format/MSO2010_DOCX/` —
+   the JSF portal's documentSearch/download needs session handling; direct DOCX
+   pattern above works with cookies). 20 refs: 16 clean, 4 flags on I-2223 art. 17
+   (repealed 2017-11-01) cited operatively in draft art. 3.
 
 ## Disk budget (full scale)
 

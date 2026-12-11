@@ -117,7 +117,10 @@ Pick 1–2 codes (e.g. DK or ANK): double-read extraction (LLM + human, or two p
 of definitions/obligations/deadlines into Lean structures; prove 2–3 conflicts.
 Only after A/B precision is known. Do NOT attempt all acts.
 
-### D. Bill-linting demo
+### D. Bill-linting demo — DONE 2026-12-12 (`docs/BILL_LINT_DEMO.md`)
+
+XVP-1818(2) linted (`scripts/bill_lint.py`): 20 refs, 16 clean, 4 tier-1+tier-2 flags
+— draft cites I-2223 art. 17(3)–(5), repealed 2017-11-01 (XIII-530). Demo artifact only.
 
 Run tiers 1–2 (mechanical + temporal) on a current Seimas draft bill PDF/DOCX:
 fetch from Seimas teisės aktų projektų registras, extract with corpus extractor,
