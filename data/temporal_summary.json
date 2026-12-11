@@ -1,58 +1,76 @@
 {
- "candidate_rows": 14387,
+ "candidate_rows": 12847,
  "counts": {
-  "decimal_artefact": 3434,
-  "temporal_artefact_exists_at_date": 4192,
-  "extraction_empty_edition": 1017,
-  "no_target_table": 2677,
-  "genuine_part_absent_at_date": 1142,
-  "genuine_absent_at_date": 1822,
-  "genuine_repealed_before_date": 103
+  "decimal_artefact": 3619,
+  "temporal_artefact_exists_at_date": 4368,
+  "no_target_table": 1014,
+  "extraction_empty_edition": 732,
+  "genuine_absent_at_date": 1639,
+  "genuine_part_absent_at_date": 1357,
+  "genuine_repealed_before_date": 118
  },
  "genuine_by_target": {
   "I-2223": 281,
-  "I-829": 209,
-  "I-678": 181,
-  "XIII-1162": 129,
-  "I-2882": 97,
+  "I-678": 203,
+  "I-2882": 151,
   "IX-743": 78,
+  "I-549": 73,
+  "XII-1869": 73,
   "XIV-598": 61,
-  "XII-1869": 60,
-  "I-600": 58,
-  "VIII-1756": 58,
+  "VIII-1756": 59,
   "IX-2206": 57,
   "I-67": 55,
   "XIII-1127": 48,
+  "I-533": 46,
+  "XIII-2077": 46,
   "XIV-2662": 45,
+  "I-1336": 40,
+  "I-446": 39,
+  "IX-1737": 39,
   "XI-242": 37,
-  "I-857": 34,
-  "X-1024": 34,
-  "I-446": 32,
-  "IX-1709": 29,
-  "I-1336": 28
+  "I-857": 36,
+  "X-1024": 34
  },
  "genuine_by_source": {
-  "amending": 2995,
-  "base": 72
+  "amending": 3015,
+  "base": 99
  },
  "genuine_sample": [
   {
    "source_file": "amending",
-   "act": "IX-1012",
-   "dok_nr": "IX-1012",
+   "act": "IX-1029",
+   "dok_nr": "IX-1029",
    "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
+   "result": "resolved_target_in_force|prov_part_missing:34",
    "keys": [
-    "2"
+    "34"
    ],
    "part": "3",
-   "target_dok": "VIII-2057",
-   "target_did": "TAR.7A6EBC94FA78",
-   "ref_date": "2002-07-02",
-   "ctx": "2 straipsnio 3 dalies 5 ir 6 punktus laikyti 4 ir 5 punktais, ",
-   "edition_from": "2001-07-12T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
+   "target_dok": "I-1336",
+   "target_did": "TAR.0F9036415DBD",
+   "ref_date": "2002-07-04",
+   "ctx": "1. Pakeisti 34 straipsnio 3 dalį ir ją išdėstyti taip: „3. Asmenų, išvardyt",
+   "edition_from": "2002-07-04T00:00:00",
+   "edition_to": "2002-12-02T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1029",
+   "dok_nr": "IX-1029",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:34",
+   "keys": [
+    "34"
+   ],
+   "part": "4",
+   "target_dok": "I-1336",
+   "target_did": "TAR.0F9036415DBD",
+   "ref_date": "2002-07-04",
+   "ctx": "Kita valstybinio socialinio draudimo įmokos dalis dengiama iš valstybės biudžeto lėšų.“ 2. Pakeisti 34 straipsnio 4 dalį ir ją išdėstyti taip: „4. Asmenų, išvar",
+   "edition_from": "2002-07-04T00:00:00",
+   "edition_to": "2002-12-02T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -76,18 +94,18 @@
    "source_file": "amending",
    "act": "IX-1045",
    "dok_nr": "IX-1045",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:3",
    "keys": [
-    "2"
+    "3"
    ],
-   "part": "3",
-   "target_dok": "VIII-2057",
-   "target_did": "TAR.7A6EBC94FA78",
+   "part": "1",
+   "target_dok": "I-924",
+   "target_did": "TAR.4043B97881A2",
    "ref_date": "2002-07-05",
-   "ctx": "2 straipsnio 3 dalyje išbraukti 2 ir 3 punktus, buvusius 4, 5,",
-   "edition_from": "2001-07-12T00:00:00",
-   "edition_to": "",
+   "ctx": "1. Pakeisti 3 straipsnio 1 dalį ir ją išdėstyti taip: „1. Valstybės politi",
+   "edition_from": "2001-07-25T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
   },
   {
@@ -100,31 +118,13 @@
     "3"
    ],
    "part": "2",
-   "target_dok": "VIII-2057",
-   "target_did": "TAR.7A6EBC94FA78",
+   "target_dok": "I-924",
+   "target_did": "TAR.4043B97881A2",
    "ref_date": "2002-07-05",
    "ctx": "s susideda iš: 1) pareiginės algos; 2) priedo už ištarnautus Lietuvos valstybei metus.“ 2. Pakeisti 3 straipsnio 2 dalį ir ją išdėstyti taip: „2. Valstybės pare",
-   "edition_from": "2001-07-12T00:00:00",
-   "edition_to": "",
+   "edition_from": "2001-07-25T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1095",
-   "dok_nr": "IX-1095",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:7",
-   "keys": [
-    "7"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-09-24",
-   "ctx": "Pakeisti 7 straipsnio 3 punktą ir jį išdėstyti taip: „3) savivaldybės t",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -146,92 +146,74 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1137",
-   "dok_nr": "IX-1137",
-   "from_article": "2",
+   "act": "IX-1114",
+   "dok_nr": "IX-1114",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_part_missing:3",
+   "keys": [
+    "3"
+   ],
+   "part": "5",
+   "target_dok": "VIII-546",
+   "target_did": "TAR.079AD3264108",
+   "ref_date": "2002-10-03",
+   "ctx": "Papildyti 5 straipsnį 3 dalimi: „3. Turtui, perduotam savivaldybių nuosavybėn pagal 3 straipsnio 5 dalies nuostatą, prižiūrėti reikalingos lėšos t",
+   "edition_from": "1998-01-16T00:00:00",
+   "edition_to": "2002-10-22T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1125",
+   "dok_nr": "IX-1125",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:58",
+   "keys": [
+    "58"
+   ],
+   "part": "1",
+   "target_dok": "I-1113",
+   "target_did": "TAR.3A756D83A99B",
+   "ref_date": "2002-10-08",
+   "ctx": "58 straipsnio 1 dalyje vietoj žodžio „sausio“ įrašyti žodį „lie",
+   "edition_from": "2000-09-12T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1193",
+   "dok_nr": "IX-1193",
+   "from_article": "1",
    "result": "resolved_target_in_force|prov_missing:21",
    "keys": [
     "21"
    ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-10-15",
-   "ctx": "Papildyti 21 straipsnio 1 dalį 22 punktu: „22) koordinuoja pasirengimą vi",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
+   "part": "8",
+   "target_dok": "I-1338",
+   "target_did": "TAR.D4A66ACB9F97",
+   "ref_date": "2002-11-12",
+   "ctx": "21 straipsnio 8 dalyje vietoj žodžių „Mokesčių policijos depart",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "2002-12-05T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-1172",
-   "dok_nr": "IX-1172",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-11-05",
-   "ctx": "Pakeisti 17 straipsnio 10 punktą ir jį išdėstyti taip: „10) mero teikimu",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1172",
-   "dok_nr": "IX-1172",
+   "act": "IX-1193",
+   "dok_nr": "IX-1193",
    "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:26",
+   "result": "resolved_target_in_force|prov_missing:23",
    "keys": [
-    "26"
+    "23"
    ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-11-05",
-   "ctx": "1. Pakeisti 26 straipsnio pavadinimą ir jį išdėstyti taip: „26 straipsnis. ",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1172",
-   "dok_nr": "IX-1172",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:26",
-   "keys": [
-    "26"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-11-05",
-   "ctx": "io pavadinimą ir jį išdėstyti taip: „26 straipsnis. Tarybos narių veiklos apmokėjimas“. 2. Pakeisti 26 straipsnio 1 dalį ir ją išdėstyti taip: „1. Tarybos naria",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1172",
-   "dok_nr": "IX-1172",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:30",
-   "keys": [
-    "30"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-11-05",
-   "ctx": "Papildyti 30 straipsnio 1 dalį, straipsnį papildyti nauja 2 dalimi, buvus",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
+   "part": "7",
+   "target_dok": "I-1338",
+   "target_did": "TAR.D4A66ACB9F97",
+   "ref_date": "2002-11-12",
+   "ctx": "23 straipsnio 7 dalyje vietoj žodžių „Mokesčių policijos depart",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "2002-12-05T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   },
   {
@@ -365,18 +347,202 @@
    "act": "IX-1240",
    "dok_nr": "IX-1240",
    "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:7",
+   "result": "resolved_target_in_force|prov_part_missing:7",
    "keys": [
     "7"
    ],
    "part": "3",
-   "target_dok": "VIII-2057",
-   "target_did": "TAR.7A6EBC94FA78",
+   "target_dok": "I-924",
+   "target_did": "TAR.4043B97881A2",
    "ref_date": "2002-12-10",
    "ctx": "etuvos Respublikos valstybės kontrolieriui ir jo pavaduotojams nuo 2003 m. sausio 1 d. šio įstatymo 7 straipsnio 3 dalies 1 punktas netaikomas.“ Skelbiu šį Liet",
-   "edition_from": "2001-07-12T00:00:00",
-   "edition_to": "",
+   "edition_from": "2001-07-25T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "4",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "1",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "Pakeisti 29 straipsnio 1 dalį ir ją išdėstyti taip: „Valstybinė socialin",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "13",
+   "result": "resolved_target_in_force|prov_missing:55-2",
+   "keys": [
+    "55-2",
+    "55-5"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "nis. Valstybinių socialinio draudimo senatvės ir invalidumo pensijų padidinimo sąlygos Šio įstatymo 55-2–55-5 straipsniuose nustatyta tvarka padidinamos valstyb",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
    "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "13",
+   "result": "resolved_target_in_force|prov_missing:55-2",
+   "keys": [
+    "55-2",
+    "55-3"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "Lietuvos Respublikoje galiojusius pensijų įstatymus iki šio įstatymo įsigaliojimo; 2) turi įstatymo 55-2–55-3 straipsniuose nurodytą valstybinio socialinio pens",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "13",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "o pensija, didinant šią pensiją atsižvelgiama į invalidumo pensijos dydį pagal II invalidumo grupę (29 straipsnio 4 dalis).“ 14 straipsnis. Įstatymo papildymas ",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "15",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "o pensija, didinant šią pensiją atsižvelgiama į invalidumo pensijos dydį pagal II invalidumo grupę (29 straipsnio 4 dalis). Šio straipsnio pirmojoje dalyje nust",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "16",
+   "result": "resolved_target_in_force|prov_missing:55-2",
+   "keys": [
+    "1",
+    "55-2"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "tvės ir invalidumo pensijos (45 straipsnio 1 ir 4 dalys) padidinamos: senatvės pensijos – esant 55(-1–55-2 straipsniuose nustatytoms stažo ir pensijos dydžio ar",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "16",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "inant šią pensiją atsižvelgiama į invalidumo pensijos dydį, apskaičiuotą pagal II invalidumo grupę (29 straipsnio 4 dalis). Apskaičiavus individualų pensijos pr",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_missing:55-1",
+   "keys": [
+    "55-1",
+    "55-3"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "nvalidumo pensijos (toliau šiame straipsnyje - mokamos neperskaičiuotos pensijos) padidinamos esant 55-1–55-3 straipsniuose nustatytoms stažo ir pensijos dydžio",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_missing:55-3",
+   "keys": [
+    "55-3"
+   ],
+   "part": "1",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "umo pensijos – pridedant prie asmeniui mokamos neperskaičiuotos invalidumo pensijos prieaugį PPinv (55-3 straipsnio 1 dalis). Asmeniui mokama neperskaičiuota II",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1245",
+   "dok_nr": "IX-1245",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2002-12-10",
+   "ctx": "upės invalidumo pensija padidinama laikantis III grupės invalidumo pensijos apskaičiavimo nuostatų (29 straipsnio 4 dalis ir 49 straipsnio 3 dalies 3 punktas). ",
+   "edition_from": "2002-12-10T00:00:00",
+   "edition_to": "2003-01-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -434,24 +600,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1267",
-   "dok_nr": "IX-1267",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:23",
-   "keys": [
-    "23"
-   ],
-   "part": "3",
-   "target_dok": "I-761",
-   "target_did": "TAR.B89A2566EFC9",
-   "ref_date": "2002-12-10",
-   "ctx": "Pakeisti 23 straipsnio 3 dalį ir ją išdėstyti taip: „Vadovauti statinių ",
-   "edition_from": "1996-02-14T00:00:00",
-   "edition_to": "2004-11-25T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-127",
    "dok_nr": "IX-127",
    "from_article": "1",
@@ -470,21 +618,327 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1283",
-   "dok_nr": "IX-1283",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:11",
+   "act": "IX-1302",
+   "dok_nr": "IX-1302",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:69-1",
+   "keys": [
+    "69-1"
+   ],
+   "part": null,
+   "target_dok": "I-480",
+   "target_did": "TAR.522B3E415B52",
+   "ref_date": "2003-01-21",
+   "ctx": "vadą dėl pretendentų į teisėjus pateikia Respublikos Prezidentui. 5. Atrankos komisija šio Įstatymo 69-1 straipsnio nustatyta tvarka taip pat sprendžia teisėjų ",
+   "edition_from": "2003-01-21T00:00:00",
+   "edition_to": "2003-01-27T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "6",
+   "result": "resolved_target_in_force|prov_part_missing:7",
+   "keys": [
+    "7"
+   ],
+   "part": "2",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "7 straipsnio 2 dalyje išbraukti žodžius „įgyvendina priemones ",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "8",
+   "result": "resolved_target_in_force|prov_repealed_placeholder:10",
+   "keys": [
+    "10"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "1. Pakeisti 10 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) nusta",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "8",
+   "result": "resolved_target_in_force|prov_repealed_placeholder:10",
+   "keys": [
+    "10"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "omos į šio straipsnio antrojoje dalyje numatytą Notarų rūmams notarų mokamą mokestį;“. 2. Papildyti 10 straipsnio 1 dalį naujais 7, 8, 9, 10 punktais: „7) imasi",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "8",
+   "result": "resolved_target_in_force|prov_repealed_placeholder:10",
+   "keys": [
+    "10"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "rofesinės veiklos metu sudaromus dokumentus; 10) organizuoja notaro praktikos atlikimą;“. 3. Buvusį 10 straipsnio 1 dalies 7 punktą laikyti 11 punktu.",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "9",
+   "result": "resolved_target_in_force|prov_part_missing:11",
+   "keys": [
+    "11"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "1. Pakeisti 11 straipsnio 1 dalį ir ją išdėstyti taip: „Notarų rūmai kasmet",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "9",
+   "result": "resolved_target_in_force|prov_part_missing:11",
    "keys": [
     "11"
    ],
    "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2002-12-10",
-   "ctx": "Pakeisti 11 straipsnio 2 dalį ir ją išdėstyti taip: „2. Savivaldybės tar",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "ublikos teisingumo ministras tvirtina, atsižvelgdamas į Notarų rūmų prezidiumo nuomonę.“ 3. Buvusią 11 straipsnio 2 dalį laikyti 3 dalimi.",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "12",
+   "result": "resolved_target_in_force|prov_part_missing:16",
+   "keys": [
+    "16"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "Pakeisti 16 straipsnio 1 dalį ir ją išdėstyti taip: „Notaras atsako Liet",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_part_missing:23",
+   "keys": [
+    "23"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "1. Pakeisti 23 straipsnio 1 dalies 4 punktą ir jį išdėstyti taip: „4) kai j",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_part_missing:23",
+   "keys": [
+    "23"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": ") kai jis neatitinka šio įstatymo 3 straipsnio antrosios dalies 7 punkto reikalavimų;“. 2. Pakeisti 23 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) įs",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "17",
+   "result": "resolved_target_in_force|prov_part_missing:23",
+   "keys": [
+    "23"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "ar išnyko teistumas, ar teistas už kitą nusikalstamą veiką, jeigu neišnyko teistumas;“. 3. Pakeisti 23 straipsnio 1 dalies 9 punktą ir jį išdėstyti taip: „9) je",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "22",
+   "result": "resolved_target_in_force|prov_part_missing:28",
+   "keys": [
+    "28"
+   ],
+   "part": "3",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "1. Pakeisti 28 straipsnio 3 dalį ir ją išdėstyti taip: „Lietuvos Respubliko",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "23",
+   "result": "resolved_target_in_force|prov_part_missing:31",
+   "keys": [
+    "31"
+   ],
+   "part": "1",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "us veiksmus, asmens tapatybės nustatymas, veiksnumo ir jų parašų tikrumo patikrinimas“. 2. Pakeisti 31 straipsnio 1 dalį ir ją išdėstyti taip: „Notaras, atlikda",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "24",
+   "result": "resolved_target_in_force|prov_part_missing:32",
+   "keys": [
+    "32"
+   ],
+   "part": "2",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "Pakeisti 32 straipsnio 2 dalį ir ją išdėstyti taip: „Jeigu fizinis asmuo",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "26",
+   "result": "resolved_target_in_force|prov_part_missing:37",
+   "keys": [
+    "37"
+   ],
+   "part": "2",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "1. Pakeisti 37 straipsnio 2 dalį ir ją išdėstyti taip: „Notariniame registr",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "26",
+   "result": "resolved_target_in_force|prov_part_missing:37",
+   "keys": [
+    "37"
+   ],
+   "part": "3",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "veiksmas ar suteikta teisinė paslauga, ir visų kitų notarinio veiksmo dalyvių parašai.“ 2. Pakeisti 37 straipsnio 3 dalį ir ją išdėstyti taip: „Notarinio veiksm",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "28",
+   "result": "resolved_target_in_force|prov_part_missing:41",
+   "keys": [
+    "41"
+   ],
+   "part": "2",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "Pakeisti 41 straipsnio 2 dalį ir ją išdėstyti taip: „Lietuvos Respubliko",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1311",
+   "dok_nr": "IX-1311",
+   "from_article": "37",
+   "result": "resolved_target_in_force|prov_part_missing:60",
+   "keys": [
+    "60"
+   ],
+   "part": "2",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-01-23",
+   "ctx": "60 straipsnio 2 dalį pripažinti netekusia galios.",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -524,453 +978,165 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
+   "act": "IX-1326",
+   "dok_nr": "IX-1326",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:2",
+   "keys": [
+    "2"
+   ],
+   "part": "1",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
+   "ref_date": "2003-01-28",
+   "ctx": "Pakeisti 2 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šio įstatymo nus",
+   "edition_from": "2001-07-12T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1326",
+   "dok_nr": "IX-1326",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:7",
+   "keys": [
+    "7"
+   ],
+   "part": "1",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
+   "ref_date": "2003-01-28",
+   "ctx": "7 straipsnio 1 dalį pripažinti netekusia galios.",
+   "edition_from": "2001-07-12T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1389",
+   "dok_nr": "IX-1389",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:8",
+   "keys": [
+    "8"
+   ],
+   "part": "2",
+   "target_dok": "IX-948",
+   "target_did": "TAR.05E747061969",
+   "ref_date": "2003-03-25",
+   "ctx": "Pakeisti 8 straipsnio 2 dalį ir ją išdėstyti taip: „2. Komisijos pirmin",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1390",
+   "dok_nr": "IX-1390",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:2",
+   "keys": [
+    "2"
+   ],
+   "part": "2",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
+   "ref_date": "2003-03-25",
+   "ctx": "1. Papildyti 2 straipsnio 2 dalį nauju 3 punktu: „3) Lietuvos vyriausiojo a",
+   "edition_from": "2001-07-12T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1390",
+   "dok_nr": "IX-1390",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:2",
+   "keys": [
+    "2"
+   ],
+   "part": "2",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
+   "ref_date": "2003-03-25",
+   "ctx": "ti 2 straipsnio 2 dalį nauju 3 punktu: „3) Lietuvos vyriausiojo administracinio teismo;“. 2. Buvusį 2 straipsnio 2 dalies 3 punktą laikyti 4 punktu. 3. Buvusį 2",
+   "edition_from": "2001-07-12T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1390",
+   "dok_nr": "IX-1390",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:2",
+   "keys": [
+    "2"
+   ],
+   "part": "2",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
+   "ref_date": "2003-03-25",
+   "ctx": "iojo administracinio teismo;“. 2. Buvusį 2 straipsnio 2 dalies 3 punktą laikyti 4 punktu. 3. Buvusį 2 straipsnio 2 dalies 4 punktą pripažinti netekusiu galios.",
+   "edition_from": "2001-07-12T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1424",
+   "dok_nr": "IX-1424",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_missing:20",
+   "keys": [
+    "20"
+   ],
+   "part": "1",
+   "target_dok": "VIII-2000",
+   "target_did": "TAR.0596D52800C3",
+   "ref_date": "2003-04-03",
+   "ctx": "20 straipsnio 1 dalyje vietoj žodžio „nusikaltimą“ įrašyti žodž",
+   "edition_from": "2000-11-01T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1458",
+   "dok_nr": "IX-1458",
    "from_article": "1",
    "result": "resolved_target_in_force|prov_part_missing:3",
    "keys": [
     "3"
    ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "Pakeisti 3 straipsnio 3 dalį ir ją išdėstyti taip: „3. Savivaldybės ins",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:5",
-   "keys": [
-    "5"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "Pakeisti 5 straipsnio 2 dalį ir ją išdėstyti taip: 2. Savivaldybių funk",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:11",
-   "keys": [
-    "11"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "Pakeisti 11 straipsnio 2 dalį ir ją išdėstyti taip: „2. Savivaldybės tar",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:12",
-   "keys": [
-    "12"
-   ],
    "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "12 straipsnio 4 dalyje vietoj žodžių „ir sudaryta valdyba“ įraš",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:14",
-   "keys": [
-    "14"
-   ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "am terminui. Šiuo atveju posėdžiui pirmininkauja pagal amžių vyriausias tarybos narys.“ 2. Pakeisti 14 straipsnio 3 dalį ir ją išdėstyti taip: „3. Pirmajame nau",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "7",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "15 straipsnio 4 dalies 6 punkte vietoj žodžio „administratorių“",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:16",
-   "keys": [
-    "16"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "16 straipsnio 1 dalyje vietoj žodžio „administratoriaus“ įrašyt",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "10",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "ja) ir nustatyti jos narių skaičių. Savivaldybės taryba gali pavesti kolegijai vykdyti šio įstatymo 17 straipsnio 15, 19 ir 20 punktuose nustatytus savivaldybės",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "12",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "1. Pakeisti 20 straipsnio 1 dalį ir ją išdėstyti taip: „1. Savivaldybės tar",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "12",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "6",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "dėl nepasitikėjimo nepriimamas, šį klausimą pakartotinai svarstyti galima tik po metų.“ 3. Pakeisti 20 straipsnio 6 dalį ir ją išdėstyti taip: „6. Pasibaigus sa",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "12",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "12",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "įgaliojimams, baigiasi ir šios tarybos išrinkto mero bei mero pavaduotojo įgaliojimai.“ 4. Pakeisti 20 straipsnio 12 dalį ir ją išdėstyti taip: „12. Savivaldybė",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "14",
-   "result": "resolved_target_in_force|prov_missing:28",
-   "keys": [
-    "28"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "28 straipsnio 2 dalies 6 punkte vietoj žodžio „administratoriui",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "16",
-   "result": "resolved_target_in_force|prov_missing:30",
-   "keys": [
-    "30"
-   ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "30 straipsnio 3 dalyje vietoj žodžio „administratorius“ įrašyti",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "18",
-   "result": "resolved_target_in_force|prov_missing:33",
-   "keys": [
-    "33"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "33 straipsnio 1 dalies 4 punkte vietoj žodžio „administratorium",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1327",
-   "dok_nr": "IX-1327",
-   "from_article": "20",
-   "result": "resolved_target_in_force|prov_missing:50",
-   "keys": [
-    "50"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-01-28",
-   "ctx": "50 straipsnio 2 dalyje vietoj žodžio „administratoriui“ įrašyti",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:14",
-   "keys": [
-    "14"
-   ],
-   "part": "8",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "14 straipsnio 8 dalyje vietoj žodžių „savivaldybės administraci",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "15 straipsnio 1 dalyje išbraukti žodį „valdybos“ ir šią dalį iš",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "17 straipsnio 19 punkte po žodžio „sekretoriato“ įrašyti žodžiu",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "12",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "inkauja savivaldybės tarybos posėdžiui, kai priimant sprendimą meras negali dalyvauti.“ 2. Pakeisti 20 straipsnio 12 dalį ir ją išdėstyti taip: „12. Savivaldybė",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:24",
-   "keys": [
-    "24"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "24 straipsnio 3 punkte išbraukti žodžius „taip pat valdybos pos",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "7",
-   "result": "resolved_target_in_force|prov_missing:26",
-   "keys": [
-    "26"
-   ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "26 straipsnio 3 dalyje išbraukti žodžius „ir valdybos“ ir šią d",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:29",
-   "keys": [
-    "29"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "29 straipsnio 1 dalyje išbraukti žodžius „(išskyrus politinio (",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:31",
-   "keys": [
-    "31"
-   ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "31 straipsnio 3 dalies 13 punkte išbraukti žodžius „bei valdybo",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1354",
-   "dok_nr": "IX-1354",
-   "from_article": "10",
-   "result": "resolved_target_in_force|prov_missing:40",
-   "keys": [
-    "40"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-03-04",
-   "ctx": "40 straipsnio 2 dalyje išbraukti žodžius „valdybos“, „ir mero p",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1449",
-   "dok_nr": "IX-1449",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:28",
-   "keys": [
-    "28"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
    "ref_date": "2003-04-03",
-   "ctx": "28 straipsnio 2 dalies 9 punkte vietoj žodžio „nusikaltimo“ įra",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
+   "ctx": "3 straipsnio 4 dalies 2 punkte vietoj žodžių „nusikaltimą vals",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
    "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1458",
+   "dok_nr": "IX-1458",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:14",
+   "keys": [
+    "14"
+   ],
+   "part": "3",
+   "target_dok": "I-2882",
+   "target_did": "TAR.BE3136A78E80",
+   "ref_date": "2003-04-03",
+   "ctx": "14 straipsnio 3 dalyje vietoj žodžių „Teismo, prokuratūros, tar",
+   "edition_from": "2003-01-23T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -987,6 +1153,168 @@
    "ref_date": "2003-04-03",
    "ctx": "36 straipsnio 1 dalyje vietoj žodžio „nusikaltimą“ įrašyti žodž",
    "edition_from": "2001-07-01T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "1",
+   "result": "resolved_target_in_force|sample9prov_part_missing:23",
+   "keys": [
+    "23"
+   ],
+   "part": "2",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "23 straipsnio 2 dalyje po žodžio „vienodą“ įrašyti žodžius „ben",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "2",
+   "result": "resolved_target_in_force|sample9prov_part_missing:27",
+   "keys": [
+    "27"
+   ],
+   "part": "1",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 27 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio Į",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "2",
+   "result": "resolved_target_in_force|sample9prov_part_missing:23",
+   "keys": [
+    "23"
+   ],
+   "part": "2",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 27 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio Įstatymo 23 straipsnio 2 dalies 1 punkte ir 3 dalyje numatytos nutartys ",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "3",
+   "result": "resolved_target_in_force|sample9prov_part_missing:31",
+   "keys": [
+    "31"
+   ],
+   "part": "3",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "rinant vienodą Europos Sąjungos teisės aktų aiškinimą ir taikymą Lietuvos Respublikoje.“ 2. Buvusią 31 straipsnio 3 dalį laikyti 4 dalimi.",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "4",
+   "result": "resolved_target_in_force|sample9prov_part_missing:32",
+   "keys": [
+    "32"
+   ],
+   "part": "1",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 32 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio Į",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "4",
+   "result": "resolved_target_in_force|sample9prov_part_missing:31",
+   "keys": [
+    "31"
+   ],
+   "part": "2",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 32 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio Įstatymo 31 straipsnio 2 dalies 1 punkte ir 3 dalyje numatyti sprendimai",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "2",
+   "result": "resolved_target_in_force|sample9prov_part_missing:13",
+   "keys": [
+    "13"
+   ],
+   "part": "5",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "rinant vienodą Europos Sąjungos teisės aktų aiškinimą ir taikymą Lietuvos Respublikoje.“ 2. Buvusią 13 straipsnio 5 dalį laikyti 6 dalimi.",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "3",
+   "result": "resolved_target_in_force|sample9prov_part_missing:98",
+   "keys": [
+    "98"
+   ],
+   "part": "1",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 98 straipsnio 1 dalį 8 punktu: „8) kai teismas kreipiasi į komp",
+   "edition_from": "2003-04-08T00:00:00",
+   "edition_to": "2003-04-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1490",
+   "dok_nr": "IX-1490",
+   "from_article": "4",
+   "result": "resolved_target_in_force|sample9prov_part_missing:98",
+   "keys": [
+    "98"
+   ],
+   "part": "1",
+   "target_dok": "IX-785",
+   "target_did": "TAR.EC588C321777",
+   "ref_date": "2003-04-08",
+   "ctx": "Papildyti 99 straipsnį 4 punktu: „4) šio įstatymo 98 straipsnio 1 dalies 8 punkte numatytu atveju – kol bus gauta",
+   "edition_from": "2003-04-08T00:00:00",
    "edition_to": "2003-04-30T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
   },
@@ -1042,24 +1370,6 @@
    "ctx": "Pakeisti 37-1 straipsnio pavadinimą, 1 dalį, 2 dalį pripažinti netekusia g",
    "edition_from": "2002-12-10T00:00:00",
    "edition_to": "2003-04-30T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1514",
-   "dok_nr": "IX-1514",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:8",
-   "keys": [
-    "8"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-04-17",
-   "ctx": "Pakeisti 8 straipsnio 30 punktą ir jį išdėstyti taip: „30) kitos įstaty",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
    "temporal_class": "genuine_absent_at_date"
   },
   {
@@ -1154,21 +1464,39 @@
   },
   {
    "source_file": "amending",
+   "act": "IX-1566",
+   "dok_nr": "IX-1566",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:2",
+   "keys": [
+    "2"
+   ],
+   "part": "1",
+   "target_dok": "I-130",
+   "target_did": "TAR.55B9E4E382B3",
+   "ref_date": "2003-05-20",
+   "ctx": "Pakeisti bei papildyti 2 straipsnio 1 dalį ir visą straipsnį išdėstyti taip: „2 strai",
+   "edition_from": "2003-05-20T00:00:00",
+   "edition_to": "2008-04-18T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
    "act": "IX-1568",
    "dok_nr": "IX-1568",
    "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:42",
+   "result": "resolved_target_in_force|prov_part_missing:42",
    "keys": [
     "42"
    ],
    "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "target_dok": "I-533",
+   "target_did": "TAR.D0CD0966D67F",
    "ref_date": "2003-05-20",
    "ctx": "42 straipsnio 4 dalį pripažinti netekusia galios. Skelbiu šį Li",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "edition_from": "2003-05-20T00:00:00",
+   "edition_to": "2003-07-03T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -1352,146 +1680,20 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:3",
+   "act": "IX-1674",
+   "dok_nr": "IX-1674",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:23",
    "keys": [
-    "3"
+    "23"
    ],
-   "part": "7",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "3 straipsnio 7 dalį pripažinti netekusia galios.",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:14",
-   "keys": [
-    "14"
-   ],
-   "part": "8",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "14 straipsnio 8 dalyje po žodžio „atsakingas“ įrašyti žodį „val",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "6",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "15 straipsnio 6 dalyje vietoj žodžių „savivaldybės tarnautojai“",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:16",
-   "keys": [
-    "16"
-   ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "aus paskirtas valstybės tarnautojas, šios funkcijos įrašomos į jo pareigybės aprašymą.“ 2. Pakeisti 16 straipsnio 3 dalį ir ją išdėstyti taip: „3. Savivaldybės ",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "kasmet nustato savivaldybės tarybos narių ir valstybės tarnautojų mokymo prioritetus;“. 2. Pakeisti 17 straipsnio 28 punktą ir jį išdėstyti taip: „28) steigia s",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "7",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "7",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "20 straipsnio 7 dalyje po žodžių „tarnautojų pareigoms“ įrašyti",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:24",
-   "keys": [
-    "24"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "24 straipsnio 2 punkte po žodžių „vadovus ir“ įrašyti žodį „val",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:25",
-   "keys": [
-    "25"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-07-04",
-   "ctx": "25 straipsnio 1 punkte vietoj žodžio „įstatymą“ įrašyti žodžius",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
+   "part": "2",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2003-07-01",
+   "ctx": "Pakeisti 23 straipsnio 2 dalį ir ją išdėstyti taip: „2. Civilinės saugos",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   },
   {
@@ -1499,54 +1701,252 @@
    "act": "IX-1693",
    "dok_nr": "IX-1693",
    "from_article": "15",
-   "result": "resolved_target_in_force|prov_missing:36",
+   "result": "resolved_target_in_force|prov_part_missing:36",
    "keys": [
     "36"
    ],
    "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "target_dok": "I-533",
+   "target_did": "TAR.D0CD0966D67F",
    "ref_date": "2003-07-04",
    "ctx": "Pakeisti 36 straipsnio 1 dalies 7 punktą ir jį išdėstyti taip: „7) pajam",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-13T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "16",
-   "result": "resolved_target_in_force|prov_missing:38",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:3",
    "keys": [
-    "38"
+    "3"
    ],
-   "part": "5",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "part": "1",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
    "ref_date": "2003-07-04",
-   "ctx": "38 straipsnio 5 dalyje po žodžio „savivaldybių“ įrašyti žodžius",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "ctx": "1. Pakeiti 3 straipsnio 1 dalį ir ją išdėstyti taip: „1. Asmenys, privalo",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-1693",
-   "dok_nr": "IX-1693",
-   "from_article": "17",
-   "result": "resolved_target_in_force|prov_missing:41",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:3",
    "keys": [
-    "41"
+    "3"
+   ],
+   "part": "2",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "inkusiems būti pensijų kaupimo dalyviais, tolesnis dalyvavimas negali būti nutrauktas.“ 2. Pakeisti 3 straipsnio 2 dalį ir ją išdėstyti taip: „2. Asmenys, nurod",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:3",
+   "keys": [
+    "3"
+   ],
+   "part": "4",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "aupimo sutartys įsigalioja nuo ketvirčio, einančio po šių sutarčių sudarymo, pradžios.“ 3. Pakeisti 3 straipsnio 4 dalį ir ją išdėstyti taip: „4. Dalyviai turi ",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "6",
+   "result": "resolved_target_in_force|prov_part_missing:7",
+   "keys": [
+    "7"
    ],
    "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
    "ref_date": "2003-07-04",
-   "ctx": "41 straipsnio 3 dalyje vietoj žodžių „savivaldybės tarnautojų“ ",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
+   "ctx": "pervedamos į Valstybinio socialinio draudimo fondo biudžetą įstatymų nustatyta tvarka.“ 2. Pakeisti 7 straipsnio 3 dalį ir ją išdėstyti taip: „3. Valdymo įmonių",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:55-1",
+   "keys": [
+    "55-1"
+   ],
+   "part": null,
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "Papildyti 55-1 straipsnio 3 punktą trečiuoju sakiniu ir šį punktą išdėstyti",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
    "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "o pensija, didinant šią pensiją atsižvelgiama į invalidumo pensijos dydį pagal II invalidumo grupę (29 straipsnio 4 dalis). Kai asmeniui paskirta ir mokama suma",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:1",
+   "keys": [
+    "1"
+   ],
+   "part": "6",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "Pakeisti 1 straipsnio 6 dalį ir ją išdėstyti taip: „6. Šis įstatymas ne",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:63",
+   "keys": [
+    "63"
+   ],
+   "part": null,
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "yrus šio įstatymo 27–33 straipsniuose, 34 straipsnio 1 dalyje, 35–40 straipsniuose, 54 straipsnyje, 63 straipsnio 2, 9, 11 ir 19 punktuose, 65 straipsnio 1 dali",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:65",
+   "keys": [
+    "65"
+   ],
+   "part": "1",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "4 straipsnio 1 dalyje, 35–40 straipsniuose, 54 straipsnyje, 63 straipsnio 2, 9, 11 ir 19 punktuose, 65 straipsnio 1 dalies 7, 10 ir 11 punktuose, 67 straipsnyje",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:68",
+   "keys": [
+    "68"
+   ],
+   "part": null,
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": " straipsnio 2, 9, 11 ir 19 punktuose, 65 straipsnio 1 dalies 7, 10 ir 11 punktuose, 67 straipsnyje, 68 straipsnio 2 punkte ir 69 straipsnyje vartojamą draudimo ",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "4",
+   "result": "resolved_target_in_force|prov_part_missing:24",
+   "keys": [
+    "24"
+   ],
+   "part": "4",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "Papildyti 24 straipsnio 4 dalį ir ją išdėstyti taip: „4. Draudimo įmonė, ",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1708",
+   "dok_nr": "IX-1708",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:28",
+   "keys": [
+    "28"
+   ],
+   "part": "6",
+   "target_dok": "IX-1007",
+   "target_did": "TAR.C677663D2202",
+   "ref_date": "2003-07-04",
+   "ctx": "28 straipsnio 6 dalyje išbraukti žodžius „ir (arba) pensijų pro",
+   "edition_from": "2003-07-04T00:00:00",
+   "edition_to": "2003-10-15T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1749",
+   "dok_nr": "IX-1749",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_repealed:8",
+   "keys": [
+    "8"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2003-10-07",
+   "ctx": "8 straipsnio 4 dalyje vietoj skaičiaus „9“ įrašyti skaičių „8“",
+   "edition_from": "2003-10-07T00:00:00",
+   "edition_to": "2003-11-17T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -1565,240 +1965,6 @@
    "edition_from": "2001-01-26T00:00:00",
    "edition_to": "2003-12-31T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "1. Pakeisti 15 straipsnio 4 dalies 3 punktą ir jį išdėstyti taip: „3) svars",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "ųjų metų sausio 15 d. grąžina šį plano projektą savivaldybės kontrolieriui tvirtinti;“. 2. Pakeisti 15 straipsnio 4 dalies 4 punktą ir jį išdėstyti taip: „4) sv",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "vumo bei savivaldybės kontrolieriaus ir savivaldybės kontrolieriaus tarnybos veiklos;“. 3. Pakeisti 15 straipsnio 4 dalies 6 punktą ir jį išdėstyti taip: „6) pe",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "1. Pakeisti 17 straipsnio 8 punktą ir jį išdėstyti taip: „8) sudaro pretend",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "ieriaus (savivaldybės kontrolieriaus tarnybos) ataskaitą ir priima dėl jos sprendimą;“. 2. Pakeisti 17 straipsnio 11 punktą ir jį išdėstyti taip: „11) tvirtina ",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "1. Pakeisti 20 straipsnio 1 dalį ir ją išdėstyti taip: „1. Savivaldybės tar",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "7",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "ldybės tarybos narių dauguma. Su meru ir mero pavaduotojais darbo sutartis nesudaroma.“ 2. Pakeisti 20 straipsnio 7 dalį ir ją išdėstyti taip: „7. Po savo kaden",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:21",
-   "keys": [
-    "21"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "Papildyti 21 straipsnio 2 dalį nauju 7 punktu, buvusius 7, 8, 9 punktus l",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:29",
-   "keys": [
-    "29"
-   ],
-   "part": "4",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "1. Pakeisti 29 straipsnio 4 dalį ir ją išdėstyti taip: „4. Pasibaigus saviv",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:29",
-   "keys": [
-    "29"
-   ],
-   "part": "5",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "jų veiklos nuostatus, atsako už vidaus administravimą savivaldybės administracijoje;“. 3. Papildyti 29 straipsnio 5 dalį 9 punktu: „9) savivaldybės tarybos veik",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:31",
-   "keys": [
-    "31"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "31 straipsnio 1 dalyje vietoj žodžio „mero“ įrašyti žodžius „ad",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "10",
-   "result": "resolved_target_in_force|prov_missing:37",
-   "keys": [
-    "37"
-   ],
-   "part": "5",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "37 straipsnio 5 dalį pripažinti netekusia galios.",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1764",
-   "dok_nr": "IX-1764",
-   "from_article": "11",
-   "result": "resolved_target_in_force|prov_missing:38",
-   "keys": [
-    "38"
-   ],
-   "part": "5",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-10-14",
-   "ctx": "38 straipsnio 5 dalyje išbraukti žodžius „Vyriausybės nustatyta",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -2018,6 +2184,47 @@
   },
   {
    "source_file": "amending",
+   "act": "IX-1829",
+   "dok_nr": "IX-1829",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_part_missing:5",
+   "keys": [
+    "5"
+   ],
+   "part": "1",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2003-11-18",
+   "ctx": "5 straipsnio 1 dalies antrame sakinyje po žodžio „pensijomis“ ",
+   "edition_from": "2003-11-18T00:00:00",
+   "edition_to": "2003-12-02T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1829",
+   "dok_nr": "IX-1829",
+   "from_article": "7",
+   "result": "resolved_target_in_force|prov_missing:21-1",
+   "keys": [
+    "20",
+    "21",
+    "21-1",
+    "29",
+    "29-1",
+    "36"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2003-11-18",
+   "ctx": "dimo senatvės ar invalidumo pensijos dydį, apskaičiuotą šio įstatymo nustatyta tvarka (šio įstatymo 20, 21, 21-1, 29, 29-1, 36 straipsniai).“",
+   "edition_from": "2003-11-18T00:00:00",
+   "edition_to": "2003-12-02T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
    "act": "IX-183",
    "dok_nr": "IX-183",
    "from_article": "1",
@@ -2110,21 +2317,21 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1838",
-   "dok_nr": "IX-1838",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:7",
+   "act": "IX-1845",
+   "dok_nr": "IX-1845",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:5",
    "keys": [
-    "7"
+    "5"
    ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-11-20",
-   "ctx": "Pakeisti 7 straipsnio 10 punktą ir jį išdėstyti taip: „10) gyventojų be",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "part": "2",
+   "target_dok": "I-1497",
+   "target_did": "TAR.07CAE5E6C2B3",
+   "ref_date": "2003-11-25",
+   "ctx": "5 straipsnio 2 dalyje po žodžių „atkūrimo dieną“ įrašyti žodži",
+   "edition_from": "2003-07-25T00:00:00",
+   "edition_to": "2003-12-11T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -2146,111 +2353,21 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
+   "act": "IX-1918",
+   "dok_nr": "IX-1918",
    "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:11",
+   "result": "resolved_target_in_force|prov_part_missing:2",
    "keys": [
-    "11"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-12-18",
-   "ctx": "11 straipsnio 2 dalies pirmajame sakinyje po žodžio „sustabdyti",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:12",
-   "keys": [
-    "12"
-   ],
-   "part": "6",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-12-18",
-   "ctx": "12 straipsnio 6 dalyje po žodžių „netenka įgaliojimų“ įrašyti ž",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:14",
-   "keys": [
-    "14"
-   ],
-   "part": "2",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-12-18",
-   "ctx": "1. Papildyti 14 straipsnio 2 dalį nauju antruoju sakiniu „Šiam posėdžiui pir",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:14",
-   "keys": [
-    "14"
+    "2"
    ],
    "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
+   "target_dok": "VIII-2057",
+   "target_did": "TAR.7A6EBC94FA78",
    "ref_date": "2003-12-18",
-   "ctx": "am terminui. Šiuo atveju posėdžiui pirmininkauja pagal amžių vyriausias tarybos narys.“ 2. Pakeisti 14 straipsnio 3 dalį ir ją išdėstyti taip: „3. Pirmajam ir k",
-   "edition_from": "1998-07-02T00:00:00",
+   "ctx": "2 straipsnio 3 dalies 8 punkte po žodžių „išskyrus Valstybės s",
+   "edition_from": "2001-07-12T00:00:00",
    "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:25",
-   "keys": [
-    "25"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-12-18",
-   "ctx": "Pakeisti 25 straipsnio pavadinimą ir 1 dalį, straipsnį papildyti 2 dalim",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1927",
-   "dok_nr": "IX-1927",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:38",
-   "keys": [
-    "38"
-   ],
-   "part": "8",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2003-12-18",
-   "ctx": "Pakeisti 38 straipsnio 8 dalį ir ją išdėstyti taip: „8. Kasmet Vyriausyb",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -2269,6 +2386,78 @@
    "edition_from": "2003-12-18T00:00:00",
    "edition_to": "2004-04-19T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1947",
+   "dok_nr": "IX-1947",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_part_missing:3",
+   "keys": [
+    "3"
+   ],
+   "part": "1",
+   "target_dok": "IX-948",
+   "target_did": "TAR.05E747061969",
+   "ref_date": "2003-12-23",
+   "ctx": "3 straipsnio 1 dalyje vietoj skaičiaus „3“ įrašyti skaičių „4“",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1947",
+   "dok_nr": "IX-1947",
+   "from_article": "4",
+   "result": "resolved_target_in_force|prov_missing:4",
+   "keys": [
+    "4"
+   ],
+   "part": "1",
+   "target_dok": "IX-948",
+   "target_did": "TAR.05E747061969",
+   "ref_date": "2003-12-23",
+   "ctx": "4 straipsnio 1 dalyje išbraukti žodžius „ar savivaldybių“, 3 d",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1947",
+   "dok_nr": "IX-1947",
+   "from_article": "5",
+   "result": "resolved_target_in_force|prov_missing:5",
+   "keys": [
+    "5"
+   ],
+   "part": "2",
+   "target_dok": "IX-948",
+   "target_did": "TAR.05E747061969",
+   "ref_date": "2003-12-23",
+   "ctx": "5 straipsnio 2 dalyje prieš žodžius „tarnautojų“ įrašyti žodži",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-1947",
+   "dok_nr": "IX-1947",
+   "from_article": "6",
+   "result": "resolved_target_in_force|prov_missing:12",
+   "keys": [
+    "12"
+   ],
+   "part": "1",
+   "target_dok": "IX-948",
+   "target_did": "TAR.05E747061969",
+   "ref_date": "2003-12-23",
+   "ctx": "12 straipsnio 1 dalyje išbraukti žodžius „ir savivaldybių“ ir š",
+   "edition_from": "2002-06-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -2449,6 +2638,387 @@
    "ctx": "nalinius teisės aktus, kurie priimti laikantis Europos Bendrijos steigimo sutarties, visų pirma jos 28 ir 30 straipsnių, ir nustato sveikatos bei saugos reikala",
    "edition_from": "2001-07-25T00:00:00",
    "edition_to": "2004-02-13T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "15",
+   "result": "resolved_target_in_force|prov_missing:25",
+   "keys": [
+    "25"
+   ],
+   "part": "1",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "25 straipsnio 1 dalyje išbraukti žodžius „žmonių paieškai“, „ra",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "18",
+   "result": "resolved_target_in_force|prov_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "1",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "Pakeisti 29 straipsnio 1 dalį, 3 dalyje vietoj žodžio „apskričių“ įrašyt",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "19",
+   "result": "resolved_target_in_force|prov_missing:30",
+   "keys": [
+    "30"
+   ],
+   "part": "2",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "eracijos vadovo pareigas pradiniu neatidėliotinu atveju vykdo gelbėjimo darbų vadovas.“ 2. Pakeisti 30 straipsnio 2 dalį ir ją išdėstyti taip: „2. Neatidėliotin",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "19",
+   "result": "resolved_target_in_force|prov_missing:30",
+   "keys": [
+    "30"
+   ],
+   "part": "6",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": " priežiūros specialistai atlieka gelbėjimo darbų vadovo funkcijas be atskiro nurodymo.“ 3. Pakeisti 30 straipsnio 6 dalį ir ją išdėstyti taip: „6. Asmens ir vis",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "19",
+   "result": "resolved_target_in_force|prov_missing:30",
+   "keys": [
+    "30"
+   ],
+   "part": "7",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "uacijoms planą. Planas rengiamas pagal Sveikatos apsaugos ministerijos rekomendacijas.“ 4. Pakeisti 30 straipsnio 7 dalį ir ją išdėstyti taip: „7. Pradėjus telk",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "19",
+   "result": "resolved_target_in_force|prov_missing:30",
+   "keys": [
+    "30"
+   ],
+   "part": "8",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": " centro vadovas. Jis koordinuoja visą gelbėjimo darbų vadovui (-ams) teikiamą pagalbą.“ 5. Pakeisti 30 straipsnio 8 dalį ir ją išdėstyti taip: „8. Ekstremaliai ",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "19",
+   "result": "resolved_target_in_force|prov_missing:30",
+   "keys": [
+    "30"
+   ],
+   "part": "9",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "valdymo centrų vadovus, vykdo apskrities ekstremalių situacijų valdymo centro vadovas.“ 6. Pakeisti 30 straipsnio 9 dalį ir ją išdėstyti taip: „9. Kai ekstremal",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "22",
+   "result": "resolved_target_in_force|prov_missing:32",
+   "keys": [
+    "32"
+   ],
+   "part": null,
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "Pakeisti 32 straipsnio 1, 2, 4 ir 5 dalis ir visą straipsnį išdėstyti ta",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "23",
+   "result": "resolved_target_in_force|prov_missing:33",
+   "keys": [
+    "33"
+   ],
+   "part": "1",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "1. Pakeisti 33 straipsnio 1 dalį ir ją išdėstyti taip: „1. Civilinės saugos",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "26",
+   "result": "resolved_target_in_force|prov_missing:38",
+   "keys": [
+    "38"
+   ],
+   "part": "2",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "38 straipsnio 2 dalį pripažinti netekusia galios.",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2001",
+   "dok_nr": "IX-2001",
+   "from_article": "27",
+   "result": "resolved_target_in_force|prov_missing:39",
+   "keys": [
+    "39"
+   ],
+   "part": "3",
+   "target_dok": "IX-1225",
+   "target_did": "TAR.9CBB77180BFE",
+   "ref_date": "2004-02-05",
+   "ctx": "39 straipsnio 3 dalyje po žodžio „valstybės“ išbraukti žodį „va",
+   "edition_from": "2003-07-01T00:00:00",
+   "edition_to": "2008-06-20T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:16",
+   "keys": [
+    "16"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "je dalyje, asmens draudžiamųjų pajamų koeficientas apskaičiuojamas pagal turimą stažą.“ 2. Pakeisti 16 straipsnio 4 dalį ir ją išdėstyti taip: „Jei asmens stažą",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "11",
+   "result": "resolved_target_in_force|prov_part_missing:54",
+   "keys": [
+    "54"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "1. Pakeisti 54 straipsnio 4 dalį ir ją išdėstyti taip: „Jei už valstybinio ",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "12",
+   "result": "resolved_target_in_force|prov_missing:55-1",
+   "keys": [
+    "55-1",
+    "55-5"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "Papildyti Įstatymą 55-6 straipsniu: „55-6straipsnis. 55-1–55-5 straipsnių nuostatų taikymas Pagal šio įstatymo 55-1–55-5st",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "57",
+   "result": "resolved_target_in_force|prov_part_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "4",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": " III grupės invalidumo pensiją, atsižvelgiama į invalidumo pensijos dydį pagal II invalidumo grupę (29 straipsnio 4 dalis ir 55-1 straipsnio 3 punktas). Ar asmu",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "57",
+   "result": "resolved_target_in_force|prov_missing:55-1",
+   "keys": [
+    "55-1"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "nsiją, atsižvelgiama į invalidumo pensijos dydį pagal II invalidumo grupę (29 straipsnio 4 dalis ir 55-1 straipsnio 3 punktas). Ar asmuo atitinka visas šiame st",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "58",
+   "result": "resolved_target_in_force|prov_missing:55-2",
+   "keys": [
+    "55-2",
+    "55-4"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": " pagal šį įstatymą paskirtos arba perskaičiuotos senatvės pensijos padidinamos taikant šio įstatymo 55-2 ir 55-4 straipsniuose nustatytą senatvės pensijų padidi",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "58",
+   "result": "resolved_target_in_force|prov_missing:55-3",
+   "keys": [
+    "55-3",
+    "55-4"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "agal šį įstatymą paskirtos arba perskaičiuotos invalidumo pensijos padidinamos taikant šio įstatymo 55-3 ir 55-4 straipsniuose nustatytą invalidumo pensijų padi",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "58",
+   "result": "resolved_target_in_force|prov_missing:55-2",
+   "keys": [
+    "55-2"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "1 d. padidinamos vietoj pirmojo padidinimo metu pakeisto asmens draudžiamųjų pajamų koeficiento kp (55-2 straipsnio trečioji dalis ir 55-3 straipsnio trečioji d",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "58",
+   "result": "resolved_target_in_force|prov_missing:55-3",
+   "keys": [
+    "55-3"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "didinimo metu pakeisto asmens draudžiamųjų pajamų koeficiento kp (55-2 straipsnio trečioji dalis ir 55-3 straipsnio trečioji dalis) arba Kp (55-4 straipsnio tre",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2017",
+   "dok_nr": "IX-2017",
+   "from_article": "58",
+   "result": "resolved_target_in_force|prov_missing:55-4",
+   "keys": [
+    "55-4"
+   ],
+   "part": null,
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-02-12",
+   "ctx": "ų pajamų koeficiento kp (55-2 straipsnio trečioji dalis ir 55-3 straipsnio trečioji dalis) arba Kp (55-4 straipsnio trečioji dalis) įrašant naują atitinkamai pa",
+   "edition_from": "2003-12-03T00:00:00",
+   "edition_to": "2004-02-29T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   },
   {
@@ -2831,6 +3401,24 @@
   },
   {
    "source_file": "amending",
+   "act": "IX-2139",
+   "dok_nr": "IX-2139",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:4",
+   "keys": [
+    "4"
+   ],
+   "part": "6",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "ref_date": "2017-01-01",
+   "ctx": "Papildyti 4 straipsnio 6 dalį 10 punktu: „10) Lietuvos bankas.“ 3 skirsn",
+   "edition_from": "2017-01-01T00:00:00",
+   "edition_to": "2017-06-30T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
    "act": "IX-2161",
    "dok_nr": "IX-2161",
    "from_article": "6",
@@ -2903,42 +3491,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-2179",
-   "dok_nr": "IX-2179",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:11",
-   "keys": [
-    "11"
-   ],
-   "part": "1",
-   "target_dok": "VIII-1872",
-   "target_did": "TAR.BBBB7F7A86B7",
-   "ref_date": "2004-04-27",
-   "ctx": "atinėmis bendrovėmis (kooperatyvais) tvarką nustato Lietuvos Respublikos Vyriausybė.“ 2 straipsnis. 11 straipsnio 1 dalies 2 punkto papildymas Papildyti 11 stra",
-   "edition_from": "2000-07-31T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2179",
-   "dok_nr": "IX-2179",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:11",
-   "keys": [
-    "11"
-   ],
-   "part": "1",
-   "target_dok": "VIII-1872",
-   "target_did": "TAR.BBBB7F7A86B7",
-   "ref_date": "2004-04-27",
-   "ctx": "ietuvos Respublikos Vyriausybė.“ 2 straipsnis. 11 straipsnio 1 dalies 2 punkto papildymas Papildyti 11 straipsnio 1 dalies 2 punktą sakiniu „Kooperatinės bendro",
-   "edition_from": "2000-07-31T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-2201",
    "dok_nr": "IX-2201",
    "from_article": "3",
@@ -2957,706 +3509,165 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:58",
-   "keys": [
-    "58"
-   ],
-   "part": "16",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "1. Pakeisti 58 straipsnio 16 dalies pirmąją pastraipą ir ją išdėstyti taip:",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:5",
-   "keys": [
-    "5"
-   ],
-   "part": "5",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "s ūkio veikloje, laisvųjų ekonominių zonų įmonių, juridinių asmenų (išskyrus nurodytus šio Įstatymo 5 straipsnio 5 dalyje), kuriuose dirba riboto darbingumo asm",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:58",
-   "keys": [
-    "58"
-   ],
-   "part": "16",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": " kredito unijos apmokestinamasis pelnas apmokestinamas šioje dalyje nustatyta tvarka:“. 2. Pakeisti 58 straipsnio 16 dalies 3 punktą ir jį išdėstyti taip: „3 ) ",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:5",
-   "keys": [
-    "5"
-   ],
-   "part": "5",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "o 16 dalies 3 punktą ir jį išdėstyti taip: „3 ) juridiniai asmenys (išskyrus nurodytus šio Įstatymo 5 straipsnio 5 dalyje), kurių pajamos už pačių pagamintą pro",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:64",
-   "keys": [
-    "64"
-   ],
-   "part": "3",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "Pakeisti 64 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio Įstatymo 65 ",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "1",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "Pakeisti 64 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio Įstatymo 65 straipsnio 1 dalies 4 ir 5 punktuose nurodytais būdais supap",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2252",
-   "dok_nr": "IX-2252",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "1",
-   "target_dok": "VIII-729",
-   "target_did": "TAR.D5496D69DF98",
-   "ref_date": "2004-06-01",
-   "ctx": "ba jos įgaliota institucija. Perkančioji organizacija, atlikdama supaprastintą pirkimą šio Įstatymo 65 straipsnio 1 dalies 4 ir 5 punktuose nurodytais būdais va",
-   "edition_from": "2004-06-01T00:00:00",
-   "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2336",
-   "dok_nr": "IX-2336",
-   "from_article": "3",
-   "result": "resolved_target_in_force|sample9prov_part_missing:103",
-   "keys": [
-    "103"
-   ],
-   "part": "1",
-   "target_dok": "IX-785",
-   "target_did": "TAR.EC588C321777",
-   "ref_date": "2004-07-08",
-   "ctx": "Pakeisti 103 straipsnio 1 dalies 6 punktą ir jį išdėstyti taip: „6) kitos",
-   "edition_from": "2004-07-08T00:00:00",
-   "edition_to": "2004-11-08T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2336",
-   "dok_nr": "IX-2336",
-   "from_article": "14",
-   "result": "resolved_target_in_force|sample9prov_part_missing:232",
-   "keys": [
-    "232"
-   ],
-   "part": "1",
-   "target_dok": "IX-785",
-   "target_did": "TAR.EC588C321777",
-   "ref_date": "2004-07-08",
-   "ctx": "1. Papildyti 232 straipsnio 1 dalį nauju 6 punktu: „6) pavesti ikiteisminio t",
-   "edition_from": "2004-07-08T00:00:00",
-   "edition_to": "2004-11-08T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2336",
-   "dok_nr": "IX-2336",
-   "from_article": "14",
-   "result": "resolved_target_in_force|sample9prov_part_missing:232",
-   "keys": [
-    "232"
-   ],
-   "part": "1",
-   "target_dok": "IX-785",
-   "target_did": "TAR.EC588C321777",
-   "ref_date": "2004-07-08",
-   "ctx": "ajame skirsniuose numatytą proceso veiksmą ar organizuoti šio proceso veiksmo atlikimą;“. 2. Buvusį 232 straipsnio 1 dalies 6 punktą laikyti 7 punktu.",
-   "edition_from": "2004-07-08T00:00:00",
-   "edition_to": "2004-11-08T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2422",
-   "dok_nr": "IX-2422",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": null,
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2004-08-23",
-   "ctx": "17 straipsnio 10 punkte po žodžio „skaičiaus“ įrašyti žodžius „",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2422",
-   "dok_nr": "IX-2422",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:30",
-   "keys": [
-    "30"
-   ],
-   "part": "1",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2004-08-23",
-   "ctx": "30 straipsnio 1 dalyje po žodžio „Seniūnijos“ įrašyti žodį „pav",
-   "edition_from": "1998-07-02T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2423",
-   "dok_nr": "IX-2423",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
    "from_article": "1",
    "result": "resolved_target_in_force|prov_part_missing:1",
    "keys": [
     "1"
    ],
-   "part": "1",
-   "target_dok": "I-558",
-   "target_did": "TAR.0120FD7BCFFC",
-   "ref_date": "2004-08-23",
-   "ctx": "1 straipsnio 1 dalyje vietoj žodžio „savivaldos“ įrašyti žodį ",
-   "edition_from": "2003-12-10T00:00:00",
-   "edition_to": "2004-09-03T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2423",
-   "dok_nr": "IX-2423",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "1",
-   "target_dok": "I-558",
-   "target_did": "TAR.0120FD7BCFFC",
-   "ref_date": "2004-08-23",
-   "ctx": "2 straipsnio 1 dalyje vietoj žodžių „išrinktos savivaldos inst",
-   "edition_from": "2003-12-10T00:00:00",
-   "edition_to": "2004-09-03T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2423",
-   "dok_nr": "IX-2423",
-   "from_article": "10",
-   "result": "resolved_target_in_force|prov_part_missing:13",
-   "keys": [
-    "13"
-   ],
-   "part": "3",
-   "target_dok": "I-558",
-   "target_did": "TAR.0120FD7BCFFC",
-   "ref_date": "2004-08-23",
-   "ctx": "13 straipsnio 3 dalyje vietoj skaičių „1:100000“ įrašyti skaiči",
-   "edition_from": "2003-12-10T00:00:00",
-   "edition_to": "2004-09-03T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2484",
-   "dok_nr": "IX-2484",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:4",
-   "keys": [
-    "4"
-   ],
-   "part": "1",
-   "target_dok": "I-1857",
-   "target_did": "TAR.930E1DFE9210",
-   "ref_date": "2004-10-12",
-   "ctx": "4 straipsnio 1 dalyje vietoj žodžių „Lietuvos Respublikos Seim",
-   "edition_from": "2004-10-12T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2484",
-   "dok_nr": "IX-2484",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:6",
-   "keys": [
-    "6"
-   ],
-   "part": "1",
-   "target_dok": "I-1857",
-   "target_did": "TAR.930E1DFE9210",
-   "ref_date": "2004-10-12",
-   "ctx": "6 straipsnio 1 dalyje po žodžio „nuo“ įrašyti žodį „jų“, vieto",
-   "edition_from": "2004-10-12T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2508",
-   "dok_nr": "IX-2508",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": "1",
-   "target_dok": "VIII-1916",
-   "target_did": "TAR.2332D8FF5A11",
-   "ref_date": "2004-10-26",
-   "ctx": "ka Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos (Konvencijos 17 straipsnio 1 dalis); 2) Priešgaisrinės apsaugos ir gelbėj",
-   "edition_from": "2004-10-26T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2508",
-   "dok_nr": "IX-2508",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
    "part": "2",
-   "target_dok": "VIII-1916",
-   "target_did": "TAR.2332D8FF5A11",
-   "ref_date": "2004-10-26",
-   "ctx": "ja, atsakinga už ryšio punkto funkcijų pagal Konvencijos 10 ir 12 straipsnius atlikimą (Konvencijos 17 straipsnio 2 dalis).“",
-   "edition_from": "2004-10-26T00:00:00",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 1 straipsnio 2 dalį ir šią dalį išdėstyti taip: „Nuolatiniais ",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
+   "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-2525",
-   "dok_nr": "IX-2525",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:5",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:1",
    "keys": [
-    "5"
+    "1"
    ],
    "part": "4",
-   "target_dok": "I-1001",
-   "target_did": "TAR.A7991130B5FA",
-   "ref_date": "2004-11-02",
-   "ctx": "Papildyti 5 straipsnio 4 dalį 6 punktu: „6) pritarti ar nepritarti reika",
-   "edition_from": "1997-12-01T00:00:00",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 1 straipsnio 4 dalį ir ją išdėstyti taip: „4. Nuolat Lietuvos ",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
    "temporal_class": "genuine_part_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-2525",
-   "dok_nr": "IX-2525",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_part_missing:11",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:1",
+   "keys": [
+    "1"
+   ],
+   "part": "2",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 1 straipsnio 2 dalį ir ją išdėstyti taip: „Nuolat Lietuvos Res",
+   "edition_from": "2003-12-30T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:11",
    "keys": [
     "11"
    ],
-   "part": "3",
-   "target_dok": "I-1001",
-   "target_did": "TAR.A7991130B5FA",
-   "ref_date": "2004-11-02",
-   "ctx": "11 straipsnio 3 dalyje išbraukti žodį „Nacionalinėje“, po žodži",
-   "edition_from": "1997-12-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2541",
-   "dok_nr": "IX-2541",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:4",
-   "keys": [
-    "4"
-   ],
-   "part": "5",
-   "target_dok": "VIII-1212",
-   "target_did": "TAR.DDA1BD559D9B",
-   "ref_date": "2004-11-04",
-   "ctx": "4 straipsnio 5 dalyje po žodžio „valdyba“ įrašyti žodžius „pri",
-   "edition_from": "2004-11-04T00:00:00",
-   "edition_to": "2006-05-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2552",
-   "dok_nr": "IX-2552",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:4",
-   "keys": [
-    "4"
-   ],
-   "part": "5",
-   "target_dok": "IX-2216",
-   "target_did": "TAR.6F78CE34986D",
-   "ref_date": "2004-11-09",
-   "ctx": "arba pagal Lietuvos Respublikos pilietybės įstatymo įgyvendinimo įstatymo (Žin., 2002, Nr. 95-4088) 4 straipsnio 5 dalį priimamas sprendimas dėl asmens Lietuvos",
-   "edition_from": "2004-05-14T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2552",
-   "dok_nr": "IX-2552",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:8",
-   "keys": [
-    "8"
-   ],
-   "part": "4",
-   "target_dok": "IX-2216",
-   "target_did": "TAR.6F78CE34986D",
-   "ref_date": "2004-11-09",
-   "ctx": "aktų nustatyta tvarka nepateikia prašymo išduoti leidimą gyventi Lietuvos Respublikoje.“ 2. Buvusią 8 straipsnio 4 dalį laikyti 5 dalimi. Skelbiu šį Lietuvos Re",
-   "edition_from": "2004-05-14T00:00:00",
+   "part": "1",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 11 straipsnio 1 dalį ir ją išdėstyti taip: „Nukentėjusiųjų asme",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
    "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-275",
-   "dok_nr": "IX-275",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
    "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:4",
+   "result": "resolved_target_in_force|prov_missing:11",
    "keys": [
-    "4"
-   ],
-   "part": "7",
-   "target_dok": "I-761",
-   "target_did": "TAR.B89A2566EFC9",
-   "ref_date": "2001-04-19",
-   "ctx": "Papildyti 4 straipsnio 7 dalį ir ją išdėstyti taip: „Valstybinei paminkl",
-   "edition_from": "1996-02-14T00:00:00",
-   "edition_to": "2004-11-25T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-299",
-   "dok_nr": "IX-299",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_part_missing:13",
-   "keys": [
-    "13"
+    "11"
    ],
    "part": "1",
-   "target_dok": "I-558",
-   "target_did": "TAR.0120FD7BCFFC",
-   "ref_date": "2001-04-26",
-   "ctx": "13 straipsnio 1 dalyje po žodžių „nustatyti ar keisti jų ribas“",
-   "edition_from": "1999-12-24T00:00:00",
-   "edition_to": "2001-05-15T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-371",
-   "dok_nr": "IX-371",
-   "from_article": "11",
-   "result": "resolved_otherlaw_in_force|prov_part_missing:26",
-   "keys": [
-    "26"
-   ],
-   "part": "1",
-   "target_dok": "I-2882",
-   "target_did": "TAR.BE3136A78E80",
-   "ref_date": "2001-06-12",
-   "ctx": "1. Šis įstatymas, išskyrus Notariato įstatymo 26 straipsnio 1 dalies 15 ir 16 punktus, įsigalioja nuo Lietuvo",
-   "edition_from": "2001-06-12T00:00:00",
-   "edition_to": "2002-03-11T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-371",
-   "dok_nr": "IX-371",
-   "from_article": "11",
-   "result": "resolved_otherlaw_in_force|prov_part_missing:26",
-   "keys": [
-    "26"
-   ],
-   "part": "1",
-   "target_dok": "I-2882",
-   "target_did": "TAR.BE3136A78E80",
-   "ref_date": "2001-06-12",
-   "ctx": "ietuvos Respublikos civilinio kodekso (Žin., 2000, Nr. 74-2262) įsigaliojimo. 2. Notariato įstatymo 26 straipsnio 1 dalies 15 ir 16 punktai įsigalioja nuo Lietu",
-   "edition_from": "2001-06-12T00:00:00",
-   "edition_to": "2002-03-11T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:54",
-   "keys": [
-    "54"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "skirties akcinės bendrovės „Lietuvos energija“ reorganizavimui netaikomi Akcinių bendrovių įstatymo 54 straipsnio 6, 10 ir 14 dalių, 66 straipsnio 2 dalies, 67,",
-   "edition_from": "2001-04-20T00:00:00",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 11 straipsnio 1 dalį ir ją išdėstyti taip: „1. Asmenys (šeimos)",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
    "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:66",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:18",
    "keys": [
-    "66"
+    "18"
    ],
    "part": "2",
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "vos energija“ reorganizavimui netaikomi Akcinių bendrovių įstatymo 54 straipsnio 6, 10 ir 14 dalių, 66 straipsnio 2 dalies, 67, 68 straipsnių, 69 straipsnio 1, ",
-   "edition_from": "2001-04-20T00:00:00",
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 18 straipsnio 2 dalį ir ją išdėstyti taip: „2. Šeimai (vienam g",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
    "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67",
-    "68"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "vimui netaikomi Akcinių bendrovių įstatymo 54 straipsnio 6, 10 ir 14 dalių, 66 straipsnio 2 dalies, 67, 68 straipsnių, 69 straipsnio 1, 2 ir 3 dalių, 70 straips",
-   "edition_from": "2001-04-20T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:69",
-   "keys": [
-    "69"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "inių bendrovių įstatymo 54 straipsnio 6, 10 ir 14 dalių, 66 straipsnio 2 dalies, 67, 68 straipsnių, 69 straipsnio 1, 2 ir 3 dalių, 70 straipsnio 2 ir 3 dalių, 7",
-   "edition_from": "2001-04-20T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:70",
-   "keys": [
-    "70"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "ipsnio 6, 10 ir 14 dalių, 66 straipsnio 2 dalies, 67, 68 straipsnių, 69 straipsnio 1, 2 ir 3 dalių, 70 straipsnio 2 ir 3 dalių, 71 straipsnio 2 ir 4 dalių bei 7",
-   "edition_from": "2001-04-20T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:71",
-   "keys": [
-    "71"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": " straipsnio 2 dalies, 67, 68 straipsnių, 69 straipsnio 1, 2 ir 3 dalių, 70 straipsnio 2 ir 3 dalių, 71 straipsnio 2 ir 4 dalių bei 72 straipsnio 1 ir 10 dalių r",
-   "edition_from": "2001-04-20T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-411",
-   "dok_nr": "IX-411",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:72",
-   "keys": [
-    "72"
-   ],
-   "part": null,
-   "target_dok": "I-528",
-   "target_did": "TAR.0C2D1F38F3A7",
-   "ref_date": "2001-06-28",
-   "ctx": "raipsnių, 69 straipsnio 1, 2 ir 3 dalių, 70 straipsnio 2 ir 3 dalių, 71 straipsnio 2 ir 4 dalių bei 72 straipsnio 1 ir 10 dalių reikalavimai. Kiti Akcinių bendr",
-   "edition_from": "2001-04-20T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-426",
-   "dok_nr": "IX-426",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
    "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:31",
+   "result": "resolved_target_in_force|prov_missing:19",
    "keys": [
-    "31"
+    "19"
    ],
-   "part": "3",
-   "target_dok": "I-829",
-   "target_did": "TAR.E494873BC005",
-   "ref_date": "2001-07-05",
-   "ctx": "1. Papildyti 31 straipsnio 3 dalį nauju 4 punktu: „4) įrašo duomenis apie pi",
-   "edition_from": "1998-07-02T00:00:00",
+   "part": null,
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "Pakeisti 19 straipsnio 3 punktą ir jį išdėstyti taip: „3) socialinę paša",
+   "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
    "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-429",
-   "dok_nr": "IX-429",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:1",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_missing:4",
    "keys": [
-    "1"
+    "4"
    ],
-   "part": "4",
-   "target_dok": "I-924",
-   "target_did": "TAR.4043B97881A2",
-   "ref_date": "2001-07-05",
-   "ctx": "Pakeisti 1 straipsnio 4 dalį, 8 dalį (dėl savivaldybės psichikos sveika",
-   "edition_from": "1999-12-22T00:00:00",
-   "edition_to": "2001-07-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
+   "part": null,
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "enantiems asmenims) skirti paslaugomis, kai šeima (vienas gyvenantis asmuo) neatitinka šio Įstatymo 4 straipsnio 2 ir 3 dalių reikalavimų ar nevykdo šio Įstatym",
+   "edition_from": "2003-12-30T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
-   "act": "IX-429",
-   "dok_nr": "IX-429",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:17",
+   "act": "IX-2217",
+   "dok_nr": "IX-2217",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_missing:22",
    "keys": [
-    "17"
+    "22"
    ],
    "part": "1",
-   "target_dok": "I-924",
-   "target_did": "TAR.4043B97881A2",
-   "ref_date": "2001-07-05",
-   "ctx": "Pakeisti 17 straipsnio 1 dalį ir ją išdėstyti taip: „Jeigu nepilnametis ",
-   "edition_from": "1999-12-22T00:00:00",
-   "edition_to": "2001-07-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-429",
-   "dok_nr": "IX-429",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:25",
-   "keys": [
-    "25"
-   ],
-   "part": "3",
-   "target_dok": "I-924",
-   "target_did": "TAR.4043B97881A2",
-   "ref_date": "2001-07-05",
-   "ctx": "Pakeisti 25 straipsnio 3 dalį ir ją išdėstyti taip: „Kai hospitalizuojam",
-   "edition_from": "1999-12-22T00:00:00",
-   "edition_to": "2001-07-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
+   "target_dok": "IX-1892",
+   "target_did": "TAR.A30BFB796F0D",
+   "ref_date": "2004-05-04",
+   "ctx": "nantis asmuo) neatitinka šio Įstatymo 4 straipsnio 2 ir 3 dalių reikalavimų ar nevykdo šio Įstatymo 22 straipsnio 1 dalies 4 punkte ir 2 dalyje nustatytų pareig",
+   "edition_from": "2003-12-30T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
   }
  ]
 }

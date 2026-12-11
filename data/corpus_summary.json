@@ -5,63 +5,59 @@
  "acts_with_suvestine": 556,
  "counts_prefix": {
   "ok_self": 14381,
-  "resolved_otherlaw_in_force": 1907,
+  "resolved_otherlaw_in_force": 1972,
   "ok_constitution": 1773,
   "eu_external": 1734,
   "ok_sample9": 773,
   "self_missing": 482,
   "self_part_missing": 65,
-  "BROKEN_ACT_repealed": 48,
   "unresolved_otherlaw": 47,
   "sample9_missing": 44,
-  "other_not_yet_in_force": 20,
   "self_repealed_placeholder": 11,
   "sample9_part_missing": 9,
   "self_part_repealed": 4,
+  "other_not_yet_in_force": 3,
   "sample9_repealed_placeholder": 2
  },
- "flags_total": 941,
+ "flags_total": 820,
  "flags_by_prefix": {
   "self_missing": 482,
-  "resolved_otherlaw_in_force|prov_missing": 136,
-  "resolved_otherlaw_in_force|prov_part_missing": 69,
+  "resolved_otherlaw_in_force|prov_missing": 94,
   "self_part_missing": 65,
-  "BROKEN_ACT_repealed": 48,
   "unresolved_otherlaw": 47,
   "sample9_missing": 44,
-  "other_not_yet_in_force|prov_ok": 16,
+  "resolved_otherlaw_in_force|prov_part_missing": 44,
+  "resolved_otherlaw_in_force|prov_repealed_placeholder": 15,
   "self_repealed_placeholder": 11,
   "sample9_part_missing": 9,
-  "resolved_otherlaw_in_force|prov_repealed_placeholder": 4,
   "self_part_repealed": 4,
   "sample9_repealed_placeholder": 2,
-  "other_not_yet_in_force": 2,
-  "other_not_yet_in_force|prov_missing": 1,
-  "other_not_yet_in_force|prov_part_missing": 1
+  "other_not_yet_in_force|prov_ok": 2,
+  "other_not_yet_in_force|prov_missing": 1
  },
  "flags_by_source": {
-  "suvestine": 414,
-  "legalact": 527
+  "suvestine": 351,
+  "legalact": 469
  },
- "flags_bibliography_ctx": 101,
- "flags_in_suspect_amending_base_acts": 149,
+ "flags_bibliography_ctx": 36,
+ "flags_in_suspect_amending_base_acts": 148,
  "suspect_amending_base_acts": 171,
  "flags_top_acts": {
-  "IX-2112": 47,
-  "IX-751": 36,
   "VIII-1619": 23,
   "XII-775": 23,
   "XII-776": 20,
   "XII-785": 18,
   "IX-1182": 15,
-  "XIII-2719": 14,
+  "XIII-2719": 13,
   "XIV-164": 13,
-  "VIII-724": 12,
   "XI-393": 11,
   "XII-774": 11,
   "XII-800": 11,
   "I-2223": 10,
-  "IX-1997": 10
+  "IX-1997": 10,
+  "X-1526": 10,
+  "IX-2085": 9,
+  "IX-317": 9
  },
  "placeholder_tier_rows": [
   {
@@ -103,6 +99,143 @@
    "suvestine_from": "2026-08-01",
    "target_row": null,
    "ctx": "mentus, kurių formą tvirtina Nacionalinės žemės tarnybos vadovas. 3. Atsakomybė už šio įstatymo 54, 55 ir 59 straipsniuose nurodytus pažeidimus taikoma ir juridinių asmenų "
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:37",
+   "keys": [
+    "37"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "ir papildymo įstatymas (Žin., 1996, Nr. 65-1535); 7) Lietuvos Respublikos komercinių bankų įstatymo 37 straipsnio papildymo įstatymas (Žin., 1996, Nr. 105-2397); 8"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:30",
+   "keys": [
+    "30"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "o papildymo įstatymas (Žin., 1996, Nr. 105-2397); 8) Lietuvos Respublikos komercinių bankų įstatymo 30 straipsnio papildymo įstatymas (Žin., 1997, Nr. 33-811); 9) "
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:37",
+   "keys": [
+    "17",
+    "37",
+    "39",
+    "40",
+    "53",
+    "54"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "1997, Nr. 64-1504); 10) Lietuvos Respublikos komercinių bankų įstatymo papildymo 53-1 straipsniu ir 17, 37, 39, 40, 53, 54 straipsnių pakeitimo įstatymas (Žin., 1997, Nr. 66-1595); 11"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:28",
+   "keys": [
+    "28"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "o pakeitimo įstatymas (Žin., 1997, Nr. 84-2092); 12) Lietuvos Respublikos komercinių bankų įstatymo 28 straipsnio pakeitimo įstatymas (Žin., 1997, Nr. 117-3004); 1"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:26",
+   "keys": [
+    "6",
+    "26"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "io pakeitimo įstatymas (Žin., 2000, Nr. 28-768); 15) Lietuvos Respublikos komercinių bankų įstatymo 6, 26 straipsnių papildymo įstatymas (Žin., 2000, Nr. 29-804); 16)"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:27",
+   "keys": [
+    "2",
+    "6",
+    "7",
+    "14",
+    "18",
+    "24",
+    "27",
+    "33",
+    "34"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "ų pakeitimo įstatymas (Žin., 2000, Nr. 61-1836); 17) Lietuvos Respublikos komercinių bankų įstatymo 2, 6, 7, 14, 18, 24, 27, 33, 34 straipsnių pakeitimo įstatymas (Žin., 2001, Nr. 16-492); 18)"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:44",
+   "keys": [
+    "44",
+    "46",
+    "47",
+    "53",
+    "53-1"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-16",
+   "target_row": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "ų pakeitimo įstatymas (Žin., 2001, Nr. 39-1354); 22) Lietuvos Respublikos komercinių bankų įstatymo 44, 46, 47, 53, 53-1 straipsnių pakeitimo ir 50, 51, 52 straipsnių pripažinimo ne"
   },
   {
    "act": "IX-2206",
@@ -291,6 +424,74 @@
    "suvestine_from": "2025-07-01",
    "target_row": null,
    "ctx": "Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 8 straipsnio pripažinimo netekusiu galios įstatymas 2. Lietuvo"
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "39-1",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:30",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "suvestine_from": "2025-07-01",
+   "target_row": {
+    "dok_nr": "IX-1709",
+    "pavadinimas": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "tiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalyje ar 30 straipsnio 1 dalyje nurodytą priežiūros institucijos sprendi"
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "39-1",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:30",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "suvestine_from": "2025-07-01",
+   "target_row": {
+    "dok_nr": "IX-1709",
+    "pavadinimas": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "tiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalyje ar 30 straipsnio 1 dalyje nurodyti reikalavimai. 5. Valdymo įmonė "
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "41-1",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:30",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "suvestine_from": "2025-07-01",
+   "target_row": {
+    "dok_nr": "IX-1709",
+    "pavadinimas": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "uotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalį ar 30 straipsnio 1 dalį. Valdymo įmonė šiai informacijai pateikti "
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "43",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:30",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "suvestine_from": "2025-07-01",
+   "target_row": {
+    "dok_nr": "IX-1709",
+    "pavadinimas": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "uotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalį ar 30 straipsnio 1 dalį, ir gauti šios informacijos ir dokumentų k"
   },
   {
    "act": "XII-1869",
