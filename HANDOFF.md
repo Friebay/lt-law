@@ -121,8 +121,12 @@ regenerable data above.
    Key adjudication rule learned: use citing act **adoption** date vs repeal date
    (XI-1480/XIV-785 demoted: adopted before repeal = spent instructions, not errors);
    demote same-law repealers, entry-into-force lists, unnumbered-article conventions.
-   Next: batch 2 = absent-at-date rows (2,964) with same method (scripts/batch1_*.py
-   patterns; evidence `data/batch1_verdicts.json`).
+   Batch 2 DONE as triage+DOCX-verify (2026-12-11, `docs/BATCH2_REPORT.md`): 2,964 rows
+   triaged (1,110 survivors after adoption-date/context filters), all survivors DOCX-verified
+   (830 genuine_docx) — but spot-checks (XV-258→I-2223 15-1 same-law creation, I-1001
+   point-structured parts, I-2223 unnumbered-paragraph convention closed as artefact)
+   show no safe promotions without per-case manual reads. Next: manual cluster reads
+   (top targets I-829, XIII-1162, IX-743 in `data/batch2_verdicts.json`).
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified
