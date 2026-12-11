@@ -56,16 +56,20 @@ need `decide +kernel +revert`.
 Batch 5 (`docs/BATCH5_REPORT.md`): Q1 122 repealed rows → 112 groups adjudicated
 (24 DOCX-artefact, 21 entry-list, 21 repealer, 15 spent, 9 bibliography, …);
 temporal placeholder-part fix (repealed 122 → 65, genuine 2,894 → 2,837);
-I-2882 probe closed as unnumbered-paragraph convention (156 rows). Remaining:
-65 repealed rows (article-level) + Q2 clusters (I-678 multi-target question first, then I-549).
+I-2882 probe closed as unnumbered-paragraph convention (156 rows).
+Batch 6 DONE (`docs/BATCH6_REPORT.md`): residual repealed = 0 unadjudicated;
+Q2 re-triage 2,772 → 805 survivors → 497 genuine_docx; 211 manually demoted by
+cluster (IX-743 G11 ×51, I-678 bankų-shadowing ×37 — stemmer defect documented,
+fix deferred to lemmatizer), 286 pending (parallel ABĮ acts, ANK art. 589
+enumerations, …). Promotions still 0 (LT-013+ open).
 
-### A6. Temporal adjudication, batch 6 (recommended, highest yield per hour)
+### A6. Temporal adjudication, batch 7 (recommended, highest yield per hour)
 
-Queue: remaining 65 `genuine_repealed_before_date` rows in `data/temporal_summary.json`
-(article-level placeholders; batch-5 verdicts cover the pre-fix 122-row pool) +
-`data/batch2_verdicts.json` genuine rows — note batch2_verdicts predates the chase
-fix, so re-triage on the current temporal pool before manual reads (batch-5 lesson).
-Method (proven in batches 1–5, reports in `docs/BATCH{1,2,3,4,5}_REPORT.md`):
+Queue: `pending_manual_read` rows in `data/batch6_verdicts.json` (286 genuine_docx;
+parallel ABĮ acts I-528/VIII-1835 first, then ANK art. 589 enumerations, IX-1737).
+Re-triage scripts (`batch2_triage.py`/`batch2_verify.py`) were regenerated in
+batch 6 — current `data/batch2_verdicts.json` is post-chase/post-fix.
+Method (proven in batches 1–6, reports in `docs/BATCH{1,2,3,4,5,6}_REPORT.md`):
 1. Group rows by (citing act × target provision); rank by target volume.
 2. For each group: read citing sentence in official extracted text; check target
    article status in the edition DOCX valid at **adoption** date (fetch via
@@ -79,7 +83,7 @@ Method (proven in batches 1–5, reports in `docs/BATCH{1,2,3,4,5}_REPORT.md`):
 4. Promote via `scripts/gen_lean_batch1.py` pattern (new LT-013+): Gen module if needed,
    theorems, `errori.json` entry with quote + repeal law (extract from target DOCX segment:
    heading para “Neteko galios nuo …” + following `Nr.` entry — pick latest Nr. date ≤ repeal date).
-5. Demote with reason codes into `docs/BATCH6_REPORT.md`; commit per ~10 findings.
+5. Demote with reason codes into `docs/BATCH7_REPORT.md`; commit per ~10 findings.
 
 Pitfalls learned (all documented in batch reports): chained amendments (chase to ultimate
 base target — implemented), multi-target amending laws (single-target assumption fails —

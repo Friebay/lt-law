@@ -131,8 +131,11 @@ regenerable data above.
    112 groups) adjudicated, **0 promotions** (24 DOCX-artefact groups: suvestine
    whole-article placeholder bleed); temporal placeholder-part fix applied
    (repealed 122 → 65, genuine 2,894 → 2,837); I-2882 probe closed as
-   unnumbered-paragraph convention (156 rows). Next (batch 6): remaining 65
-   article-level repealed rows + Q2 clusters (I-678 multi-target question first).
+   unnumbered-paragraph convention (156 rows).
+   Batch 6 DONE (2026-12-11, `docs/BATCH6_REPORT.md`): residual repealed rows all
+   batch-5-adjudicated; Q2 re-triaged (805 survivors, 497 genuine_docx), 211 rows
+   demoted by cluster (IX-743 G11, I-678 bankų/banko stemmer shadowing — fix
+   deferred to lemmatizer), 286 pending (parallel ABĮ acts first). Promotions: 0.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified
