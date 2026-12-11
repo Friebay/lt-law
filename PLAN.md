@@ -103,6 +103,8 @@ dead candidates 626 → 60 (arts. 1–3 subset: 28, exhaustive manual precision 
 just under the 80% publish target — counts published as candidates with measured
 precision); sentence-aligned duplicates: 14 groups, 0 verified conflicts;
 deadline arithmetic: +1 verified impossible date S-002 XI-1923 (Kėdainių LEZ).
+The 22 truly-dead arts. 1–3 aliases were hand-verified 2026-12-12 and published
+in `docs/DEAD_DEFINITIONS_ANNEX.md`.
 
 1. Replace stemmer with lemmatizer-grade LT morphology (or e-Kalba lemmas) in
    `scripts/semantic_pilot2.py` usage matching; re-measure dead-definition precision

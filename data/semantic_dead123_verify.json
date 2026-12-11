@@ -1,0 +1,470 @@
+[
+ {
+  "act": "VIII-512",
+  "dok_nr": "VIII-512",
+  "term": "teritorinė jūra",
+  "definitions": [
+   {
+    "pos": 7451,
+    "end": 7477,
+    "art": "3",
+    "sentence": "Lietuvos Respublikos teritorinė jūra (toliau – teritorinė jūra) – Lietuvos Respublikos pakrantės 12 jūrmylių pločio Baltijos jūros vandenų juosta, išskiriama nuo bazinės linijos, jungiančios labiausiai į jūrą nutolusius jūrų uostų molų taškus, kuri yra sudedamoji Lietuvos Respublikos teritorijos dalis ir kurios ribas su kaimyninėmis valstybėmis nustato Lietuvos Respublikos tarptautinės sutartys, visuotinai pripažinti"
+   }
+  ],
+  "lemma_seq_occurrences": 5,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   6514,
+   7010,
+   7302,
+   7435,
+   7461
+  ],
+  "first_def_end": 7477,
+  "joined_len": 29593
+ },
+ {
+  "act": "X-296",
+  "dok_nr": "X-296",
+  "term": "išlaikytinis",
+  "definitions": [
+   {
+    "pos": 1153,
+    "end": 1176,
+    "art": "2",
+    "sentence": "Nuo smurtinio nusikaltimo mirusio asmens išlaikytinis (toliau – išlaikytinis) – asmens, kuriam smurtiniu nusikaltimu buvo atimta gyvybė, mirties dieną išlaikomas arba tą dieną turėjęs teisę gauti iš jo išlaikymą asmuo."
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   1140,
+   1163
+  ],
+  "first_def_end": 1176,
+  "joined_len": 30799
+ },
+ {
+  "act": "XIII-2825",
+  "dok_nr": "XIII-2825",
+  "term": "Policijos departamentas",
+  "definitions": [
+   {
+    "pos": 2373,
+    "end": 2407,
+    "art": "2",
+    "sentence": "Preziumuojama, kad turtas nėra gautas teisėtu būdu, kai jį nuosavybės teise turi ir jo negali teisėtomis pajamomis pagrįsti bent vieną iš šių sąlygų atitinkantys asmenys: 1) kurie buvo įtariami, kaltinami ar nuteisti už nusikaltimų, numatytų Lietuvos Respublikos baudžiamojo kodekso 123-1 straipsnyje, 129 straipsnio 2 dalies 9 punkte, 147 straipsnyje, 147-1 straipsnio 2 dalyje, 157 straipsnyje, 162 straipsnio 1 dalyje"
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   2295,
+   2383
+  ],
+  "first_def_end": 2407,
+  "joined_len": 27644
+ },
+ {
+  "act": "XV-393",
+  "dok_nr": "XV-393",
+  "term": "leidimo turėtojas",
+  "definitions": [
+   {
+    "pos": 10795,
+    "end": 10823,
+    "art": "3",
+    "sentence": "Asmuo, kuriam nuosavybės ar patikėjimo teise priklauso Žemės gelmių registre neregistruotas gręžinys arba kuris valdo ir (arba) naudoja tokį gręžinį ir kuriam: 1) pagal Žemės gelmių įstatymą požeminio vandens ištekliams naudoti reikia leidimo, gavęs savivaldybės mero arba jo įgalioto savivaldybės administracijos direktoriaus pritarimą naudoti gręžinį, turi kreiptis į fizinį ar juridinį asmenį ar šių asmenų grupę, vei"
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   10805
+  ],
+  "first_def_end": 10823,
+  "joined_len": 21122
+ },
+ {
+  "act": "XIII-328",
+  "dok_nr": "XIII-328",
+  "term": "NACE",
+  "definitions": [
+   {
+    "pos": 14689,
+    "end": 14704,
+    "art": "3",
+    "sentence": "Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   14699
+  ],
+  "first_def_end": 14704,
+  "joined_len": 324119
+ },
+ {
+  "act": "X-1313",
+  "dok_nr": "X-1313",
+  "term": "stažas",
+  "definitions": [
+   {
+    "pos": 1131,
+    "end": 1148,
+    "art": "3",
+    "sentence": "Teisę gauti senatvės ar invalidumo pensijos dalį turi asmenys, kurie nurodytuoju laikotarpiu atitiko šias sąlygas: 1) gavo senatvės ar invalidumo pensiją, paskirtą turint būtinąjį valstybinio socialinio pensijų draudimo stažą (toliau – stažas) atitinkamos rūšies pensijai gauti; 2) visą laiką arba atskirais laikotarpiais turėjo draudžiamųjų pajamų, dėl kurių dydžio jiems buvo mokama ne visa paskirta senatvės ar invali"
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   1125,
+   1141
+  ],
+  "first_def_end": 1148,
+  "joined_len": 5795
+ },
+ {
+  "act": "XI-1375",
+  "dok_nr": "XI-1375",
+  "term": "prijungimo išlaidos",
+  "definitions": [
+   {
+    "pos": 15720,
+    "end": 15750,
+    "art": "2",
+    "sentence": "Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   15730
+  ],
+  "first_def_end": 15750,
+  "joined_len": 366514
+ },
+ {
+  "act": "IX-1597",
+  "dok_nr": "IX-1597",
+  "term": "Finansų įstaigų įstatymas",
+  "definitions": [
+   {
+    "pos": 4433,
+    "end": 4469,
+    "art": "2",
+    "sentence": "Finansinis turtas – Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas) apibūdintas turtas."
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   4408,
+   4443
+  ],
+  "first_def_end": 4469,
+  "joined_len": 28365
+ },
+ {
+  "act": "I-509",
+  "dok_nr": "I-509",
+  "term": "prašymų išduoti Šengeno vizas nagrinėjimas",
+  "definitions": [
+   {
+    "pos": 2992,
+    "end": 3045,
+    "art": "3",
+    "sentence": "2022-15428 18) prašymų išduoti Šengeno vizas priėmimą ir sprendimų dėl jų priėmimą (toliau – prašymų išduoti Šengeno vizas nagrinėjimas), vadovaujantis Reglamentu (EB) Nr."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   3002
+  ],
+  "first_def_end": 3045,
+  "joined_len": 11579
+ },
+ {
+  "act": "XI-393",
+  "dok_nr": "XI-393",
+  "term": "patronuojamoji įstaiga ES",
+  "definitions": [
+   {
+    "pos": 10379,
+    "end": 10415,
+    "art": "2",
+    "sentence": "Patronuojamoji įstaiga Europos Sąjungoje (toliau – patronuojamoji įstaiga ES) –trečiosios valstybės patronuojančiosios įmonės valstybėje narėje įsteigta patronuojamoji kredito įstaiga arba patronuojamoji finansų maklerio įmonė."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   10389
+  ],
+  "first_def_end": 10415,
+  "joined_len": 452891
+ },
+ {
+  "act": "VIII-72",
+  "dok_nr": "VIII-72",
+  "term": "nelegaliai išvežti kultūros objektai",
+  "definitions": [
+   {
+    "pos": 3549,
+    "end": 3596,
+    "art": "1",
+    "sentence": "įstatymo Nr.VIII-72 priedėlis UNIDROIT KONVENCIJA DĖL PAVOGTŲ AR NETEISĖTAI IŠVEŽTŲ KULTŪROS OBJEKTŲ Šalys, šios Konvencijos narės, susirinkusios Italijos Respublikos Vyriausybės kvietimu Romoje 1995 metų birželio 7-24 dienomis į diplomatinę konferenciją UNIDROIT konvencijos dėl pavogtų ar neteisėtai išvežtų kultūros objektų tarptautinio grąžinimo projektui priimti, būdamos įsitikinusios, kaip svarbu saugoti kultūros"
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   3559
+  ],
+  "first_def_end": 3596,
+  "joined_len": 22216
+ },
+ {
+  "act": "I-1626",
+  "dok_nr": "I-1626",
+  "term": "šalinimas",
+  "definitions": [
+   {
+    "pos": 3601,
+    "end": 3621,
+    "art": "2",
+    "sentence": "Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas."
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   3591,
+   3611
+  ],
+  "first_def_end": 3621,
+  "joined_len": 25417
+ },
+ {
+  "act": "I-1491",
+  "dok_nr": "I-1491",
+  "term": "NACE",
+  "definitions": [
+   {
+    "pos": 24186,
+    "end": 24201,
+    "art": "3",
+    "sentence": "Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   24196
+  ],
+  "first_def_end": 24201,
+  "joined_len": 363873
+ },
+ {
+  "act": "I-1452",
+  "dok_nr": "I-1452",
+  "term": "darbinis etalonas",
+  "definitions": [
+   {
+    "pos": 6966,
+    "end": 6994,
+    "art": "2",
+    "sentence": "Matavimo vienetų etalonai yra šie: 1) tarptautinis matavimo vieneto etalonas (toliau – tarptautinis etalonas) – matavimo vieneto etalonas, pripažintas tarptautinę sutartį pasirašiusių valstybių ir skirtas naudoti pasauliniu mastu; 2) nacionalinis matavimo vieneto etalonas (toliau – nacionalinis etalonas) – matavimo vieneto etalonas, kurį Lietuvos Respublikos Vyriausybė pripažįsta valstybėje pagrindu priskiriant konkr"
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   6976
+  ],
+  "first_def_end": 6994,
+  "joined_len": 93216
+ },
+ {
+  "act": "XI-2053",
+  "dok_nr": "XI-2053",
+  "term": "Energetikos įstatymas",
+  "definitions": [
+   {
+    "pos": 3574,
+    "end": 3606,
+    "art": "2",
+    "sentence": "Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Gamtinių dujų įstatyme ir kituose teisės aktuose."
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   3553,
+   3584
+  ],
+  "first_def_end": 3606,
+  "joined_len": 25959
+ },
+ {
+  "act": "XII-2608",
+  "dok_nr": "XII-2608",
+  "term": "autologinis naudojimas",
+  "definitions": [
+   {
+    "pos": 6128,
+    "end": 6161,
+    "art": "2",
+    "sentence": "Žmogaus lytinių ląstelių, reprodukcinių audinių ir (ar) embrionų autologinis naudojimas (toliau – autologinis naudojimas) – žmogaus lytinių ląstelių naudojimas pagalbinio apvaisinimo paslaugoms asmeniui, kurio jos yra, teikti, žmogaus reprodukcinių audinių naudojimas asmens, kurio jie yra, vaisingumui išsaugoti arba žmogaus embriono, kuriam sukurti panaudotos to žmogaus lytinės ląstelės, naudojimas pagalbinio apvaisi"
+   }
+  ],
+  "lemma_seq_occurrences": 3,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   1305,
+   6105,
+   6138
+  ],
+  "first_def_end": 6161,
+  "joined_len": 48884
+ },
+ {
+  "act": "VIII-1881",
+  "dok_nr": "VIII-1881",
+  "term": "elektros biržos dalyvis",
+  "definitions": [
+   {
+    "pos": 10817,
+    "end": 10851,
+    "art": "2",
+    "sentence": "Elektros energijos biržos dalyvis (toliau – elektros biržos dalyvis) – paskirtojo elektros energijos rinkos operatoriaus duomenų bazėje įregistruotas elektros energijos rinkos dalyvis, kuris vykdo prekybą elektros energija, teikdamas pasiūlymus pirkti ir (ar) parduoti elektros energiją šios energijos biržoje."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   10827
+  ],
+  "first_def_end": 10851,
+  "joined_len": 691233
+ },
+ {
+  "act": "VIII-500",
+  "dok_nr": "VIII-500",
+  "term": "Seimas",
+  "definitions": [
+   {
+    "pos": 592,
+    "end": 609,
+    "art": "1",
+    "sentence": "Tais atvejais, kai Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotos tarptautinės sutartys nustato kitas gyvūnų gerovės ir apsaugos sąlygas, yra taikomos tarptautinių sutarčių sąlygos."
+   }
+  ],
+  "lemma_seq_occurrences": 2,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   586,
+   602
+  ],
+  "first_def_end": 609,
+  "joined_len": 42905
+ },
+ {
+  "act": "VIII-2043",
+  "dok_nr": "VIII-2043",
+  "term": "priverstinis sustojimas",
+  "definitions": [
+   {
+    "pos": 21121,
+    "end": 21155,
+    "art": "2",
+    "sentence": "Priverstinis transporto priemonės sustojimas (toliau – priverstinis sustojimas) – transporto priemonės sustabdymas ar sustojimas, kai toliau važiuoti neįmanoma arba pavojinga."
+   }
+  ],
+  "lemma_seq_occurrences": 1,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   21131
+  ],
+  "first_def_end": 21155,
+  "joined_len": 171888
+ },
+ {
+  "act": "VIII-2043",
+  "dok_nr": "VIII-2043",
+  "term": "masė be krovinio",
+  "definitions": [
+   {
+    "pos": 27341,
+    "end": 27368,
+    "art": "2",
+    "sentence": "Transporto priemonės masė be krovinio (toliau – masė be krovinio) – transporto priemonės masė su visa degalų atsarga ir įrankių komplektu be vairuotojo, keleivių ir krovinio."
+   }
+  ],
+  "lemma_seq_occurrences": 3,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   9363,
+   27324,
+   27351
+  ],
+  "first_def_end": 27368,
+  "joined_len": 171888
+ },
+ {
+  "act": "VIII-1666",
+  "dok_nr": "VIII-1666",
+  "term": "bazinė linija",
+  "definitions": [
+   {
+    "pos": 2394,
+    "end": 2418,
+    "art": "2",
+    "sentence": "Lietuvos Respublikos teritorinės jūros bazinė linija (toliau – bazinė linija) – Lietuvos Respublikos Vyriausybės nustatytų koordinačių taškus jūroje jungianti linija, nuo kurios matuojamas Lietuvos Respublikos teritorinės jūros plotis."
+   }
+  ],
+  "lemma_seq_occurrences": 5,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   1435,
+   1650,
+   2122,
+   2380,
+   2404
+  ],
+  "first_def_end": 2418,
+  "joined_len": 106524
+ },
+ {
+  "act": "XIV-2297",
+  "dok_nr": "XIV-2297",
+  "term": "gyventojų pajamų mokestis",
+  "definitions": [
+   {
+    "pos": 2202,
+    "end": 2238,
+    "art": "2",
+    "sentence": "Šiuo įstatymu numatomas savivaldybių biudžetų finansinis rodiklis – prognozuojamos pajamos iš gyventojų pajamų mokesčio, išskyrus fiksuoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gaunamas iš veiklos, kuria verčiamasi turint verslo liudijimą (toliau – gyventojų pajamų mokestis), – kuriuo savivaldybės vadovaujasi rengdamos savo biudžetus (5 priedas)."
+   }
+  ],
+  "lemma_seq_occurrences": 10,
+  "lemma_seq_after_def": 0,
+  "occ_positions": [
+   578,
+   649,
+   766,
+   1107,
+   1274,
+   1325,
+   1411,
+   2043,
+   2095,
+   2212
+  ],
+  "first_def_end": 2238,
+  "joined_len": 24114
+ }
+]

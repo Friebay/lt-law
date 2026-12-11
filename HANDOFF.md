@@ -162,7 +162,9 @@ regenerable data above.
    window/dual-mode matching (`scripts/semantic_pilot4.py`, needs `pip install simplemma`
    + Python314 interpreter): dead-definition candidates 626 → 60 (arts. 1–3: 28,
    exhaustive manual precision 79%); duplicates 14 groups/0 verified conflicts;
-   deadline arithmetic +S-002 XI-1923. Note: lemmatizer does NOT fix resolver
+   deadline arithmetic +S-002 XI-1923. The 22 truly-dead aliases hand-verified
+   2026-12-12: `docs/DEAD_DEFINITIONS_ANNEX.md` (0 alias uses after definition in
+   all 22; 5 with forward uses before definition). Note: lemmatizer does NOT fix resolver
    banko/bankų shadowing (both lemmatize to *bankas*) — resolver needs phrase-level
    disambiguation if pursued.
 6. **Bill linting demo — DONE 2026-12-12** (`docs/BILL_LINT_DEMO.md`, `scripts/bill_lint.py`):
