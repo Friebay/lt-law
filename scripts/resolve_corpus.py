@@ -275,6 +275,8 @@ def main():
                          'dup_headings': P.get('dup_headings'), 'flags': flags,
                          'is_amending': _is_amend,
                          'amending_target': ({'dok_nr': _trow.get('atv_dok_nr'), 'pavadinimas': (_trow.get('pavadinimas') or '')[:90], 'how': _thow} if _trow else (_thow if _is_amend else None))}
+        if len(per_act) % 1000 == 0:
+            print(f'  resolved {len(per_act)}/{len(todo)} acts elapsed={time.time()-t0:.0f}s', flush=True)
     counts = Counter(r['result'].split(':')[0] for r in results)
     out = os.path.join(BASE, 'amending_results.json' if args.category == 'amending' else 'corpus_results.json')
     json.dump({'per_act': per_act, 'results': results, 'counts_prefix': dict(counts)},

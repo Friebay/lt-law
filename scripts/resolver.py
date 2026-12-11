@@ -73,9 +73,21 @@ class TarIndex:
                 if stems:
                     amending = bool(re.search(r'pakeitimo|papildymo|pripažinimo netekusiu', title))
                     self.by_title_stems.append((stems, r, amending))
-        print(f'TAR index: {len(self.rows)} rows, {len(self.by_dok_nr)} dok_nr keys')
+        # inverted stem index for fast fuzzy lookup (candidate generation)
+        self.stem_rows = defaultdict(list)
+        for i, (stems, r, amending) in enumerate(self.by_title_stems):
+            for s in stems: self.stem_rows[s].append(i)
+        self._lookup_cache = {}
+        print(f'TAR index: {len(self.rows)} rows, {len(self.by_dok_nr)} dok_nr keys, {len(self.stem_rows)} stems')
 
     def lookup(self, dok_nr, quoted_title, phrase, ref_date=None):
+        key = (dok_nr, quoted_title, phrase, ref_date.isoformat() if ref_date else None)
+        if key in self._lookup_cache: return self._lookup_cache[key]
+        res = self._lookup_inner(dok_nr, quoted_title, phrase, ref_date)
+        self._lookup_cache[key] = res
+        return res
+
+    def _lookup_inner(self, dok_nr, quoted_title, phrase, ref_date=None):
         # temporal bonus: prefer the act in force AT the reference date (duplicate titles:
         # e.g. Energetikos įstatymas I-828 repealed 2002 vs IX-884 in force since 2002).
         def tbonus(r):
@@ -111,7 +123,14 @@ class TarIndex:
             want = content_stems(text)
             if not want: continue
             best = None; best_score = -1
-            for stems, r, amending in self.by_title_stems:
+            # candidates via inverted index: rows containing either of the two rarest
+            # want stems (superset matches contain all want stems; subset matches
+            # contain at least one -- two stems covers virtually all jac>=0.5 cases)
+            sts = sorted(want, key=lambda s: len(self.stem_rows.get(s, ())))
+            cand = set()
+            for s in sts[:2]: cand.update(self.stem_rows.get(s, ()))
+            for ci in sorted(cand):
+                stems, r, amending = self.by_title_stems[ci]
                 if not (want <= stems or stems <= want): continue
                 inter = len(want & stems); union = len(want | stems)
                 jac = inter / union if union else 0
