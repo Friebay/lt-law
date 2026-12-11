@@ -1,0 +1,408 @@
+{
+ "acts": 2064,
+ "articles": 26405,
+ "refs": 21300,
+ "acts_with_suvestine": 556,
+ "counts_prefix": {
+  "ok_self": 14324,
+  "resolved_otherlaw_in_force": 2014,
+  "ok_constitution": 1773,
+  "eu_external": 1734,
+  "ok_sample9": 773,
+  "self_missing": 474,
+  "self_part_missing": 62,
+  "BROKEN_ACT_repealed": 47,
+  "sample9_missing": 44,
+  "other_not_yet_in_force": 29,
+  "self_repealed_placeholder": 10,
+  "sample9_part_missing": 9,
+  "self_part_repealed": 4,
+  "sample9_repealed_placeholder": 2,
+  "unresolved_otherlaw": 1
+ },
+ "flags_total": 895,
+ "flags_by_prefix": {
+  "self_missing": 474,
+  "resolved_otherlaw_in_force|prov_missing": 132,
+  "resolved_otherlaw_in_force|prov_part_missing": 69,
+  "self_part_missing": 62,
+  "BROKEN_ACT_repealed": 47,
+  "sample9_missing": 44,
+  "other_not_yet_in_force|prov_ok": 19,
+  "self_repealed_placeholder": 10,
+  "sample9_part_missing": 9,
+  "other_not_yet_in_force": 7,
+  "resolved_otherlaw_in_force|sample9prov_missing": 6,
+  "resolved_otherlaw_in_force|prov_repealed_placeholder": 6,
+  "self_part_repealed": 4,
+  "sample9_repealed_placeholder": 2,
+  "other_not_yet_in_force|prov_missing": 2,
+  "unresolved_otherlaw": 1,
+  "other_not_yet_in_force|prov_part_missing": 1
+ },
+ "flags_by_source": {
+  "suvestine": 404,
+  "legalact": 491
+ },
+ "flags_bibliography_ctx": 100,
+ "flags_in_suspect_amending_base_acts": 149,
+ "suspect_amending_base_acts": 171,
+ "flags_top_acts": {
+  "IX-2112": 46,
+  "IX-751": 36,
+  "VIII-1619": 23,
+  "XII-775": 23,
+  "XII-776": 20,
+  "XII-785": 18,
+  "IX-1182": 15,
+  "VIII-724": 15,
+  "XIV-164": 13,
+  "XIII-2719": 12,
+  "XI-393": 11,
+  "XII-774": 11,
+  "XII-800": 11,
+  "IX-1997": 10,
+  "VIII-866": 10
+ },
+ "placeholder_tier_rows": [
+  {
+   "act": "I-1143",
+   "dok_nr": "I-1143",
+   "from_article": "26",
+   "result": "self_repealed_placeholder:16-2",
+   "keys": [
+    "16-2"
+   ],
+   "part": null,
+   "suvestine_from": "2026-06-30",
+   "target_row": null,
+   "ctx": "nio 5 dalies, 14-1 straipsnio 1, 2, 3, 4 dalių, 15, 15-1 ir 16 straipsnių, 16-1straipsnio 1 dalies, 16-2 straipsnio, 17 straipsnio 1, 4, 5 ir 6 dalių, 17-1 ir 18 str"
+  },
+  {
+   "act": "I-1153",
+   "dok_nr": "I-1153",
+   "from_article": "4",
+   "result": "sample9_repealed_placeholder:298",
+   "keys": [
+    "298"
+   ],
+   "part": "3",
+   "suvestine_from": null,
+   "target_row": null,
+   "ctx": "; kišimąsi į kvotėjo, tardytojo, prokuroro, teisėjo ar teismo antstolio veiklą (Baudžiamojo kodekso 298 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 st"
+  },
+  {
+   "act": "I-446",
+   "dok_nr": "I-446",
+   "from_article": "64",
+   "result": "self_repealed_placeholder:55",
+   "keys": [
+    "55",
+    "59"
+   ],
+   "part": null,
+   "suvestine_from": "2026-08-01",
+   "target_row": null,
+   "ctx": "mentus, kurių formą tvirtina Nacionalinės žemės tarnybos vadovas. 3. Atsakomybė už šio įstatymo 54, 55 ir 59 straipsniuose nurodytus pažeidimus taikoma ir juridinių asmenų "
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "from_article": "12",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:6",
+   "keys": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "10",
+    "12",
+    "13",
+    "15",
+    "22",
+    "24",
+    "28",
+    "29",
+    "30",
+    "33",
+    "35-1",
+    "35-2",
+    "35-7",
+    "35-8",
+    "35-9",
+    "35-10",
+    "36",
+    "37",
+    "40"
+   ],
+   "part": null,
+   "suvestine_from": "2026-09-01",
+   "target_row": {
+    "dok_nr": "IX-1691",
+    "pavadinimas": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+    "how": "dok_nr"
+   },
+   "ctx": "esudaręs ar pensijų išmokos negavęs asmuo Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 1, 3, 4, 5, 6, 7, 8, 10, 12, 13, 15, 22, 24, 28, 29, 30, 33, 35-1, 35-2, 35-7, 35-8, 35-9, 35-10, 36"
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "from_article": "12",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:6",
+   "keys": [
+    "6"
+   ],
+   "part": null,
+   "suvestine_from": "2026-09-01",
+   "target_row": {
+    "dok_nr": "IX-1691",
+    "pavadinimas": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+    "how": "dok_nr"
+   },
+   "ctx": "5-10, 36, 37, 40 straipsnių, V skyriaus pavadinimo pakeitimo, Įstatymo papildymo 29-1 straipsniu ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galio"
+  },
+  {
+   "act": "IX-2206",
+   "dok_nr": "IX-2206",
+   "from_article": "140-8",
+   "result": "self_repealed_placeholder:140-16",
+   "keys": [
+    "79",
+    "140-16"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-01",
+   "target_row": null,
+   "ctx": "iima sprendimą įleisti prieglobsčio prašytoją į Lietuvos Respubliką ir apgyvendinti jį šio Įstatymo 79 ir 140-16 straipsniuose nustatyta tvarka neribojant jo teisės laisvai jud"
+  },
+  {
+   "act": "IX-2206",
+   "dok_nr": "IX-2206",
+   "from_article": "140-8",
+   "result": "self_repealed_placeholder:140-16",
+   "keys": [
+    "79",
+    "140-16"
+   ],
+   "part": null,
+   "suvestine_from": "2026-11-01",
+   "target_row": null,
+   "ctx": "sprendimą įleisti tokį prieglobsčio prašytoją į Lietuvos Respubliką ir apgyvendinti jį šio Įstatymo 79 ir 140-16 straipsniuose nustatyta tvarka šio straipsnio 3 dalyje nurodyto"
+  },
+  {
+   "act": "IX-751",
+   "dok_nr": "IX-751",
+   "from_article": "88-1",
+   "result": "self_repealed_placeholder:122",
+   "keys": [
+    "122"
+   ],
+   "part": "3",
+   "suvestine_from": "2026-07-01",
+   "target_row": null,
+   "ctx": "toje valstybėje narėje buvo patiektos iš kitos valstybės narės įsigytos prekės taikant šio Įstatymo 122 straipsnio 3 dalies nuostatas, ir PVM mokėtojus, kuriems kit"
+  },
+  {
+   "act": "VIII-1619",
+   "dok_nr": "VIII-1619",
+   "from_article": "3",
+   "result": "sample9_repealed_placeholder:298",
+   "keys": [
+    "298"
+   ],
+   "part": "3",
+   "suvestine_from": null,
+   "target_row": null,
+   "ctx": "; kišimąsi į kvotėjo, tardytojo, prokuroro, teisėjo ar teismo antstolio veiklą (Baudžiamojo kodekso 298 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 st"
+  },
+  {
+   "act": "VIII-1725",
+   "dok_nr": "VIII-1725",
+   "from_article": "6",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:16",
+   "keys": [
+    "16"
+   ],
+   "part": "4",
+   "suvestine_from": "2026-07-01",
+   "target_row": {
+    "dok_nr": "IX-2206",
+    "pavadinimas": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+    "how": "quoted_title"
+   },
+   "ctx": "dalyje nustatytą minimalų valstybės rinkliavos dydį; 25) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) pra"
+  },
+  {
+   "act": "VIII-1725",
+   "dok_nr": "VIII-1725",
+   "from_article": "6",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:16",
+   "keys": [
+    "16"
+   ],
+   "part": "5",
+   "suvestine_from": "2026-07-01",
+   "target_row": {
+    "dok_nr": "IX-2206",
+    "pavadinimas": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+    "how": "quoted_title"
+   },
+   "ctx": "straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 5 dalyje numatytais atvejais, kai prašymus pateik"
+  },
+  {
+   "act": "VIII-1725",
+   "dok_nr": "VIII-1725",
+   "from_article": "6",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:16",
+   "keys": [
+    "16"
+   ],
+   "part": "5",
+   "suvestine_from": "2026-07-01",
+   "target_row": {
+    "dok_nr": "IX-2206",
+    "pavadinimas": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+    "how": "quoted_title"
+   },
+   "ctx": "stybė Lietuvos Respublikos piliečiams taiko ne mažiau palankias sąlygas, negu numatyta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 27) Neteko galios nuo 2020"
+  },
+  {
+   "act": "VIII-1864",
+   "dok_nr": "VIII-1864",
+   "from_article": "2.55",
+   "result": "self_part_repealed:2.44",
+   "keys": [
+    "2.44"
+   ],
+   "part": "3",
+   "suvestine_from": "2026-12-09",
+   "target_row": null,
+   "ctx": "teikiama analogiška informacija ir apie juridinį asmenį, išskyrus informaciją, nurodytą šio kodekso 2.44 straipsnio 3 dalyje, jei filialo steigėjas yra užsienio juri"
+  },
+  {
+   "act": "VIII-1864",
+   "dok_nr": "VIII-1864",
+   "from_article": "2.58",
+   "result": "self_part_repealed:2.44",
+   "keys": [
+    "2.44"
+   ],
+   "part": "3",
+   "suvestine_from": "2026-12-09",
+   "target_row": null,
+   "ctx": "ateikiama tokia pat informacija ir apie juridinį asmenį, išskyrus informaciją, nurodytą šio kodekso 2.44 straipsnio 3 dalyje, jei atstovybės steigėjas yra užsienio j"
+  },
+  {
+   "act": "VIII-1864",
+   "dok_nr": "VIII-1864",
+   "from_article": "3.38",
+   "result": "self_repealed_placeholder:3.21",
+   "keys": [
+    "3.21"
+   ],
+   "part": "3",
+   "suvestine_from": "2026-12-09",
+   "target_row": null,
+   "ctx": "binė vaiko teisių apsaugos institucija. 5. Reikalauti pripažinti santuoką negaliojančia šio kodekso 3.21 straipsnio 3 dalyje numatytu pagrindu turi teisę sutuoktinis"
+  },
+  {
+   "act": "VIII-1968",
+   "dok_nr": "VIII-1968",
+   "from_article": "81",
+   "result": "self_repealed_placeholder:94",
+   "keys": [
+    "90",
+    "94"
+   ],
+   "part": null,
+   "suvestine_from": "2026-07-03",
+   "target_row": null,
+   "ctx": "asmenims, kuriems nusikalstamos veikos padarymo metu nebuvo suėję aštuoniolika metų. 2. Šio kodekso 90–94 straipsnių nuostatos, taip pat 82 straipsnio 1 dalies 1, 2,"
+  },
+  {
+   "act": "X-1435",
+   "dok_nr": "X-1435",
+   "from_article": "2",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:11",
+   "keys": [
+    "11"
+   ],
+   "part": "2",
+   "suvestine_from": null,
+   "target_row": {
+    "dok_nr": "I-693",
+    "pavadinimas": "Lietuvos Respublikos pareigūnų ir karių valstybinių pensijų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "tamento, jam pavaldžių įstaigų bei valstybės įmonių pareigūnų ir karių valstybinių pensijų įstatymo 11 straipsnio 2 dalyje išvardytos asmens pajamos, dėl kurių asm"
+  },
+  {
+   "act": "XII-1869",
+   "dok_nr": "XII-1869",
+   "from_article": "608",
+   "result": "self_repealed_placeholder:243-1",
+   "keys": [
+    "243-1"
+   ],
+   "part": "1",
+   "suvestine_from": "2026-11-01",
+   "target_row": null,
+   "ctx": "aipsnio 1 ir 5 dalyse, 236-1 straipsnio 2 dalyje, 241 straipsnio 1 dalyje, 243 straipsnio 2 dalyje, 243-1 straipsnio 1 dalyje, 247 straipsnio 31 dalyje, 248 straipsni"
+  },
+  {
+   "act": "XII-2604",
+   "dok_nr": "XII-2604",
+   "from_article": "22",
+   "result": "self_repealed_placeholder:6",
+   "keys": [
+    "6"
+   ],
+   "part": "1",
+   "suvestine_from": "2026-01-01",
+   "target_row": null,
+   "ctx": "1. Šis įstatymas, išskyrus 2 straipsnio 3 dalį, 5 straipsnio 5 dalį, 6 straipsnio 1 dalies 3 punktą, III skyrių, 19 straipsnio 4 ir"
+  },
+  {
+   "act": "XII-2604",
+   "dok_nr": "XII-2604",
+   "from_article": "22",
+   "result": "self_repealed_placeholder:6",
+   "keys": [
+    "6"
+   ],
+   "part": "1",
+   "suvestine_from": "2026-01-01",
+   "target_row": null,
+   "ctx": "ravimas, įsigalioja 2017 m. sausio 1 d. 2. Šio įstatymo 2 straipsnio 3 dalis, 5 straipsnio 5 dalis, 6 straipsnio 1 dalies 3 punktas, III skyrius, 19 straipsnio 4 "
+  },
+  {
+   "act": "XIV-1415",
+   "dok_nr": "XIV-1415",
+   "from_article": "38",
+   "result": "self_part_repealed:8",
+   "keys": [
+    "8"
+   ],
+   "part": "9",
+   "suvestine_from": "2026-04-01",
+   "target_row": null,
+   "ctx": "1.2026 m. balandžio 1 d. netenka galios šio įstatymo 8 straipsnio 9 dalis. 2.2026 m. balandžio 1 d. netenka galios "
+  },
+  {
+   "act": "XIV-1415",
+   "dok_nr": "XIV-1415",
+   "from_article": "38",
+   "result": "self_part_repealed:8",
+   "keys": [
+    "8"
+   ],
+   "part": "10",
+   "suvestine_from": "2026-04-01",
+   "target_row": null,
+   "ctx": "enka galios šio įstatymo 8 straipsnio 9 dalis. 2.2026 m. balandžio 1 d. netenka galios šio įstatymo 8 straipsnio 10 dalis. 3.2026 m. balandžio 1 d. šis įstatymas "
+  }
+ ]
+}

@@ -131,7 +131,9 @@ def identifiers(seg):
     q = None
     m = re.search(r'„([^“]{4,})“', seg)
     if m: q = m.group(1)
-    # title phrase: last <=6 tokens before final įstatymo/kodekso head word (stop at , or ;)
+    # title phrase: last <=9 tokens before final įstatymo/kodekso head word.
+    # Commas may occur INSIDE titles ("Asmens duomenų, tvarkomų teisėsaugos ... tikslais,
+    # įstatymas") -- do not stop at commas; stop at ';' ':' '(' or a quote-opening token.
     phrase = None
     m2 = None
     for mm in re.finditer(r'įstatymo|įstatymu|kodekso|kodeksą|kodeksui', low):
@@ -142,9 +144,10 @@ def identifiers(seg):
         toks = before.split()
         picked = []
         for tok in reversed(toks):
-            if tok.endswith((',', ';', ':')) or len(picked) >= 6:
+            clean = tok.strip('„“"')
+            if tok.endswith((';', ':')) or clean.startswith('(') or len(picked) >= 9:
                 break
-            picked.append(tok.strip('„“"'))
+            picked.append(clean.strip(',;:'))
         picked.reverse()
         # drop leading filler if phrase still long
         while picked and picked[0].lower() in ('pagal', 'nustatytos', 'nurodytos', 'numatytos', 'pagal'):

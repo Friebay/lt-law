@@ -26,7 +26,17 @@ CASES = [
     ('guard CPK not stolen by generic', 'Civilinio proceso kodekso 3 straipsnis', '3', 'CK', {}, 'CPK'),
     ('pair under named law', 'nutrauktos Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 37 ir 38 straipsniuose numatytais pagrindais', '37', 'rand_VIII-724', {}, 'OTHERLAW'),
     ('BPK308 multi-comma list', 'pagal BPK 258 straipsnio 2 dalį ir Bausmių vykdymo kodekso 67, 68, 69 straipsniuose numatytą tvarką', '67', 'BPK', {}, 'OTHERLAW'),
+    ('G9 skyriaus intervening', 'skundą dėl Lietuvos Respublikos elektroninių ryšių įstatymo IX skyriaus, išskyrus 73 straipsnio 5 dalį, 76 straipsnio 7 dalį', '73', 'rand_I-1374', {}, 'OTHERLAW'),
 ]
+
+def test_identifiers():
+    _rp = os.path.join(HERE, 'resolver.py')
+    rsrc = open(_rp, encoding='utf-8').read().rsplit("\nif __name__", 1)[0]
+    rns = {'__file__': _rp}; exec(rsrc, rns)
+    dok, q, phrase = rns['identifiers']('kreiptis pagal Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatymo')
+    ok = phrase is not None and 'Asmens' in phrase and 'tvarkomų' in phrase and 'tikslais' in phrase
+    print(f"{'PASS' if ok else 'FAIL'} G10 comma title phrase: {phrase!r}")
+    return 0 if ok else 1
 
 def main():
     fails = 0
@@ -38,8 +48,9 @@ def main():
         ok = got == exp
         if not ok: fails += 1
         print(f"{'PASS' if ok else 'FAIL'} {name}: v2={got} expect={exp} (v1={v1})")
-    print(f"\n{len(CASES)-fails}/{len(CASES)} passed")
-    return 1 if fails else 0
+    print(f"\n{len(CASES)-fails}/{len(CASES)} classifier cases passed")
+    f2 = test_identifiers()
+    return 1 if (fails or f2) else 0
 
 if __name__ == '__main__':
     sys.exit(main())

@@ -257,7 +257,7 @@ EU_PHRASES = ['reglamento', 'reglamentas', 'direktyvos', 'direktyva', 'pagrindų
               'europos sąjungos sutarties', 'europos sąjungos veikimo sutarties']
 # generic named-act indicator: "<X> įstatymo/kodekso" followed by quote / Nr. / article number /
 # capitalised title word. Excludes "šio įstatymo" (SELF handled by TARGET_PHRASES).
-GENERIC_LAW_RE = re.compile(r'(?<!šio )(?<!šiame )(?<![A-Za-zĄČĘĖĮŠŲŪŽ])(?:įstatym\w*|kodeks\w*)(?:\s+(?:„[^“]{2,}“|"[^"]{2,}"|nr\.?\s*[A-Z0-9]|\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*(?:\s+ir\s+\d[\d.\-]*)?\s+straipsni|[A-ZĄČĘĖĮŠŲŪŽ][A-Za-zĄČĘĖĮŠŲŪŽ]+\s+(?:įstatym|kodeks)))', re.I)
+GENERIC_LAW_RE = re.compile(r'(?<!šio )(?<!šiame )(?<![A-Za-zĄČĘĖĮŠŲŪŽ])(?:įstatym\w*|kodeks\w*)(?:\s+(?:„[^“]{2,}“|"[^"]{2,}"|nr\.?\s*[A-Z0-9]|\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*(?:\s+ir\s+\d[\d.\-]*)?\s+straipsni|[IVX]{1,5}\s+skyriaus\b[^0-9]{0,60}?\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*\s+straipsni|[A-ZĄČĘĖĮŠŲŪŽ][A-Za-zĄČĘĖĮŠŲŪŽ]+\s+(?:įstatym|kodeks)))', re.I)
 BARE_KODEKSO_RE = re.compile(r'(?<![A-Za-zĄČĘĖĮŠŲŪŽ])Kodekso(?![A-Za-zĄČĘĖĮŠŲŪŽ])')
 SAMPLE_CODES = {'CK', 'BK', 'BPK', 'CPK', 'DK', 'ANK', 'KEL', 'VVT'}
 
