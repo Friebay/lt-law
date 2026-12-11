@@ -1,7 +1,8 @@
 # Handoff — LtLaw status, reproduction, next steps
 
-_Last updated: 2026-12-11 (Step 3 + pilot complete, repo published; hour 0 baseline +
-classifier v2 done — see docs/HOUR0_BASELINE.md, docs/CLASSIFIER_V2_REPORT.md)._
+_Last updated: 2026-12-11 (16-hour run complete: classifier v2, full base+amending
+corpus runs, temporal recheck, LT-006..009 Lean-proved — see docs/SCALE_REPORT.md,
+docs/AMENDING_REPORT.md, docs/TEMPORAL_REPORT.md)._
 
 ## Status in one paragraph
 
@@ -22,6 +23,13 @@ passes at repo root (Lean 4.36.0, no `sorry`/`native_decide`). Reports: `docs/ST
 | LT-003 | CK 3.38(5) | CK 3.21(3) article | 2017-01-01, XII-2112 |
 | LT-004 | BK 81(2) | BK 94 (range 90–94 endpoint) | 2012-07-01, XI-1861 |
 | LT-005 | ANK 608 | ANK 243¹(1) article | 2026-08-01, XV-732 |
+| LT-006 | I-446 (Žemės) art. 64 | I-446 art. 55 | 2026-05-01, XV-704 |
+| LT-007 | IX-751 (PVM) art. 88-1 | IX-751 art. 122(3) | 2008-01-01, X-1251 |
+| LT-008 | IX-2206 (Užsieniečių) art. 140-8 ×2 | IX-2206 art. 140¹⁶ | 2025-01-01, XIV-816 |
+| LT-009 | I-1143 (Tabako) art. 26 | I-1143 art. 16² | 2021-05-01, XIII-3378 |
+
+LT-006..009: corpus-scale discoveries, Lean in `LtLaw/RepertiNew.lean`, generator
+`scripts/gen_lean_new.py` (dedupes spurious empty duplicate headings; IX-751 has one).
 
 Retracted earlier claim: DK art. 137 is **not** missing (HTML digit-split artefact;
 exists in DOCX). All other Step-1 routing errors were parser artefacts — see STEP1_REPORT.
@@ -65,6 +73,22 @@ python scripts/gen_lean.py          # -> LtLaw/Gen/*.lean, LtLaw/Reperti.lean, r
 lake build                          # ~4-5 min wall (Gen modules in parallel), Reperti seconds
 ```
 
+Corpus scale run (2026-12-11):
+```powershell
+python scripts/build_manifest.py        # data/corpus_manifest.jsonl (2064 base + 10343 amending)
+python scripts/fetch_corpus.py --category base       # ~5 min, 0 fail; then --category amending (~23 min)
+python scripts/extract_corpus.py --category base     # --workers 4; then --category amending
+python scripts/resolve_corpus.py --category base     # -> corpus_results.json; --category amending -> amending_results.json
+python scripts/scale_summary.py; python scripts/amending_summary.py
+python scripts/fetch_suvestine.py       # ~1h stream -> suvestine_targets.json (gitignored, 80MB)
+python scripts/temporal_recheck.py      # -> data/temporal_summary.json
+python scripts/gen_lean_new.py          # LT-006..009 Gen modules + RepertiNew + errori.json append
+lake build                              # 38 jobs
+```
+Local-only corpus data (gitignored, regenerable): `corpus_docx/` (~500MB all acts),
+`extracted_corpus/`, `fetch_log.jsonl`, `corpus_results.json`, `amending_results.json`,
+`suvestine_targets.json`, `temporal_results.json`.
+
 Pilot rerun: `scripts/pilot_select_fetch.py` (selection+fetch; asr edition links exist only
 for multi-edition acts in static HTML — fallback is `/rs/legalact/<id>/format/MSO2010_DOCX/`),
 `scripts/pilot_fetch_fallback.py`, `scripts/pilot_analyze.py` → `pilot_results.json`.
@@ -82,24 +106,33 @@ regenerable data above.
 
 ## Next steps (prioritized, from pilot + discussion)
 
-1. ~~**Classifier upgrades for amending laws**~~ **DONE (hours 1–4, 2026-12-11)** — see
-   `docs/CLASSIFIER_V2_REPORT.md`: pilot flags 549→61 (all residual = temporal/bibliography
-   classes), clean subset 10→2 (both IX-1768 bibliography G7), golden G1–G6 fixed,
-   sample-9 resolver regression clean (LT-003/004/005 preserved; 2 correct routing fixes
-   BPK 362/CPK 739 → BVK). Tests: `scripts/test_classify_v2.py` (19/19).
-   Next: scalable fetcher for ~2,100 base acts (hours 4–6), then full base run.
+0. **DONE in the 16-hour run (2026-12-11):** classifier v2 (G1–G11 fixes, tests 22/22+G10);
+   full corpora fetched/extracted/resolved (base 2,064 acts/21,300 refs; amending 10,343
+   acts/92,332 refs); temporal provision-at-date recheck over 14,387 candidates
+   (4,192 temporal artefacts confirmed; 103 repealed-before-date + 2,964 absent-at-date
+   candidates pending adjudication); LT-006..009 Lean-proved. `lake build` 38 jobs OK.
+
+1. **Adjudicate temporal candidates** (backlog, `docs/TEMPORAL_REPORT.md`): sample ~100
+   genuine rows stratified by class, hand-check against e-TAR edition DOCX (via
+   `suvestines_id` actualedition URLs from `suvestine_targets.json`), promote only
+   hand-verified rows via `scripts/gen_lean_new.py` pattern; group by repealing act.
+   Known artefact mechanisms inside genuine rows: wrong-target fuzzy matches,
+   same-law-created provisions, early-edition HTML extraction misses, bibliography/
+   entry-into-force final provisions.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
-3. **Scale run:** all in-force base/approval acts (~2,100; 12,377 Įstatymas rows incl. 9,344
-   amending + 925 supplementing — amending laws are the expected richest source and become
-   measurable after (1)). Pilot density so far: codes 5/5,184 articles; clean base subset 0/738.
-4. **Temporal layer:** Suvestinė editions per act → provision-at-date + “broken since” dating,
-   grouped by repealing act (one coordination fix per cluster).
+3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
+   Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified
+   tier = LT-006..009 (repealed placeholders cited operatively in current editions).
+4. ~~**Temporal layer**~~ **Done (v1):** Suvestinė editions for 639 candidate targets;
+   provision-at-date recheck classification in `data/temporal_summary.json`. Remaining:
+   per-row adjudication (step 1) + repealer grouping for promoted rows.
 5. **Semantic tier (V2, Lexifina-style):** conflicting/circular definitions, figure-vs-list
    mismatches, conflicting deadlines — needs double-read rule extraction; not promised.
 6. **Bill linting demo:** run tiers 1–2 on a draft law (Lexifina H.R. 930 analogue).
 
 ## Disk budget (full scale)
 
-~2–3 GB working disk for base corpus (index 614 MB + DOCX ~0.3–0.5 GB + extracted ~0.1 GB +
-`.lake` oleans ~0.5–1 GB); ~3–4 GB with amending-law sources kept. GitHub committed content
-stays ~10–20 MB. Stream-and-discard historical editions (never store all Suvestinė texts).
+Measured after full run: tar_index 614 MB + corpus DOCX ~0.5 GB (12,407 acts) +
+extracted_corpus JSON + suvestine_targets.json 80 MB + `.lake` ~50 MB ≈ **1.5 GB working set**.
+GitHub committed content stays ~10–20 MB (Gen sources for 13 acts). Suvestinė texts were
+streamed and discarded (provision tables only) as planned.

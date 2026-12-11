@@ -36,7 +36,17 @@ with broken-since date + repealing edition), grouped by repealing act.
 - Title-internal refs (`…įstatymo 1, 3, 4… straipsnių pakeitimo… įstatymo 32 straipsnio 3 dalyje`)
   — operative ref is to the amending law's article; title-internal numbers inherit its target.
 
+## Temporal recheck (completed)
+
+Provision-at-date recheck ran over all candidate rows (see `docs/TEMPORAL_REPORT.md`):
+4,192 temporal artefacts confirmed (existed at citing date), 3,434 decimal artefacts,
+2,964 genuine-absent candidates + 103 repealed-before-date candidates pending
+adjudication (wrong-target, same-law creation and extraction misses sampled inside them).
+Final amending counts after lookup/classifier fixes: 92,332 refs, 70,609 target-resolved
+act-level, `amending_target_unresolved` down to 74 refs / 17 acts. Unresolved-otherlaw
+89 refs (degenerate single-stem attempts no longer counted as resolved).
+
 ## Status
 
-Base corpus: see `docs/SCALE_REPORT.md` (LT-006…009 verified-tier candidates).
-Amending provision-level truth awaits the temporal recheck; act-level routing is done.
+Base corpus: see `docs/SCALE_REPORT.md` (LT-006…009 verified + Lean-proved).
+Amending candidates are a research backlog tier, not published errors.

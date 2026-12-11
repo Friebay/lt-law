@@ -4,65 +4,64 @@
  "refs": 21300,
  "acts_with_suvestine": 556,
  "counts_prefix": {
-  "ok_self": 14324,
-  "resolved_otherlaw_in_force": 2014,
+  "ok_self": 14381,
+  "resolved_otherlaw_in_force": 1907,
   "ok_constitution": 1773,
   "eu_external": 1734,
   "ok_sample9": 773,
-  "self_missing": 474,
-  "self_part_missing": 62,
-  "BROKEN_ACT_repealed": 47,
+  "self_missing": 482,
+  "self_part_missing": 65,
+  "BROKEN_ACT_repealed": 48,
+  "unresolved_otherlaw": 47,
   "sample9_missing": 44,
-  "other_not_yet_in_force": 29,
-  "self_repealed_placeholder": 10,
+  "other_not_yet_in_force": 20,
+  "self_repealed_placeholder": 11,
   "sample9_part_missing": 9,
   "self_part_repealed": 4,
-  "sample9_repealed_placeholder": 2,
-  "unresolved_otherlaw": 1
+  "sample9_repealed_placeholder": 2
  },
- "flags_total": 895,
+ "flags_total": 941,
  "flags_by_prefix": {
-  "self_missing": 474,
-  "resolved_otherlaw_in_force|prov_missing": 132,
+  "self_missing": 482,
+  "resolved_otherlaw_in_force|prov_missing": 136,
   "resolved_otherlaw_in_force|prov_part_missing": 69,
-  "self_part_missing": 62,
-  "BROKEN_ACT_repealed": 47,
+  "self_part_missing": 65,
+  "BROKEN_ACT_repealed": 48,
+  "unresolved_otherlaw": 47,
   "sample9_missing": 44,
-  "other_not_yet_in_force|prov_ok": 19,
-  "self_repealed_placeholder": 10,
+  "other_not_yet_in_force|prov_ok": 16,
+  "self_repealed_placeholder": 11,
   "sample9_part_missing": 9,
-  "other_not_yet_in_force": 7,
-  "resolved_otherlaw_in_force|sample9prov_missing": 6,
-  "resolved_otherlaw_in_force|prov_repealed_placeholder": 6,
+  "resolved_otherlaw_in_force|prov_repealed_placeholder": 4,
   "self_part_repealed": 4,
   "sample9_repealed_placeholder": 2,
-  "other_not_yet_in_force|prov_missing": 2,
-  "unresolved_otherlaw": 1,
+  "other_not_yet_in_force": 2,
+  "other_not_yet_in_force|prov_missing": 1,
   "other_not_yet_in_force|prov_part_missing": 1
  },
  "flags_by_source": {
-  "suvestine": 404,
-  "legalact": 491
+  "suvestine": 414,
+  "legalact": 527
  },
- "flags_bibliography_ctx": 100,
+ "flags_bibliography_ctx": 101,
  "flags_in_suspect_amending_base_acts": 149,
  "suspect_amending_base_acts": 171,
  "flags_top_acts": {
-  "IX-2112": 46,
+  "IX-2112": 47,
   "IX-751": 36,
   "VIII-1619": 23,
   "XII-775": 23,
   "XII-776": 20,
   "XII-785": 18,
   "IX-1182": 15,
-  "VIII-724": 15,
+  "XIII-2719": 14,
   "XIV-164": 13,
-  "XIII-2719": 12,
+  "VIII-724": 12,
   "XI-393": 11,
   "XII-774": 11,
   "XII-800": 11,
-  "IX-1997": 10,
-  "VIII-866": 10
+  "I-2223": 10,
+  "IX-1997": 10
  },
  "placeholder_tier_rows": [
   {
@@ -104,65 +103,6 @@
    "suvestine_from": "2026-08-01",
    "target_row": null,
    "ctx": "mentus, kurių formą tvirtina Nacionalinės žemės tarnybos vadovas. 3. Atsakomybė už šio įstatymo 54, 55 ir 59 straipsniuose nurodytus pažeidimus taikoma ir juridinių asmenų "
-  },
-  {
-   "act": "I-549",
-   "dok_nr": "I-549",
-   "from_article": "12",
-   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:6",
-   "keys": [
-    "1",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "10",
-    "12",
-    "13",
-    "15",
-    "22",
-    "24",
-    "28",
-    "29",
-    "30",
-    "33",
-    "35-1",
-    "35-2",
-    "35-7",
-    "35-8",
-    "35-9",
-    "35-10",
-    "36",
-    "37",
-    "40"
-   ],
-   "part": null,
-   "suvestine_from": "2026-09-01",
-   "target_row": {
-    "dok_nr": "IX-1691",
-    "pavadinimas": "Lietuvos Respublikos pensijų kaupimo įstatymas",
-    "how": "dok_nr"
-   },
-   "ctx": "esudaręs ar pensijų išmokos negavęs asmuo Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 1, 3, 4, 5, 6, 7, 8, 10, 12, 13, 15, 22, 24, 28, 29, 30, 33, 35-1, 35-2, 35-7, 35-8, 35-9, 35-10, 36"
-  },
-  {
-   "act": "I-549",
-   "dok_nr": "I-549",
-   "from_article": "12",
-   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:6",
-   "keys": [
-    "6"
-   ],
-   "part": null,
-   "suvestine_from": "2026-09-01",
-   "target_row": {
-    "dok_nr": "IX-1691",
-    "pavadinimas": "Lietuvos Respublikos pensijų kaupimo įstatymas",
-    "how": "dok_nr"
-   },
-   "ctx": "5-10, 36, 37, 40 straipsnių, V skyriaus pavadinimo pakeitimo, Įstatymo papildymo 29-1 straipsniu ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galio"
   },
   {
    "act": "IX-2206",
@@ -338,6 +278,19 @@
     "how": "fuzzy_title"
    },
    "ctx": "tamento, jam pavaldžių įstaigų bei valstybės įmonių pareigūnų ir karių valstybinių pensijų įstatymo 11 straipsnio 2 dalyje išvardytos asmens pajamos, dėl kurių asm"
+  },
+  {
+   "act": "XI-2411",
+   "dok_nr": "XI-2411",
+   "from_article": "8",
+   "result": "self_repealed_placeholder:8",
+   "keys": [
+    "8"
+   ],
+   "part": null,
+   "suvestine_from": "2025-07-01",
+   "target_row": null,
+   "ctx": "Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 8 straipsnio pripažinimo netekusiu galios įstatymas 2. Lietuvo"
   },
   {
    "act": "XII-1869",

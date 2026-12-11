@@ -59,10 +59,10 @@ I-549 → IX-1691 art. 6 (inside cited amending law's title), BK 298 in amnesty 
 Flags went 924 → 895 from these fixes; sample-9 resolver counts unchanged
 (1817 ok / 25 resolved / 3 article-level flags, 0 unresolved). Tests: 20/20 + G10.
 
-## Next
+## Addendum (final counts after G9/G10/full-phrase lookup fixes)
 
-- Amending corpus (10,343 acts) fetching concurrently; extract + resolve with
-  target-context (pilot v2 logic) — act-level first, provision-at-date for candidates.
-- Temporal layer (hours 9–13): `Suvestinė` editions per candidate target act,
-  provision-at-date + broken-since dating, grouped by repealing act.
-- Lean generation for LT-006…009 + re-verification that LT-001…005 detect identically.
+Base corpus re-resolved: 21,300 refs, 941 raw flags (class structure unchanged;
+47 unresolved-otherlaw after degenerate single-stem attempts were dropped).
+LT-006…009 are Lean-proved in `LtLaw/RepertiNew.lean` (repealing laws: LT-006 XV-704,
+LT-007 X-1251, LT-008 XIV-816, LT-009 XIII-3378) — see `rezultatai/errori.json` (9 errors).
+Amending corpus + temporal layer: `docs/AMENDING_REPORT.md`, `docs/TEMPORAL_REPORT.md`.
