@@ -108,5 +108,93 @@
   "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/4ebe66c0262311e5bf92d6af3f6a2e8b",
   "lean_teoremas": "ank_art_608_i_ank_243_1_abrogato",
   "resolver_rezultatas": "broken_provision_repealed_placeholder"
+ },
+ {
+  "id": "LT-006",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "I-446",
+  "cituojantis_straipsnis": "64",
+  "cituojamas_aktas": "I-446",
+  "cituojamas_straipsnis": "55",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "20260801",
+  "citata": "Atsakomybė už šio įstatymo 54, 55 ir 59 straipsniuose nurodytus pažeidimus taikoma ir juridinių asmenų padaliniams, kitoms užsienio organizacijoms ir jų padaliniams; šie pažeidimai nagrinėjami, priimti spendimai skundžiami ir vykdomi tokia pačia tvarka kaip atitinkamuose Administracinių nusižengimų kodekso straipsniuose nurodyti administraciniai nusižengimai.",
+  "tikslas_panaikintas": "2026-05-01",
+  "panaikinantis_istatymas": [
+   "XV-704",
+   "2025-12-18"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.CC10C5274343",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.CC10C5274343",
+  "lean_teoremas": "i446_64_i_55_abrogato",
+  "resolver_rezultatas": "self_repealed_placeholder"
+ },
+ {
+  "id": "LT-007",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "IX-751",
+  "cituojantis_straipsnis": "88-1",
+  "cituojamas_aktas": "IX-751",
+  "cituojamas_straipsnis": "122",
+  "cituojama_dalis": "3",
+  "cituojami_punktai": [],
+  "citatos_data": "20260701",
+  "citata": "Šiose ataskaitose pateikiama informacija apie kitų valstybių narių PVM mokėtojus, kuriems buvo patiektos prekės taikant šio Įstatymo 49 straipsnio 1 ir 4 dalių nuostatas, PVM mokėtojus, kuriems kitoje valstybėje narėje buvo patiektos iš kitos valstybės narės įsigytos prekės taikant šio Įstatymo 122 straipsnio 3 dalies nuostatas, ir PVM mokėtojus, kuriems kitos valstybės narės teritorijoje buvo suteiktos šio Įstatymo 13 straipsnio 2 dalies 1 punkte nurodytos paslaugos (išskyrus paslaugas, kurios toje kitoje valstybėje narėje yra neapmokestinamos PVM arba apmokestinamos taikant 0 procentų PVM ta",
+  "tikslas_panaikintas": "2008-01-01",
+  "panaikinantis_istatymas": [
+   "X-1251",
+   "2007-07-03"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.ED68997709F5",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.ED68997709F5",
+  "lean_teoremas": "ix751_88_1_i_122_abrogato",
+  "resolver_rezultatas": "self_repealed_placeholder"
+ },
+ {
+  "id": "LT-008",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "IX-2206",
+  "cituojantis_straipsnis": "140-8",
+  "cituojamas_aktas": "IX-2206",
+  "cituojamas_straipsnis": "140-16",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "20261101",
+  "citata": "Jeigu užsienietis, būdamas pasienio kontrolės punkte, tranzito zonoje arba Lietuvos Respublikos teritorijoje, kai jis į ją pateko neteisėtai kirtęs Lietuvos Respublikos valstybės sieną, pateikia prašymą suteikti prieglobstį, Migracijos departamentas per 48 valandas nuo šio prašymo pateikimo momento priima sprendimą įleisti prieglobsčio prašytoją į Lietuvos Respubliką ir apgyvendinti jį šio Įstatymo 79 ir 140-16 straipsniuose nustatyta tvarka neribojant jo teisės laisvai judėti Lietuvos Respublikos teritorijoje, išskyrus šio straipsnio 3 dalyje nurodytus atvejus.",
+  "tikslas_panaikintas": "2025-01-01",
+  "panaikinantis_istatymas": [
+   "XIV-816",
+   "2021-12-23"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.42837E5A79DD",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.42837E5A79DD",
+  "lean_teoremas": "ix2206_140_8_i_140_16_abrogato",
+  "resolver_rezultatas": "self_repealed_placeholder"
+ },
+ {
+  "id": "LT-009",
+  "kategorija": "articoloAbrogato",
+  "laipsnis": "tikras",
+  "cituojantis_aktas": "I-1143",
+  "cituojantis_straipsnis": "26",
+  "cituojamas_aktas": "I-1143",
+  "cituojamas_straipsnis": "16-2",
+  "cituojama_dalis": null,
+  "cituojami_punktai": [],
+  "citatos_data": "20260630",
+  "citata": "Už šio Įstatymo nuostatų pažeidimus baudas skiria: 1) Narkotikų, tabako ir alkoholio kontrolės departamentas – už 4-1 straipsnio, 8-7 straipsnio, 9 straipsnio 1, 2, 4, 10 ir 14 dalių, 9-3, 9-6, 9-9, 9-10, 9-11 straipsnių, 10 straipsnio 1 dalies, 12 straipsnio 1, 3, 4, 5, 6, 8, 9, 10 dalių, 13 straipsnio, 14 straipsnio 1 dalies, 14 straipsnio 3 dalies 1, 2, 3, 4, 6 ir 8 punktų, 14 straipsnio 5 dalies, 14-1 straipsnio 1, 2, 3, 4 dalių, 15, 15-1 ir 16 straipsnių, 16-1straipsnio 1 dalies, 16-2 straipsnio, 17 straipsnio 1, 4, 5 ir 6 dalių, 17-1 ir 18 straipsnių, 19 straipsnio 1 dalies 5 punkto nuos",
+  "tikslas_panaikintas": "2021-05-01",
+  "panaikinantis_istatymas": [
+   "XIII-3378",
+   "2020-11-05"
+  ],
+  "cituojantis_url": "https://e-tar.lt/portal/lt/legalAct/TAR.F8090E375DA0",
+  "tikslas_url": "https://e-tar.lt/portal/lt/legalAct/TAR.F8090E375DA0",
+  "lean_teoremas": "i1143_26_i_16_2_abrogato",
+  "resolver_rezultatas": "self_repealed_placeholder"
  }
 ]
