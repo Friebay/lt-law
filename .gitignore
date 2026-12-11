@@ -11,3 +11,9 @@ resolver_v1_results.json
 pilot_results.json
 pilot_out.txt
 Scratch.lean
+corpus_docx/
+extracted_corpus/
+fetch_log.jsonl
+corpus_results.json
+pilot_results_v2.json
+resolver_v1_baseline.json
