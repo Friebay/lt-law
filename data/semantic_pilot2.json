@@ -1,0 +1,751 @@
+{
+ "acts_scanned": 2064,
+ "definitions_found": 4010,
+ "dead_definitions_stemmed": 626,
+ "forward_uses_stemmed": 7,
+ "dead_sample": [
+  {
+   "act": "I-1113",
+   "dok_nr": "I-1113",
+   "term": "valstybės funkcijos",
+   "hits_total": 1,
+   "ctx": "ės politikos nustatytose srityse formavimo, įgyvendinimo ar šios politikos formavimo, įgyvendinimo subjektų aptarnavimo (toliau – valstybės funkcijos), arba atliekantis Lietuvos Respublikos vietos savivaldos įstatyme ir kituose įstatymuose nustatytas savivaldybių savarankiškąsias ir valstybines (val"
+  },
+  {
+   "act": "I-1113",
+   "dok_nr": "I-1113",
+   "term": "prekybos atstovybė",
+   "hits_total": 2,
+   "ctx": "nomikos ir inovacijų ministerijos atstovybė, veikianti užsienyje ir padedanti įgyvendinti valstybės ekonomikos politiką (toliau – prekybos atstovybė). 1. Biudžetinė įstaiga gali turėti ir įgyti tik tokias civilines teises ir pareigas, kurios neprieštarauja biudžetinės įstaigos nuostatams ir jos veik"
+  },
+  {
+   "act": "I-1143",
+   "dok_nr": "I-1143",
+   "term": "susijęs gaminys",
+   "hits_total": 2,
+   "ctx": "edžiagos (vienetinis pakelis), kurios dugnas sandariai sujungtas su sienelėmis. 35. Su tabako gaminiais susijęs gaminys (toliau – susijęs gaminys) – elektroninė cigaretė, elektroninių cigarečių pildyklė, taip pat rūkomasis žolinis gaminys. 36. Tabakas – lapai ir kitos natūralios apdorotos ar neapdor"
+  },
+  {
+   "act": "I-1143",
+   "dok_nr": "I-1143",
+   "term": "tabako kontrolė",
+   "hits_total": 1,
+   "ctx": "irtos prekės ir jų dalys bei su rūkymu susiję aksesuarai. 47. Tabako, tabako gaminių ir (ar) susijusių gaminių kontrolė (toliau – tabako kontrolė) – šiame Įstatyme ir kituose tabako kontrolę reglamentuojančiuose teisės aktuose nustatytų tabako, tabako gaminių ir (ar) susijusių gaminių vartojimo, gam"
+  },
+  {
+   "act": "I-1143",
+   "dok_nr": "I-1143",
+   "term": "keleiviams vežti skirtos transporto priemonės",
+   "hits_total": 1,
+   "ctx": "užsienio juridinio asmens filialas teikia keleivių vežimo oro, vandens ar geležinkelių transporto priemonėmis paslaugas (toliau – keleiviams vežti skirtos transporto priemonės), – savivaldybės, kurios teritorijoje yra Lietuvos Respublikoje įsteigto juridinio asmens ar užsienio juridinio asmens filia"
+  },
+  {
+   "act": "I-1179",
+   "dok_nr": "I-1179",
+   "term": "Patikrinimų taisyklės",
+   "hits_total": 1,
+   "ctx": "tūros paveldo departamento direktoriaus patvirtintas Ūkio subjektų veiklos planinių ir neplaninių patikrinimų taisykles (toliau – Patikrinimų taisyklės), vykdant ūkio subjekto planinį arba neplaninį patikrinimą, kyla įtarimas dėl jo įsigijimo teisėtumo arba svarbos Lietuvos kultūros paveldui. Antikv"
+  },
+  {
+   "act": "I-1234",
+   "dok_nr": "I-1234",
+   "term": "Baudžiamasis kodeksas",
+   "hits_total": 1,
+   "ctx": "as veikas. 1. Vaikas turi būti apsaugotas nuo nusikalstamų veikų, įtvirtintų Lietuvos Respublikos baudžiamajame kodekse (toliau – Baudžiamasis kodeksas). 2. Vaikas taip pat saugomas nuo visų formų smurto, už kurį nenumatyta baudžiamoji atsakomybė, smurto demonstravimo vaikui bei kitų vaiko asmeninių"
+  },
+  {
+   "act": "I-1240",
+   "dok_nr": "I-1240",
+   "term": "architektūros kokybės gairės",
+   "hits_total": 1,
+   "ctx": "s užsakyti statinio ekspertizę; 7) naudodamas statinį laikytis architektūros kokybės vertinimo metodikos taikymo gairių (toliau – architektūros kokybės gairės), kurias savivaldybės taryba tvirtina Architektūros įstatymo nustatyta tvarka. 2. Pastatytą naują ypatingąjį ar neypatingąjį statinį (jo dalį"
+  },
+  {
+   "act": "I-1246",
+   "dok_nr": "I-1246",
+   "term": "valstybė narė",
+   "hits_total": 1,
+   "ctx": "ungos valstybėje narėje, Šveicarijos Konfederacijoje ar valstybėje, pasirašiusioje Europos ekonominės erdvės susitarimą (toliau – valstybė narė), Lietuvos Respublikoje turi teisę laikinai verstis odontologijos praktika ar burnos priežiūros praktika Reglamentuojamų profesinių kvalifikacijų pripažinim"
+  },
+  {
+   "act": "I-1274",
+   "dok_nr": "I-1274",
+   "term": "Vyriausybė",
+   "hits_total": 2,
+   "ctx": "nebuvo gautas išankstinis šios įmonės, įstaigos ar organizacijos steigėjo sutikimas. 4. Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė) ar jos įgaliota valstybės institucija bendra tvarka gali sudaryti arbitražinį susitarimą dėl ginčų, susijusių su Vyriausybės ar jos įgaliotos valstybės instit"
+  },
+  {
+   "act": "I-1324",
+   "dok_nr": "I-1324",
+   "term": "valstybė narė",
+   "hits_total": 1,
+   "ctx": "spublikoje įsteigtas juridinis asmuo, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje (toliau – valstybė narė) įsteigtas juridinis asmuo ar kita organizacija arba Lietuvos Respublikoje ar kitoje valstybėje narėje įsteigtas jų filialas (toliau – juridinis asmuo), akr"
+  },
+  {
+   "act": "I-1336__36415DBD",
+   "dok_nr": "I-1336",
+   "term": "deleguoti asmenys",
+   "hits_total": 1,
+   "ctx": " užmokestį ir nuo jo socialinio draudimo įmokas moka asmenį delegavusi Lietuvos Respublikos deleguojančioji institucija (toliau – deleguoti asmenys), Europos deleguotieji prokurorai, kurių socialinio draudimo įmokas moka Lietuvos Respublikos generalinė prokuratūra, darbo užmokestį gaunantys Lietuvos"
+  },
+  {
+   "act": "I-1336__36415DBD",
+   "dok_nr": "I-1336",
+   "term": "Fondų biudžetų sudarymo ir vykdymo taisyklės",
+   "hits_total": 1,
+   "ctx": "i socialinės apsaugos ir darbo ministro tvirtinamose valstybės socialinių fondų biudžetų sudarymo ir vykdymo taisyklėse (toliau – Fondų biudžetų sudarymo ir vykdymo taisyklės). 1. Lietuvos Respublikos ar Europos Sąjungos valstybės narės nuolatiniai gyventojai, ne jaunesni kaip 16 metų, jeigu jie nėr"
+  },
+  {
+   "act": "I-1336__36415DBD",
+   "dok_nr": "I-1336",
+   "term": "papildoma vienkartinė įmoka",
+   "hits_total": 1,
+   "ctx": "mo įstatymu, išskyrus papildomos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo vienkartinės įmokos (toliau – papildoma vienkartinė įmoka) dydžius, kuriuos nustato Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymas. Lietuvos Respublikos darbo kodekso 66 "
+  },
+  {
+   "act": "I-1338",
+   "dok_nr": "I-1338",
+   "term": "kandidatai į Europos Parlamento narius",
+   "hits_total": 2,
+   "ctx": "s Parlamento nariai), ir jų šeimos nariai; 4) kandidatai į Europos Parlamento narius, renkamus nuo Lietuvos Respublikos (toliau – kandidatai į Europos Parlamento narius); 5) valstybės tarnautojai ir jų šeimos nariai, antstoliai ir jų šeimos nariai, notarai ir jų šeimos nariai; 6) Lietuvos Respubliko"
+  },
+  {
+   "act": "I-1338",
+   "dok_nr": "I-1338",
+   "term": "lėšos",
+   "hits_total": 1,
+   "ctx": "ą, jeigu šios rūšies daiktui pagal Lietuvos Respublikos teisės aktus privaloma teisinė registracija; 3) pinigines lėšas (toliau – lėšos), turimas bankuose ir kitose kredito įstaigose bei ne bankuose ir kitose kredito įstaigose, jeigu jų bendra suma viršija 1 500 eurų; 4) pasiskolintas ir negrąžintas"
+  },
+  {
+   "act": "I-1343",
+   "dok_nr": "I-1343",
+   "term": "draudžiamieji",
+   "hits_total": 2,
+   "ctx": "ncipas, reiškiantis, kad visi šio Įstatymo 6 straipsnio 1 dalyje nurodyti draudžiamieji privalomuoju sveikatos draudimu (toliau – draudžiamieji) privalo mokėti sveikatos draudimo įmokas (arba už juos turi būti mokamos šios įmokos), o šio įstatymo nustatytais atvejais ir tvarka turi teisę gauti Priva"
+  },
+  {
+   "act": "I-1343",
+   "dok_nr": "I-1343",
+   "term": "Tarybos nuostatai",
+   "hits_total": 2,
+   "ctx": "stitucija. Privalomojo sveikatos draudimo tarybą sudaro, jos sudėtį ir Privalomojo sveikatos draudimo tarybos nuostatus (toliau – Tarybos nuostatai) tvirtina sveikatos apsaugos ministras. 2. Privalomojo sveikatos draudimo taryba atlieka šias funkcijas: 1) svarsto perspektyvinius ir einamuosius priva"
+  },
+  {
+   "act": "I-1367",
+   "dok_nr": "I-1367",
+   "term": "kontaktinis centras",
+   "hits_total": 1,
+   "ctx": " tarnybai per atstumą, elektroninėmis priemonėmis per Lietuvos Respublikos paslaugų įstatyme nurodytą kontaktinį centrą (toliau – kontaktinis centras) arba kreipdamasis tiesiogiai pateikia prašymą išduoti asmens sveikatos priežiūros veiklos licenciją ar prašymą patikslinti licenciją, Asmens sveikato"
+  },
+  {
+   "act": "I-1367",
+   "dok_nr": "I-1367",
+   "term": "valstybės viešoji įstaiga",
+   "hits_total": 1,
+   "ctx": "a LNSS asmens ir (ar) visuomenės sveikatos priežiūros viešosioms įstaigoms, kurių savininkas (dalininkas) yra valstybė, (toliau – valstybės viešoji įstaiga) gali perduoti tik patikėjimo teise pagal patikėjimo sutartį. Sprendimą dėl valstybės turto perdavimo patikėjimo teise priima Vyriausybė arba Vy"
+  },
+  {
+   "act": "I-1367",
+   "dok_nr": "I-1367",
+   "term": "savivaldybės viešoji įstaiga",
+   "hits_total": 1,
+   "ctx": "LNSS asmens ir (ar) visuomenės sveikatos priežiūros viešosioms įstaigoms, kurių savininkas (dalininkas) yra savivaldybė (toliau – savivaldybės viešoji įstaiga), perduoda patikėjimo teise pagal patikėjimo sutartį. Sprendimą dėl savivaldybės turto perdavimo patikėjimo teise priima savivaldybės taryba."
+  },
+  {
+   "act": "I-1418",
+   "dok_nr": "I-1418",
+   "term": "teroristinis turinys",
+   "hits_total": 2,
+   "ctx": "s, sužinojusi, kad paskleistas teroristinis turinys, kaip jis apibrėžtas Reglamento (ES) 2021/784 2 straipsnio 7 dalyje (toliau – teroristinis turinys): 1) vadovaudamasi Reglamento (ES) 2021/784 3 ir 4 straipsniais duoda privalomus nurodymus elektroninės informacijos prieglobos paslaugų teikėjams pa"
+  },
+  {
+   "act": "I-1418",
+   "dok_nr": "I-1418",
+   "term": "metinė įmoka",
+   "hits_total": 1,
+   "ctx": "transliavimo, retransliavimo, platinimo internete arba užsakomųjų audiovizualinės žiniasklaidos paslaugų teikimo veiklą (toliau – metinė įmoka) dydžio nustatymo tvarkos aprašą ir juo vadovaudamasi nustato metinės įmokos dydį. Metinės įmokos pervedamos Visuomenės informavimo etikos asociacijai. 14. K"
+  },
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "susijęs juridinis asmuo",
+   "hits_total": 1,
+   "ctx": "alių organų narys, viešosios įstaigos ir su ja susijusio juridinio asmens, kurio dalyvė ar steigėja yra viešoji įstaiga (toliau – susijęs juridinis asmuo), steigėjas, dalyvis, vadovas, valdybos ar kito kolegialaus organo narys, steigėjo, dalyvio, vadovo, valdybos ar kito kolegialaus organo nario art"
+  },
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "finansinės būklės ataskaita",
+   "hits_total": 2,
+   "ctx": "tinių finansinių ataskaitų rinkinį sudaro šios finansinės ataskaitos: 1) viešosios įstaigos finansinės būklės ataskaita (toliau – finansinės būklės ataskaita), kurioje rodomas visas viešosios įstaigos turtas, nuosavas kapitalas, finansavimo sumos ir įsipareigojimai paskutinę ataskaitinio laikotarpio"
+  },
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "veiklos rezultatų ataskaita",
+   "hits_total": 2,
+   "ctx": "mo sumos ir įsipareigojimai paskutinę ataskaitinio laikotarpio dieną; 2) viešosios įstaigos veiklos rezultatų ataskaita (toliau – veiklos rezultatų ataskaita), kurioje rodomos visos viešosios įstaigos ataskaitinio laikotarpio pajamos, sąnaudos ir veiklos rezultatai – perviršis (pelnas) arba deficita"
+  },
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "finansinių ataskaitų aiškinamasis raštas",
+   "hits_total": 2,
+   "ctx": "ltatai – perviršis (pelnas) arba deficitas (nuostoliai); 3) viešosios įstaigos finansinių ataskaitų aiškinamasis raštas (toliau – finansinių ataskaitų aiškinamasis raštas), kuriame detalizuojamos ir paaiškinamos finansinės būklės ataskaitoje ir veiklos rezultatų ataskaitoje nurodytos sumos, nurodoma"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "kiti metrologijos srities teisės aktai",
+   "hits_total": 1,
+   "ctx": "vimo priemonės metrologinių parametrų atitiktis kituose negu techniniai reglamentai metrologijos srities teisės aktuose (toliau – kiti metrologijos srities teisės aktai) nustatytiems reikalavimams ir kurią atlikus matavimo priemonė pažymima patikros žymeniu ir (arba) išduodamas patikros sertifikatas"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "tarptautinis etalonas",
+   "hits_total": 1,
+   "ctx": "itiems etalonams arba matavimo priemonėms. Matavimo vienetų etalonai yra šie: 1) tarptautinis matavimo vieneto etalonas (toliau – tarptautinis etalonas) – matavimo vieneto etalonas, pripažintas tarptautinę sutartį pasirašiusių valstybių ir skirtas naudoti pasauliniu mastu; 2) nacionalinis matavimo v"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "darbinis etalonas",
+   "hits_total": 1,
+   "ctx": "vieneto etalonams kalibruoti tam tikroje organizacijoje arba tam tikroje vietoje; 4) darbinis matavimo vieneto etalonas (toliau – darbinis etalonas) – matavimo vieneto etalonas, reguliariai naudojamas matavimo priemonėms ar matavimo sistemoms kalibruoti arba jų patikrai atlikti. 18. Matavimo vieneto"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "kiti dokumentai",
+   "hits_total": 1,
+   "ctx": "ams ir galimybė užtikrinti šio įstatymo 11 straipsnyje nustatytų paskirtųjų įstaigų veiklai taikomų reikalavimų vykdymą (toliau – kiti dokumentai). Kitų dokumentų sąrašą, šių dokumentų ir prašymo pateikimo būdą ir tvarką, taip pat keičiant paskyrimo sritis šio straipsnio 9 dalyje nurodytais atvejais"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "darbų pirkimo sutartis",
+   "hits_total": 1,
+   "ctx": "nistravimo subjektų sistemai priklausančių perkančiųjų organizacijų sąrašą. 7. Darbų viešojo pirkimo–pardavimo sutartis (toliau – darbų pirkimo sutartis) – viešojo pirkimo–pardavimo sutartis, kurios dalykas yra: 1) darbai, susiję su šio įstatymo 1 priede išvardytomis veiklos rūšimis, arba šie darbai"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "prekių pirkimo sutartis",
+   "hits_total": 1,
+   "ctx": ", patvirtinantis asmens turimas nustatyto turinio viešųjų pirkimų žinias. 26. Prekių viešojo pirkimo–pardavimo sutartis (toliau – prekių pirkimo sutartis) – viešojo pirkimo–pardavimo sutartis, kurios dalykas yra prekės (prekių pirkimas, nuoma, finansinė nuoma (lizingas), pirkimas išsimokėtinai, numa"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "trumpoji maisto tiekimo grandinė",
+   "hits_total": 1,
+   "ctx": " siūlo atlikti darbus, tiekti prekes ar teikti paslaugas. 36-1. Trumpoji žemės ūkio ir maisto produktų tiekimo grandinė (toliau – trumpoji maisto tiekimo grandinė) – labai mažai, mažai ir vidutinei įmonei keliamus reikalavimus, nurodytus Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įst"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "subtiekimo sutartis",
+   "hits_total": 2,
+   "ctx": "rbus pagal perkančiosios organizacijos pirkimo dokumentuose nustatytas sąlygas. 46. Viešojo pirkimo subtiekimo sutartis (toliau – subtiekimo sutartis) – laimėjusio dalyvio ir vieno arba kelių ūkio subjektų (toliau – subtiekėjai) arba subtiekėjo ir vieno arba kelių ūkio subjektų (toliau kartu – subti"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "NACE",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "esminis subjektas",
+   "hits_total": 1,
+   "ctx": "ojo tinklo naudotojų sąrašas) ar laikoma esminiu kibernetinio saugumo subjektu, nurodytu Kibernetinio saugumo įstatyme, (toliau – esminis subjektas), atlikdama su nacionaliniu saugumu susijusių prekių, paslaugų ar darbų pirkimus, įvertina visus galinčius kelti grėsmę nacionalinio saugumo interesams "
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "pirkėjo profilis",
+   "hits_total": 1,
+   "ctx": "stinė papildomai gali būti paskelbta perkančiosios organizacijos interneto svetainėje, specialiai tam skirtoje skiltyje (toliau – pirkėjo profilis). Paskelbtos planuojamų atlikti pirkimų suvestinės turinys visur turi būti tapatus. 1. Perkančioji organizacija, siekdama pasirengti pirkimui ir pranešti"
+  },
+  {
+   "act": "I-1494",
+   "dok_nr": "I-1494",
+   "term": "Civilinis kodeksas",
+   "hits_total": 1,
+   "ctx": " kūrėjams. Meno kūrėjų organizacijos įstatuose, be privalomų duomenų, numatytų Lietuvos Respublikos civiliniame kodekse (toliau – Civilinis kodeksas) ir Lietuvos Respublikos asociacijų įstatyme (toliau – Asociacijų įstatymas), turi būti nurodyta, kad į meno kūrėjų organizaciją priimamų naujų narių m"
+  },
+  {
+   "act": "I-1495",
+   "dok_nr": "I-1495",
+   "term": "poveikį daranti valstybė",
+   "hits_total": 1,
+   "ctx": "jungusios prie Konvencijos, teritorijoje planuojama ūkinė veikla gali daryti reikšmingą tarpvalstybinį poveikį aplinkai (toliau – poveikį daranti valstybė), vadovaudamasi Konvencijos nuostatomis, koordinuojančioji institucija gali prašyti tarpvalstybinių konsultacijų. 14. Koordinuojančioji instituci"
+  },
+  {
+   "act": "I-1508",
+   "dok_nr": "I-1508",
+   "term": "individuali garantija",
+   "hits_total": 2,
+   "ctx": " mokėtinas sumas įvykdymą garantuoja valstybė. 21. Valstybės garantuojamos garantijų institucijos individuali garantija (toliau – individuali garantija) – valstybės garantuojamos garantijų institucijos įsipareigojimas šios institucijos garantijos gavėjui garantijoje nurodyta suma ir sąlygomis užtikr"
+  },
+  {
+   "act": "I-1508",
+   "dok_nr": "I-1508",
+   "term": "portfelinė garantija",
+   "hits_total": 2,
+   "ctx": "rinti savo garantuojamų įsipareigojimų vykdymą. 22. Valstybės garantuojamos garantijų institucijos portfelinė garantija (toliau – portfelinė garantija) – valstybės garantuojamos garantijų institucijos įsipareigojimas šios institucijos garantijos gavėjui garantijoje nurodyta suma ir sąlygomis užtikri"
+  },
+  {
+   "act": "I-1508",
+   "dok_nr": "I-1508",
+   "term": "kontrolės institucijos ir įstaigos",
+   "hits_total": 2,
+   "ctx": "skolininko arba valstybės garantuojamo skolininko lėšų. 4. Valstybės ir savivaldybių kontrolės institucijos ir įstaigos (toliau – kontrolės institucijos ir įstaigos) tikrina valstybės skolininkų ir valstybės garantuojamų skolininkų, išskyrus fizinius asmenis, veiklą ir finansinę būklę, taip pat pers"
+  },
+  {
+   "act": "I-1534",
+   "dok_nr": "I-1534",
+   "term": "valstybės valdoma bendrovė",
+   "hits_total": 1,
+   "ctx": "i valstybei, uždarajai akcinei bendrovei ar akcinei bendrovei, kurių visos akcijos nuosavybės teise priklauso valstybei (toliau – valstybės valdoma bendrovė), arba uždarajai akcinei bendrovei ar akcinei bendrovei, kurių visos akcijos nuosavybės teise priklauso valstybės valdomai bendrovei. 4. Vietin"
+  },
+  {
+   "act": "I-1534",
+   "dok_nr": "I-1534",
+   "term": "greitaeigiai laivai",
+   "hits_total": 1,
+   "ctx": "ivams, skirtiems keleiviams vežti, motoriniams vidaus vandenų laivams, kurie gali plaukti didesniu kaip 40 km/h greičiu (toliau – greitaeigiai laivai), išduodamas Europos Sąjungos vidaus vandenų laivybos sertifikatas galioja penkerius metus, visoms kitoms šio straipsnio 11 dalyje nurodytoms vidaus v"
+  },
+  {
+   "act": "I-1539",
+   "dok_nr": "I-1539",
+   "term": "Kadastro nuostatai",
+   "hits_total": 2,
+   "ctx": "os Respublikos specialiųjų žemės naudojimo sąlygų įstatymas, Registro nuostatai, Nekilnojamojo turto kadastro nuostatai (toliau – Kadastro nuostatai) ir kiti teisės aktai, nustatantys Registro tvarkymą. 1. Registro valdytoja ir asmens duomenų valdytoja yra Lietuvos Respublikos teisingumo ministerija"
+  },
+  {
+   "act": "I-1553",
+   "dok_nr": "I-1553",
+   "term": "epidemiologinė priežiūra",
+   "hits_total": 2,
+   "ctx": "sergamumą užkrečiamosiomis ligomis, taip pat išvengti tų ligų išplitimo. 13. Užkrečiamųjų ligų epidemiologinė priežiūra (toliau – epidemiologinė priežiūra) – užkrečiamųjų ligų profilaktikos ir kontrolės priemonių visuma, leidžianti kontroliuoti užkrečiamųjų ligų paplitimą ir riboti to plitimo sąlyga"
+  },
+  {
+   "act": "I-1553",
+   "dok_nr": "I-1553",
+   "term": "Vyriausybės nutarimas",
+   "hits_total": 1,
+   "ctx": "me dėl valstybės lygio ekstremaliosios situacijos ir (ar) karantino visoje Lietuvos Respublikos teritorijoje paskelbimo (toliau – Vyriausybės nutarimas) nurodytos vakcinos (toliau – vakcina) yra prieinamos, finansuojami darbuotojo lėšomis arba darbdavio sprendimu – darbdavio lėšomis, išskyrus atveju"
+  },
+  {
+   "act": "I-1553",
+   "dok_nr": "I-1553",
+   "term": "medicininės kontraindikacijos",
+   "hits_total": 1,
+   "ctx": "ėl medicininių kontraindikacijų, nurodytų sveikatos apsaugos ministro patvirtintame medicininių kontraindikacijų sąraše (toliau – medicininės kontraindikacijos). Darbuotojų, nurodytų šio straipsnio 2 dalyje, ir darbuotojų, negalinčių pasiskiepyti dėl medicininių kontraindikacijų, sveikatos patikrini"
+  },
+  {
+   "act": "I-1562",
+   "dok_nr": "I-1562",
+   "term": "Aprašas",
+   "hits_total": 2,
+   "ctx": "virtintame Turtinės ir neturtinės žalos, atsiradusios dėl paciento sveikatai padarytos žalos, atlyginimo tvarkos apraše (toliau – Aprašas) nustatyta tvarka turi kreiptis į Komisiją, veikiančią prie Sveikatos apsaugos ministerijos, su rašytiniu prašymu dėl žalos atlyginimo (toliau – prašymas). Komisi"
+  },
+  {
+   "act": "I-1562",
+   "dok_nr": "I-1562",
+   "term": "pareiginės algos bazinis dydis",
+   "hits_total": 1,
+   "ctx": " nustatoma Komisijos nuostatuose. Komisijos nariams taip pat mokamas 0,009 pareiginės algos (atlyginimo) bazinio dydžio (toliau – pareiginės algos bazinis dydis) atlygis už vieną atstovavimo teismuose nagrinėjant vieną civilinę bylą valandą ir 0,015 pareiginės algos bazinio dydžio atlygis už pasiruo"
+  },
+  {
+   "act": "I-1562",
+   "dok_nr": "I-1562",
+   "term": "Valstybinė ligonių kasa",
+   "hits_total": 1,
+   "ctx": "lomojo sveikatos draudimo fondo biudžeto pagal sutartis su Valstybine ligonių kasa prie Sveikatos apsaugos ministerijos (toliau – Valstybinė ligonių kasa); 2) finansavimo sumų, kaip jos apibrėžtos Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, arba įmonės ar įstaigos lėšų, panaudotų"
+  },
+  {
+   "act": "I-1593",
+   "dok_nr": "I-1593",
+   "term": "aktyviojo rezervo karys",
+   "hits_total": 1,
+   "ctx": "viosios krašto apsaugos tarnybos atlikimo ir jų administravimo tvarką. 1. Aktyviojo kariuomenės personalo rezervo karys (toliau – aktyviojo rezervo karys) – parengtojo kariuomenės personalo rezervo karo prievolininkas, atliekantis tarnybą aktyviajame kariuomenės personalo rezerve. 2. Aktyvusis kariu"
+  },
+  {
+   "act": "I-1593",
+   "dok_nr": "I-1593",
+   "term": "aktyvusis rezervas",
+   "hits_total": 1,
+   "ctx": "evolininkas, atliekantis tarnybą aktyviajame kariuomenės personalo rezerve. 2. Aktyvusis kariuomenės personalo rezervas (toliau – aktyvusis rezervas) – parengtojo kariuomenės personalo rezervo karo prievolininkų, kurių turimi kariniai įgūdžiai periodiškai atnaujinami mokymuose ir pratybose, dalis. 3"
+  },
+  {
+   "act": "I-1593",
+   "dok_nr": "I-1593",
+   "term": "artimieji giminaičiai",
+   "hits_total": 1,
+   "ctx": "inio, taip pat sutuoktinio, partnerio, sugyventinio tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių) (toliau – artimieji giminaičiai)) bei išlaikytinių, kurių globėju ar rūpintoju jis yra paskirtas, ligos ar mirties, stichinės nelaimės ar turto netekimo, jų rašytiniu prašymu gali "
+  },
+  {
+   "act": "I-1607",
+   "dok_nr": "I-1607",
+   "term": "valstybė narė",
+   "hits_total": 1,
+   "ctx": "emės reformos žemėtvarkos projektus gali rengti Europos Sąjungos valstybių narių ar Europos ekonominės erdvės valstybių (toliau – valstybė narė) piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, valstybėje narėje įst"
+  },
+  {
+   "act": "I-1613",
+   "dok_nr": "I-1613",
+   "term": "Civilinis kodeksas",
+   "hits_total": 1,
+   "ctx": "saugoti radioaktyviųjų atliekų tvarkytojui, jų savininkas ir toliau turi teisę Lietuvos Respublikos civiliniame kodekse (toliau – Civilinis kodeksas) nustatytais būdais perleisti šias medžiagas valdyti nuosavybės teise asmenims, turintiems įstatymų nustatytą licenciją ar leidimą. 5. Gaminti radioakt"
+  },
+  {
+   "act": "I-1613",
+   "dok_nr": "I-1613",
+   "term": "atestuojamieji",
+   "hits_total": 1,
+   "ctx": "ų darbo patirtį radiacinės saugos srityje. 7. Siekiant įsitikinti, ar šio straipsnio 4 dalyje nurodyti fiziniai asmenys (toliau – atestuojamieji) atitinka šio straipsnio 6 dalies 2 ir 3 punktuose nurodytus reikalavimus, vykdomas atestavimo egzaminas. 8. Atestavimo egzaminas organizuojamas ne vėliau "
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "šalinimas",
+   "hits_total": 2,
+   "ctx": " transportavimas ir pristatymas į paskirtą asmens sveikatos priežiūros įstaigą. 12. Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas. 13. Audinių, ląstelių, organų transplantacija ("
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "Registro nuostatai",
+   "hits_total": 1,
+   "ctx": "smai. 3. Registro objektai registruojami Žmogaus audinių, ląstelių ir organų donorų bei recipientų registro nuostatuose (toliau – Registro nuostatai) nustatyta tvarka. 4. Registro valdytoja yra Lietuvos Respublikos sveikatos apsaugos ministerija (toliau – Sveikatos apsaugos ministerija). 5. Registro"
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "Sveikatos priežiūros įstaigų įstatymas",
+   "hits_total": 1,
+   "ctx": " audinių banko paslaugas gali teikti tik juridiniai asmenys, Lietuvos Respublikos sveikatos priežiūros įstaigų įstatyme (toliau – Sveikatos priežiūros įstaigų įstatymas) nustatyta tvarka gavę asmens sveikatos priežiūros licenciją šiai veiklai. 2. Juridiniai asmenys, siekiantys gauti asmens sveikatos"
+  },
+  {
+   "act": "I-1628",
+   "dok_nr": "I-1628",
+   "term": "tachografų techninė priežiūra",
+   "hits_total": 1,
+   "ctx": "žina vežėjas, kuriam jis buvo išduotas. 1. Tachografų bandymus, montavimą, aktyvavimą, kalibravimą, patikras ir remontą (toliau – tachografų techninė priežiūra) gali vykdyti tik ūkio subjektai, kuriems suteikta teisė vykdyti tachografų techninės priežiūros veiklą. Transporto saugos administracija ši"
+  },
+  {
+   "act": "I-1628",
+   "dok_nr": "I-1628",
+   "term": "Vidaus rinkos informacinė sistema",
+   "hits_total": 1,
+   "ctx": "darbiavimo per Vidaus rinkos informacinę sistemą, kuriuo panaikinamas Komisijos sprendimas 2008/49/EB (IMI reglamentas) (toliau – Vidaus rinkos informacinė sistema), ne vėliau kaip iki vairuotojo komandiruotės į Lietuvos Respublikos teritoriją pradžios privalo pateikti vairuotojo komandiravimo dekla"
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "fizinis asmuo ar juridinis asmuo",
+   "hits_total": 1,
+   "ctx": "14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą. 15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kit"
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "informacinė sistema",
+   "hits_total": 1,
+   "ctx": "s ir tarnybos paslapčių įstatymo nustatyta tvarka įteisintoje įslaptintos informacijos ryšių ir informacinėje sistemoje (toliau – informacinė sistema). Šie duomenys saugomi 3 metus nuo jų įrašymo į informacinę sistemą dienos, o įgaliotam padaliniui Lietuvos policijos generalinio komisaro nustatyta t"
+  },
+  {
+   "act": "I-2044",
+   "dok_nr": "I-2044",
+   "term": "statinys",
+   "hits_total": 1,
+   "ctx": "o pagalba, turi teisę: 1) laisvai patekti į viešąją erdvę, įskaitant visus statinius, nepriklausomai nuo jų paskirties, (toliau – statinys) ir joje (juose) būti; 2) naudotis visų rūšių viešuoju transportu, taip pat keleivių vežimo už atlygį paslaugomis lengvaisiais automobiliais pagal užsakymą ir ta"
+  },
+  {
+   "act": "I-2110",
+   "dok_nr": "I-2110",
+   "term": "apsauginė zona",
+   "hits_total": 2,
+   "ctx": "i lauke, bet kuri vieta, kur gyvūnai yra laikomi, auginami ir prižiūrimi. 3. Gyvūnų užkrečiamosios ligos apsauginė zona (toliau – apsauginė zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija aplink gyvūnų užkrečiamosios ligos"
+  },
+  {
+   "act": "I-2110",
+   "dok_nr": "I-2110",
+   "term": "ligos buferinė zona",
+   "hits_total": 2,
+   "ctx": "lės priemonės, neleidžiančios ligos sukėlėjams plisti iš šios teritorijos. 4. Gyvūnų užkrečiamosios ligos buferinė zona (toliau – ligos buferinė zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija, kuri yra aplink tos ligos ži"
+  },
+  {
+   "act": "I-2110",
+   "dok_nr": "I-2110",
+   "term": "priežiūros zona",
+   "hits_total": 2,
+   "ctx": "osios ligos kontrolės priemonės, neleidžiančios plisti ligos sukėlėjams. 5. Gyvūnų užkrečiamosios ligos priežiūros zona (toliau – priežiūros zona) – Valstybinės maisto ir veterinarijos tarnybos oficialiai kontroliuojama gyvūnų užkrečiamosios ligos grėsmės teritorija aplink gyvūnų užkrečiamosios ligo"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "atrankos informacija",
+   "hits_total": 1,
+   "ctx": "ia pasiūlymus dėl informacijos, reikalingos atrankai dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo atlikti (toliau – atrankos informacija), ir (ar) poveikio aplinkai vertinimo. Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nust"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "TIPK taisyklės",
+   "hits_total": 1,
+   "ctx": "mo pradžios. Taršos integruotos prevencijos ir kontrolės leidimų išdavimo, pakeitimo ir galiojimo panaikinimo taisykles (toliau – TIPK taisyklės) tvirtina aplinkos ministras, suderinęs su sveikatos apsaugos ministru. TIPK taisyklėse nustatyta paraiškos taršos integruotos prevencijos ir kontrolės lei"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "Taršos leidimų taisyklės",
+   "hits_total": 1,
+   "ctx": "prieš 3 metus nuo šių pažeidimų nustatymo dienos. Taršos leidimų išdavimo, pakeitimo ir galiojimo panaikinimo taisykles (toliau – Taršos leidimų taisyklės) tvirtina aplinkos ministras, suderinęs su sveikatos apsaugos ministru. Šiose taisyklėse nustatyta paraiškos taršos leidimui gauti ar pakeisti re"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "LOJ taisyklės",
+   "hits_total": 1,
+   "ctx": "jant organinius tirpiklius tam tikrų veiklos rūšių įrenginiuose, išmetimo ribojimo ir įrenginių registravimo taisyklėse (toliau – LOJ taisyklės) nurodytą vienos arba kelių rūšių veiklą, taip pat kitą toje pačioje vietoje vykdomą tiesiogiai techniškai susijusią veiklą, kurios metu išmetami lakieji or"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "atrankos išvada",
+   "hits_total": 25,
+   "ctx": "nkos dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo išvados, kad poveikio aplinkai vertinimas neprivalomas, (toliau – atrankos išvada) užtraukia baudą nuo penkių tūkstančių iki dešimt tūkstančių eurų. Šio straipsnio trečiojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtrauki"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "judėjimo dokumentas",
+   "hits_total": 1,
+   "ctx": "keturiolikos tūkstančių iki trisdešimt tūkstančių eurų. Reglamento (ES) 2024/1157 IB priede nustatytos formos dokumento (toliau – judėjimo dokumentas) ar Reglamento (ES) 2024/1157 VII priede nustatytos formos dokumento (toliau – VII priedo dokumentas), patvirtinančio įvežtų, importuotų atliekų gavim"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "VII priedo dokumentas",
+   "hits_total": 1,
+   "ctx": "tos formos dokumento (toliau – judėjimo dokumentas) ar Reglamento (ES) 2024/1157 VII priede nustatytos formos dokumento (toliau – VII priedo dokumentas), patvirtinančio įvežtų, importuotų atliekų gavimą, panaudojimą ir (ar) šalinimą, ir (ar) Reglamento (ES) 2024/1157 IA priede nustatytos formos doku"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "pranešimo dokumentas",
+   "hits_total": 1,
+   "ctx": "ų atliekų gavimą, panaudojimą ir (ar) šalinimą, ir (ar) Reglamento (ES) 2024/1157 IA priede nustatytos formos dokumento (toliau – pranešimo dokumentas) nepateikimas kompetentingoms institucijoms, vežimą organizuojančiam asmeniui ir (ar) atliekų gavėjui Reglamento (ES) 2024/1157 16 straipsnyje nustat"
+  },
+  {
+   "act": "I-2237",
+   "dok_nr": "I-2237",
+   "term": "Bendrasis duomenų apsaugos reglamentas",
+   "hits_total": 2,
+   "ctx": " ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) (toliau – Bendrasis duomenų apsaugos reglamentas), Valstybės informacinių išteklių valdymo įstatymu, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir Gyventojų reg"
+  },
+  {
+   "act": "I-281",
+   "dok_nr": "I-281",
+   "term": "Mokslo ir studijų įstatymas",
+   "hits_total": 2,
+   "ctx": "s Respublika. 1. Universitetas turi Lietuvos Respublikos Konstitucijos, Lietuvos Respublikos mokslo ir studijų įstatymo (toliau – Mokslo ir studijų įstatymas) ir šio statuto laiduojamą autonomiją, visais galimais teisėtais būdais ir priemonėmis užtikrina, saugo ir gina kultūros, mokslo, tyrinėjimų i"
+  },
+  {
+   "act": "I-281",
+   "dok_nr": "I-281",
+   "term": "Vyriausybė",
+   "hits_total": 2,
+   "ctx": "alstybei priklausančių Universiteto pastatų, kultūros paveldo objektų valdytojus keičia Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė) Universiteto tarybos (toliau – Taryba) sutikimu, o jeigu Taryba su pakeitimu nesutinka – Lietuvos Respublikos Seimas (toliau – Seimas). 4. Universiteto autono"
+  }
+ ],
+ "forward_sample": [
+  {
+   "act": "IX-1691",
+   "dok_nr": "IX-1691",
+   "term": "VSDF",
+   "before_hits": 15,
+   "ctx": "stre. 10. VSDF valdyba kiekvienais kalendoriniais metais iki sausio 31 dienos per Valstybinio socialinio draudimo fondo (toliau – VSDF) elektroninę gyventojų aptarnavimo sistemą informuoja pilnamečius asmenis, kurie tų metų sausio 1 dieną yra jaunesni kaip 40 metų ir apie kurių draustumą tų metų sau"
+  },
+  {
+   "act": "IX-569",
+   "dok_nr": "IX-569",
+   "term": "KN",
+   "before_hits": 1,
+   "ctx": "ermentuoti gėrimai ir tarpiniai produktai, kaip tai apibrėžta šiame straipsnyje. 8. Alus – Kombinuotosios nomenklatūros (toliau – KN) 2203 pozicijoje klasifikuojamas alkoholinis gėrimas, kurio faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 0,5 procento, taip pat bet koks gėrimas,"
+  },
+  {
+   "act": "VIII-1183",
+   "dok_nr": "VIII-1183",
+   "term": "PET",
+   "before_hits": 4,
+   "ctx": "očių atliekomis už tą gaminių ir (ar) pripildytų pakuočių, išskyrus kombinuotas, plastikines ir polietileno tereftalato (toliau – PET) pakuotes, kiekį, kuris proporcingas įvykdytos gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties daliai. Mokesčio mokėtojai atleidžiami nuo moke"
+  },
+  {
+   "act": "VIII-1897",
+   "dok_nr": "VIII-1897",
+   "term": "ISO",
+   "before_hits": 1,
+   "ctx": "yra nustatyti, ir (ar) tarptautinius saugios laivybos reikalavimus, ir (ar) Tarptautinės standartizacijos organizacijos (toliau – ISO) standartus; 3) turėti įdarbintų specialistų, gamintojo darbuotojų ar ne trumpesnę kaip 2 metų darbo patirtį turinčių ūkio subjekto darbuotojų, apmokytų atlikti gelbė"
+  },
+  {
+   "act": "X-1567",
+   "dok_nr": "X-1567",
+   "term": "ETBG",
+   "before_hits": 1,
+   "ctx": "Reglamentas), nurodyto šio įstatymo priede, taikymą. 2. Įstatymas taikomas Europos teritorinio bendradarbiavimo grupėms (toliau – ETBG), kurių buveinė yra Lietuvos Respublikoje, ir ETBG, kurių buveinė nėra Lietuvos Respublikoje, nariams, taip pat juridiniams asmenims, siekiantiems jais tapti, jeigu "
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "ES",
+   "before_hits": 6,
+   "ctx": "s sistema – sistema, nustatyta Sutarties dėl Europos Sąjungos veikimo 107, 108 bei 109 straipsniais ir Europos Sąjungos (toliau – ES) teisės aktais, įskaitant gaires, komunikatus ir pranešimus, priimtais pagal Sutarties dėl Europos Sąjungos veikimo 108 straipsnio 4 dalį arba 109 straipsnį. 5. Finans"
+  },
+  {
+   "act": "XIV-196",
+   "dok_nr": "XIV-196",
+   "term": "TEN-T",
+   "before_hits": 2,
+   "ctx": "uvos didžiuosiuose miestuose, taip pat šalia valstybinės reikšmės kelių, priklausančių transeuropinio transporto tinklo (toliau – TEN-T) pagrindiniam tinklui ir TEN-T visuotiniam tinklui. 3. Įrengtos viešai prieinamos įkrovimo stotelės, skirtos elektromobiliams įkrauti, turi atitikti elektromobilių "
+  }
+ ],
+ "dead_terms_top": [
+  [
+   "valstybė narė",
+   12
+  ],
+  [
+   "bazinė pensija",
+   12
+  ],
+  [
+   "Taisyklės",
+   9
+  ],
+  [
+   "Vyriausybė",
+   7
+  ],
+  [
+   "Civilinis kodeksas",
+   7
+  ],
+  [
+   "Mokslo ir studijų įstatymas",
+   7
+  ],
+  [
+   "bazinis dydis",
+   7
+  ],
+  [
+   "Bendrasis duomenų apsaugos reglamentas",
+   6
+  ],
+  [
+   "nuotolinis būdas",
+   6
+  ],
+  [
+   "Licencijavimo taisyklės",
+   6
+  ],
+  [
+   "pareiginės algos bazinis dydis",
+   5
+  ],
+  [
+   "gyventojų pajamų mokestis",
+   5
+  ],
+  [
+   "Baudžiamasis kodeksas",
+   4
+  ],
+  [
+   "kontaktinis centras",
+   4
+  ],
+  [
+   "statutiniai valstybės tarnautojai",
+   4
+  ],
+  [
+   "Finansinio tvarumo įstatymas",
+   4
+  ],
+  [
+   "darbų pirkimo sutartis",
+   3
+  ],
+  [
+   "prekių pirkimo sutartis",
+   3
+  ],
+  [
+   "pirkėjo profilis",
+   3
+  ],
+  [
+   "informacinė sistema",
+   3
+  ]
+ ],
+ "dead_by_act_top": [
+  [
+   "X-709",
+   11
+  ],
+  [
+   "VIII-1881",
+   10
+  ],
+  [
+   "VIII-1973",
+   10
+  ],
+  [
+   "XI-1375",
+   10
+  ],
+  [
+   "I-2223",
+   8
+  ],
+  [
+   "IX-1538",
+   8
+  ],
+  [
+   "IX-986",
+   8
+  ],
+  [
+   "VIII-1012",
+   8
+  ],
+  [
+   "I-1491",
+   7
+  ],
+  [
+   "VIII-1392",
+   7
+  ],
+  [
+   "XII-1869",
+   7
+  ],
+  [
+   "I-549",
+   6
+  ]
+ ]
+}
