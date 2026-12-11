@@ -17,5 +17,7 @@ fetch_log.jsonl
 corpus_results.json
 amending_results.json
 suvestine_targets.json
+temporal_results.json
+tmp_ed.docx
 pilot_results_v2.json
 resolver_v1_baseline.json
