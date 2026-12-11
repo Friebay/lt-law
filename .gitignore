@@ -15,5 +15,6 @@ corpus_docx/
 extracted_corpus/
 fetch_log.jsonl
 corpus_results.json
+amending_results.json
 pilot_results_v2.json
 resolver_v1_baseline.json

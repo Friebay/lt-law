@@ -131,10 +131,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--workers', type=int, default=4)
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--category', default='base', choices=['base', 'amending', 'all'])
     args = ap.parse_args()
     os.makedirs(OUT_DIR, exist_ok=True)
     rows = [json.loads(l) for l in open(MANIFEST, encoding='utf-8') if l.strip()]
-    rows = [r for r in rows if r['category'] == 'base']
+    if args.category != 'all':
+        rows = [r for r in rows if r['category'] == args.category]
     if args.limit: rows = rows[:args.limit]
     source_by_fname = {}
     if os.path.exists(FETCH_LOG):

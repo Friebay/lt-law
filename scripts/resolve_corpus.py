@@ -5,7 +5,7 @@ other-law refs -> TAR index (temporal, ref_date) + provision check when the
 target act is in the corpus/sample9. Amending acts excluded in base run.
 Output: corpus_results.json (BASE, gitignored) + printed summary + candidate rows.
 """
-import json, os, re, time
+import argparse, json, os, re, time
 from collections import Counter
 
 BASE = os.environ.get('LT_LAW_DATA', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -104,7 +104,49 @@ def is_flag(r):
         return ('|prov_' in r['result'] and not r['result'].endswith('prov_ok'))
     return True
 
+def is_amending_title(t):
+    low = (t or '').lower().strip()
+    if low.startswith('dėl ') and 'įgyvendinimo' in low: return False
+    return bool(low.endswith('įstatymas') and ('pakeitimo' in low or 'papildymo' in low
+                or 'pripažinimo netekusiu galios' in low))
+
+def target_phrase_from_title(t):
+    s = (t or '').strip()
+    s = re.split(r'\s+Nr\.\s*', s)[0]
+    s = re.split(r'\s+\d+(?:\s*,\s*\d+)+\s+', s)[0]
+    s = re.sub(r'\s*(pakeitimo|papildymo)\s+įstatymas\s*$', '', s, flags=re.I)
+    s = re.sub(r'\s*pripažinimo netekusiu galios\s+įstatymas\s*$', '', s, flags=re.I)
+    pats = [r'\s+\d+(?:\.\d+)?(?:-\d+)?\s+straipsni\w*$', r'\s+straipsnių\s*$', r'\s+straipsnio\s*$',
+            r'\s+straipsnis\s*$', r'\s+dalies\s*$', r'\s+punkto\s*$', r'\s+ir\s*$', r'\s+\d+\s*$', r',\s*$']
+    changed = True
+    while changed:
+        changed = False
+        for p in pats:
+            s2 = re.sub(p, '', s, flags=re.I)
+            if s2 != s: s = s2; changed = True
+    return s.strip()
+
+def amending_target_row(idx, title, articles, ref_date):
+    m = re.search(r'\bNr\.\s*([A-ZIVX\d\-]+)', title or '')
+    if m:
+        row, how = idx.lookup(m.group(1), None, None, ref_date=ref_date)
+        if row: return row, f'title_nr:{m.group(1)}'
+    phrase = target_phrase_from_title(title)
+    row, how = idx.lookup(None, None, phrase, ref_date=ref_date)
+    if row: return row, f'title:{how}:{phrase[:60]}'
+    if articles:
+        for a in articles[:8]:
+            mm = re.search(r'(?:Pakeisti|Papildyti)\s+(?:Lietuvos Respublikos\s+)?(.+?)\s+(?:įstatymo|kodekso)\b', a.get('norm_text') or '')
+            if mm:
+                ph = mm.group(1).strip() + ' įstatymas'
+                row, how = idx.lookup(None, None, ph, ref_date=ref_date)
+                if row: return row, f'docx:{how}:{ph[:60]}'
+    return None, f'unresolved phrase={phrase[:80]}'
+
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--category', default='base', choices=['base', 'amending'])
+    args = ap.parse_args()
     t0 = time.time()
     corpus = {}
     cdir = os.path.join(BASE, 'extracted_corpus')
@@ -129,13 +171,39 @@ def main():
     print('sample9 loaded:', sorted(sample9), 'by dok:', sample9_by_dok, flush=True)
     by_abbr_self = {a: a for a in ACTS9}
 
+    def apply_target(rec, keys, part, pts, trow, thow, ref_date, selfname):
+        rec['target_row'] = {'dok_nr': trow.get('atv_dok_nr'), 'pavadinimas': (trow.get('pavadinimas') or '')[:90], 'how': thow}
+        di = parse_date(trow.get('isigalioja')); dn = parse_date(trow.get('negalioja'))
+        if ref_date and di and ref_date < di: rec['result'] = 'target_not_yet_in_force'
+        elif ref_date and dn and dn <= ref_date: rec['result'] = 'BROKEN_TARGET_repealed'
+        else: rec['result'] = 'resolved_target_in_force'
+        tdok = (trow.get('atv_dok_nr') or '').strip()
+        tarts = None; tkind = None
+        if tdok in sample9_by_dok:
+            tarts = sample9[sample9_by_dok[tdok]]; tkind = 'sample9prov'
+        elif tdok in by_dok and by_dok[tdok] != selfname:
+            tarts = {x['key']: x for x in corpus[by_dok[tdok]]['articles']}; tkind = 'prov'
+        if tarts is not None:
+            bad = None
+            for k in keys:
+                r = check_provision(tarts, k, part, pts)
+                if r != 'ok': bad = (k, r); break
+            rec['result'] += f'|{tkind}_{bad[1]}:{bad[0]}' if bad else f'|{tkind}_ok'
+
     results = []; per_act = {}
-    for name in sorted(corpus):
+    todo = [n for n in sorted(corpus) if corpus[n].get('category') == args.category]
+    print(f'resolving category={args.category}: {len(todo)} acts', flush=True)
+    for name in todo:
         P = corpus[name]
         ref_date = parse_date(P.get('suvestine_from')) or parse_date(P.get('priimtas'))
         arts = {a['key']: a for a in P['articles']}
         title_low = (P.get('title') or '').lower()
-        cctx = {'self_is_code': ('kodeks' in title_low) or P.get('rusis') == 'Kodeksas', 'amending_target': None}
+        _is_amend = args.category == 'amending'
+        _trow = None; _thow = None
+        if _is_amend:
+            _trow, _thow = amending_target_row(idx, P.get('title') or '', P['articles'], ref_date)
+        cctx = {'self_is_code': ('kodeks' in title_low) or P.get('rusis') == 'Kodeksas',
+                'amending_target': ((_trow.get('atv_dok_nr') if _trow else 'UNRESOLVED') if _is_amend else None)}
         flags = 0
         for a in P['articles']:
             s = a['norm_text']
@@ -154,7 +222,11 @@ def main():
                     for k in keys:
                         r = check_provision(arts, k, part, pts)
                         if r != 'ok': bad = (k, r); break
-                    rec['result'] = f'self_{bad[1]}:{bad[0]}' if bad else 'ok_self'
+                    if bad and _is_amend and _trow and bad[1] in ('missing', 'part_missing'):
+                        rec['target'] = 'TARGET'
+                        apply_target(rec, keys, part, pts, _trow, _thow, ref_date, name)
+                    else:
+                        rec['result'] = f'self_{bad[1]}:{bad[0]}' if bad else 'ok_self'
                 elif target in sample9:
                     bad = None
                     for k in keys:
@@ -189,15 +261,22 @@ def main():
                                 r = check_provision(tarts, k, part, pts)
                                 if r != 'ok': bad = (k, r); break
                             rec['result'] += f'|{tkind}_{bad[1]}:{bad[0]}' if bad else f'|{tkind}_ok'
+                elif target == 'TARGET':
+                    if _trow is None:
+                        rec['result'] = 'amending_target_unresolved'; rec['target_how'] = _thow
+                    else:
+                        apply_target(rec, keys, part, pts, _trow, _thow, ref_date, name)
                 else:
                     rec['result'] = f'classified_{target}'
                 results.append(rec)
                 if is_flag(rec): flags += 1
         per_act[name] = {'dok_nr': P.get('dok_nr'), 'title': (P.get('title') or '')[:80],
                          'suvestine_from': P.get('suvestine_from'), 'articles': len(P['articles']),
-                         'dup_headings': P.get('dup_headings'), 'flags': flags}
+                         'dup_headings': P.get('dup_headings'), 'flags': flags,
+                         'is_amending': _is_amend,
+                         'amending_target': ({'dok_nr': _trow.get('atv_dok_nr'), 'pavadinimas': (_trow.get('pavadinimas') or '')[:90], 'how': _thow} if _trow else (_thow if _is_amend else None))}
     counts = Counter(r['result'].split(':')[0] for r in results)
-    out = os.path.join(BASE, 'corpus_results.json')
+    out = os.path.join(BASE, 'amending_results.json' if args.category == 'amending' else 'corpus_results.json')
     json.dump({'per_act': per_act, 'results': results, 'counts_prefix': dict(counts)},
               open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
     print(f'\nacts={len(per_act)} articles={sum(v["articles"] for v in per_act.values())} refs={len(results)} elapsed={time.time()-t0:.0f}s')
