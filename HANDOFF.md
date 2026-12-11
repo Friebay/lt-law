@@ -135,7 +135,12 @@ regenerable data above.
    Batch 6 DONE (2026-12-11, `docs/BATCH6_REPORT.md`): residual repealed rows all
    batch-5-adjudicated; Q2 re-triaged (805 survivors, 497 genuine_docx), 211 rows
    demoted by cluster (IX-743 G11, I-678 bankų/banko stemmer shadowing — fix
-   deferred to lemmatizer), 286 pending (parallel ABĮ acts first). Promotions: 0.
+   deferred to lemmatizer), 286 pending.
+   Batch 7 DONE (2026-12-11, `docs/BATCH7_REPORT.md`): 80 pending rows demoted
+   (treaty refs ×37, parallel-ABĮ I-528 ×16 — I-528 never exceeds 51 arts in
+   suvestine/DOCX; generic-draudimo ×8; IX-2538 multi-act ×6; fusions ×5);
+   XII-1869 closed as DOCX artefacts. 206 pending (VIII-1835 26-1/26-2 phantom
+   question first). Promotions: 0.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified
