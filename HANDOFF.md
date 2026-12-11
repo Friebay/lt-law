@@ -143,8 +143,11 @@ regenerable data above.
    Batch 7 DONE (2026-12-11, `docs/BATCH7_REPORT.md`): 80 pending rows demoted
    (treaty refs ×37, parallel-ABĮ I-528 ×16 — I-528 never exceeds 51 arts in
    suvestine/DOCX; generic-draudimo ×8; IX-2538 multi-act ×6; fusions ×5);
-   XII-1869 closed as DOCX artefacts. 206 pending (VIII-1835 26-1/26-2 phantom
-   question first). Promotions: 0.
+   XII-1869 closed as DOCX artefacts. 206 pending.
+   Batch 8 DONE (2026-12-12, `docs/BATCH8_REPORT.md`): post-fix re-triage
+   (746 survivors, 440 genuine_docx); VIII-1835 phantom resolved — arts. 26¹/26²
+   superscript headings (XI-354, 2009) missed by parser/suvestine, 12 rows demoted.
+   199 genuine pending in small clusters (long tail). Promotions: 0.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified

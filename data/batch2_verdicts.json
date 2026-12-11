@@ -56,62 +56,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1193",
-   "dok_nr": "IX-1193",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:21",
-   "keys": [
-    "21"
-   ],
-   "part": "8",
-   "target_dok": "I-1338",
-   "target_did": "TAR.D4A66ACB9F97",
-   "ref_date": "2002-11-12",
-   "ctx": "21 straipsnio 8 dalyje vietoj žodžių „Mokesčių policijos depart",
-   "edition_from": "2002-06-26T00:00:00",
-   "edition_to": "2002-12-05T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2002-11-12",
-   "same_law_created": false,
-   "adoption_edition_from": "2002-06-26T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_169789",
-   "docx_missing": [
-    "21"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1193",
-   "dok_nr": "IX-1193",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:23",
-   "keys": [
-    "23"
-   ],
-   "part": "7",
-   "target_dok": "I-1338",
-   "target_did": "TAR.D4A66ACB9F97",
-   "ref_date": "2002-11-12",
-   "ctx": "23 straipsnio 7 dalyje vietoj žodžių „Mokesčių policijos depart",
-   "edition_from": "2002-06-26T00:00:00",
-   "edition_to": "2002-12-05T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2002-11-12",
-   "same_law_created": false,
-   "adoption_edition_from": "2002-06-26T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_169789",
-   "docx_missing": [
-    "23"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-120",
    "dok_nr": "IX-120",
    "from_article": "1",
@@ -1233,6 +1177,34 @@
   },
   {
    "source_file": "amending",
+   "act": "IX-190",
+   "dok_nr": "IX-190",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:20",
+   "keys": [
+    "20"
+   ],
+   "part": "1",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "2001-02-22",
+   "ctx": "20 straipsnio 1 dalyje vietoj datos „2001 m. kovo 1 d.“ įrašyti",
+   "edition_from": "1999-06-01T00:00:00",
+   "edition_to": "2004-05-13T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2001-02-22",
+   "same_law_created": false,
+   "adoption_edition_from": "1999-06-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "KEBpPRWdoQ",
+   "docx_missing": [
+    "20"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
    "act": "IX-1948",
    "dok_nr": "IX-1948",
    "from_article": "1",
@@ -1892,6 +1864,62 @@
   },
   {
    "source_file": "amending",
+   "act": "IX-2252",
+   "dok_nr": "IX-2252",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:58",
+   "keys": [
+    "58"
+   ],
+   "part": "16",
+   "target_dok": "VIII-729",
+   "target_did": "TAR.D5496D69DF98",
+   "ref_date": "2004-06-01",
+   "ctx": "1. Pakeisti 58 straipsnio 16 dalies pirmąją pastraipą ir ją išdėstyti taip:",
+   "edition_from": "2004-06-01T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2004-06-01",
+   "same_law_created": false,
+   "adoption_edition_from": "2004-06-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": true,
+   "suvestines_id": "TAIS_235783",
+   "docx_missing": [
+    "58"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2252",
+   "dok_nr": "IX-2252",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:58",
+   "keys": [
+    "58"
+   ],
+   "part": "16",
+   "target_dok": "VIII-729",
+   "target_did": "TAR.D5496D69DF98",
+   "ref_date": "2004-06-01",
+   "ctx": " kredito unijos apmokestinamasis pelnas apmokestinamas šioje dalyje nustatyta tvarka:“. 2. Pakeisti 58 straipsnio 16 dalies 3 punktą ir jį išdėstyti taip: „3 ) ",
+   "edition_from": "2004-06-01T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2004-06-01",
+   "same_law_created": false,
+   "adoption_edition_from": "2004-06-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": true,
+   "suvestines_id": "TAIS_235783",
+   "docx_missing": [
+    "58"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
    "act": "IX-2508",
    "dok_nr": "IX-2508",
    "from_article": "1",
@@ -2311,202 +2339,6 @@
    "suvestines_id": "TAIS_170099",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:29",
-   "keys": [
-    "29"
-   ],
-   "part": "8",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "29 straipsnio 8 dalyje prieš žodžius „socialinio draudimo“ viet",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "29"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:35",
-   "keys": [
-    "35"
-   ],
-   "part": "3",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "35 straipsnio 3 dalyje prieš žodžius „valstybinio socialinio“ i",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "35"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:15",
-   "keys": [
-    "15"
-   ],
-   "part": "1",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "15 straipsnio 1 dalies 4 punkte išbraukti žodį „privalomojo“ ir",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "15"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:17",
-   "keys": [
-    "17"
-   ],
-   "part": "1",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "Pakeisti 17 straipsnio 1 dalį ir ją išdėstyti taip: „1. Bankų ir draudim",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "17"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:30",
-   "keys": [
-    "30"
-   ],
-   "part": "6",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "30 straipsnio 6 dalies 7 punkte prieš žodį „valstybinio“ išbrau",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "30"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2538",
-   "dok_nr": "IX-2538",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:31",
-   "keys": [
-    "31"
-   ],
-   "part": "2",
-   "target_dok": "VIII-1159",
-   "target_did": "TAR.769B541DD7F7",
-   "ref_date": "2017-01-01",
-   "ctx": "31 straipsnio 2 dalies 3 punkte prieš žodį „valstybinio“ išbrau",
-   "edition_from": "2013-03-01T00:00:00",
-   "edition_to": "2017-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2003-04-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TEQOUCzWpp",
-   "docx_missing": [
-    "31"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2568",
-   "dok_nr": "IX-2568",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:11",
-   "keys": [
-    "11"
-   ],
-   "part": "2",
-   "target_dok": "IX-2348",
-   "target_did": "TAR.16D1F2E852EF",
-   "ref_date": "2004-11-11",
-   "ctx": "11 straipsnio 2 dalyje vietoj žodžio „paminklosaugos“ įrašyti ž",
-   "edition_from": "2004-07-31T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-11-11",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-07-31T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "zpVIGczeys",
-   "docx_missing": [
-    "11"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -3348,6 +3180,202 @@
   },
   {
    "source_file": "amending",
+   "act": "VIII-331",
+   "dok_nr": "VIII-331",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_part_missing:17",
+   "keys": [
+    "17"
+   ],
+   "part": "3",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-06-26",
+   "ctx": "17 straipsnio 3 dalyje vietoj žodžių „apskrities valdytojas“ įr",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-06-26",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "17"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-331",
+   "dok_nr": "VIII-331",
+   "from_article": "4",
+   "result": "resolved_target_in_force|prov_missing:40",
+   "keys": [
+    "40"
+   ],
+   "part": null,
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-06-26",
+   "ctx": "40 straipsnio 1 ir 2 dalyse vietoj žodžių „apskrities valdytoju",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-06-26",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "40"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-453",
+   "dok_nr": "VIII-453",
+   "from_article": "6",
+   "result": "resolved_target_in_force|prov_missing:22",
+   "keys": [
+    "22"
+   ],
+   "part": "1",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-10-16",
+   "ctx": "22 straipsnio 1 dalies 3 punkte žodį „Valstybinio“ išbraukti, v",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-10-16",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "22"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-453",
+   "dok_nr": "VIII-453",
+   "from_article": "8",
+   "result": "resolved_target_in_force|prov_missing:26",
+   "keys": [
+    "26"
+   ],
+   "part": "1",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-10-16",
+   "ctx": "26 straipsnio 1 dalį pakeisti, straipsnį papildyti nauja 2 dali",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-10-16",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "26"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-453",
+   "dok_nr": "VIII-453",
+   "from_article": "9",
+   "result": "resolved_target_in_force|prov_missing:28",
+   "keys": [
+    "28"
+   ],
+   "part": "2",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-10-16",
+   "ctx": "28 straipsnio 2 dalies 3 punkte vietoj žodžio „originalai“ įraš",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-10-16",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "28"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-453",
+   "dok_nr": "VIII-453",
+   "from_article": "10",
+   "result": "resolved_target_in_force|prov_missing:29",
+   "keys": [
+    "29"
+   ],
+   "part": "2",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-10-16",
+   "ctx": "Iš 29 straipsnio 2 dalies 1 punkto išbraukti žodžius „Valstybinio ",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-10-16",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "29"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "VIII-453",
+   "dok_nr": "VIII-453",
+   "from_article": "12",
+   "result": "resolved_target_in_force|prov_missing:31",
+   "keys": [
+    "31"
+   ],
+   "part": "1",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "1997-10-16",
+   "ctx": "31 straipsnio 1 dalį pakeisti, 2, 3 ir 4 dalis pripažinti netek",
+   "edition_from": "1992-03-01T00:00:00",
+   "edition_to": "1999-05-31T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "1997-10-16",
+   "same_law_created": false,
+   "adoption_edition_from": "1992-03-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "operative_instruction": false,
+   "suvestines_id": "HzSbUDpxIK",
+   "docx_missing": [
+    "31"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
    "act": "VIII-54",
    "dok_nr": "VIII-54",
    "from_article": "1",
@@ -3427,34 +3455,6 @@
    "suvestines_id": "TAIS_291256",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-1038",
-   "dok_nr": "X-1038",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:64",
-   "keys": [
-    "64"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2007-01-18",
-   "ctx": "64 straipsnio 2 dalį papildyti nauju sakiniu ir šią dalį išdėst",
-   "edition_from": "2006-04-25T00:00:00",
-   "edition_to": "2009-04-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2007-01-18",
-   "same_law_created": false,
-   "adoption_edition_from": "2006-04-25T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_275364",
-   "docx_missing": [
-    "64"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -3701,34 +3701,6 @@
   },
   {
    "source_file": "amending",
-   "act": "X-1346",
-   "dok_nr": "X-1346",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:87",
-   "keys": [
-    "87"
-   ],
-   "part": "1",
-   "target_dok": "VIII-935",
-   "target_did": "TAR.640D50DB8877",
-   "ref_date": "2007-12-04",
-   "ctx": " 1) valstybės pagalba taikant bet kurią priemonę, atitinkančią Europos Bendrijos steigimo sutarties 87 straipsnio 1 dalyje nustatytus kriterijus; 2) nereikšming",
-   "edition_from": "2004-08-03T00:00:00",
-   "edition_to": "2007-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2007-12-04",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-08-03T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "qFlrCReihM",
-   "docx_missing": [
-    "87"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "X-1363",
    "dok_nr": "X-1363",
    "from_article": "1",
@@ -3969,415 +3941,6 @@
   },
   {
    "source_file": "amending",
-   "act": "X-211",
-   "dok_nr": "X-211",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_part_missing:21",
-   "keys": [
-    "21"
-   ],
-   "part": "5",
-   "target_dok": "I-1336",
-   "target_did": "TAR.0F9036415DBD",
-   "ref_date": "2005-05-19",
-   "ctx": "odinės kompensacijos mokėjimas nutraukiamas nuo netekto darbingumo pasikeitimo dienos.“ 3. Pakeisti 21 straipsnio 5 dalį ir ją išdėstyti taip: „5. Nukentėjusiaj",
-   "edition_from": "2005-05-19T00:00:00",
-   "edition_to": "2005-11-16T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-05-19",
-   "same_law_created": false,
-   "adoption_edition_from": "2005-05-19T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_257353",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-211",
-   "dok_nr": "X-211",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_part_missing:18-1",
-   "keys": [
-    "18-1"
-   ],
-   "part": "1",
-   "target_dok": "I-1336",
-   "target_did": "TAR.0F9036415DBD",
-   "ref_date": "2005-05-19",
-   "ctx": "lyginimą, jeigu NDNT iš naujo nustato, kad jo netekto darbingumo procentai padidėjo.“ 9 straipsnis. 18-1 straipsnio 1 dalies 3 punkto pakeitimas 18-1 straipsnio",
-   "edition_from": "2005-05-19T00:00:00",
-   "edition_to": "2005-11-16T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-05-19",
-   "same_law_created": false,
-   "adoption_edition_from": "2005-05-19T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_257353",
-   "docx_missing": [
-    "18-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-211",
-   "dok_nr": "X-211",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_part_missing:18-1",
-   "keys": [
-    "18-1"
-   ],
-   "part": "1",
-   "target_dok": "I-1336",
-   "target_did": "TAR.0F9036415DBD",
-   "ref_date": "2005-05-19",
-   "ctx": " netekto darbingumo procentai padidėjo.“ 9 straipsnis. 18-1 straipsnio 1 dalies 3 punkto pakeitimas 18-1 straipsnio 1 dalies 3 punkte vietoj santrumpos „VMSEK“ ",
-   "edition_from": "2005-05-19T00:00:00",
-   "edition_to": "2005-11-16T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-05-19",
-   "same_law_created": false,
-   "adoption_edition_from": "2005-05-19T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_257353",
-   "docx_missing": [
-    "18-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "1. Pakeisti 2 straipsnio 5 dalį ir ją išdėstyti taip: „5. Komercinis banka",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "7",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "lių rinkos dalyvių ir jų skolinimu ir prisiima su tuo susijusią riziką bei atsakomybę.“ 2. Pakeisti 2 straipsnio 7 dalį ir ją išdėstyti taip: „7. Specializuotas",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "8",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "sę teikti tik šio straipsnio 6 dalies 3 punkte nustatytą licencinę finansinę paslaugą.“ 3. Pakeisti 2 straipsnio 8 dalį ir ją išdėstyti taip: „8. Užsienio banka",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:14",
-   "keys": [
-    "14"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "14 straipsnio 5 dalyje vietoj žodžių „Kartu bankas turi pateikt",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_part_missing:20",
-   "keys": [
-    "20"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "ės priežiūros institucijos gavo šio straipsnio 2 dalies 1 punkte nurodytą informaciją.“ 3. Pakeisti 20 straipsnio 5 dalį ir ją išdėstyti taip: „5. Europos Sąjun",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "7",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "8",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "taikomi reikalavimai saugoti informaciją yra ne mažesni, negu numatyta šiame Įstatyme.“ 4. Pakeisti 65 straipsnio 8 dalį ir ją išdėstyti taip: „8. Priežiūros ti",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "65"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:69",
-   "keys": [
-    "69"
-   ],
-   "part": "6",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "1. Pakeisti 69 straipsnio 6 dalį ir ją išdėstyti taip: „6. Šiame straipsnyj",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "69"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:69",
-   "keys": [
-    "69"
-   ],
-   "part": "7",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "ieka pati Lietuvos priežiūros institucija ar šio straipsnio 9 dalyje nurodyti asmenys.“ 2. Pakeisti 69 straipsnio 7 dalį ir ją išdėstyti taip: „7. Užsienio vals",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "69"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "9",
-   "result": "resolved_target_in_force|prov_missing:72",
-   "keys": [
-    "72"
-   ],
-   "part": "1",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "72 straipsnio 1 dalies 1 punkte išbraukti žodžius „veiklos trūk",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "72"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "11",
-   "result": "resolved_target_in_force|prov_missing:91",
-   "keys": [
-    "91"
-   ],
-   "part": "3",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "91 straipsnio 3 dalyje vietoj žodžių „žurnale Official Journal ",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "91"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-273",
-   "dok_nr": "X-273",
-   "from_article": "12",
-   "result": "resolved_target_in_force|prov_missing:92",
-   "keys": [
-    "92"
-   ],
-   "part": "3",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2005-06-23",
-   "ctx": "92 straipsnio 3 dalyje vietoj žodžių „žurnale Official Journal ",
-   "edition_from": "2004-05-01T00:00:00",
-   "edition_to": "2006-04-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2005-06-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "92"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "base",
-   "act": "IX-2387",
-   "dok_nr": "IX-2387",
-   "from_article": "12-1",
-   "result": "resolved_otherlaw_in_force|prov_missing:56-2",
-   "keys": [
-    "56-2"
-   ],
-   "part": "7",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2026-06-30",
-   "ctx": "ietuvos Respublikos priežiūros institucija, atsakinga už Bankų įstatymo 25 straipsnio 4 dalyje arba 56-2 straipsnio 7 dalyje nurodytus vertinimus, koordinuoja v",
-   "edition_from": "2026-06-30T00:00:00",
-   "edition_to": "2026-07-01T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2004-07-15",
-   "same_law_created": false,
-   "adoption_edition_from": "2004-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_232195",
-   "docx_missing": [
-    "56-2"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "X-287",
    "dok_nr": "X-287",
    "from_article": "59-6",
@@ -4491,25 +4054,25 @@
    "source_file": "amending",
    "act": "X-475",
    "dok_nr": "X-475",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_part_missing:5",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:2",
    "keys": [
-    "5"
+    "2"
    ],
-   "part": "5",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
+   "part": "4",
+   "target_dok": "VIII-1509",
+   "target_did": "TAR.4325B0C38B2F",
    "ref_date": "2005-12-23",
-   "ctx": "Pakeisti 5 straipsnio 5 dalį ir ją išdėstyti taip: „5. Asmenys, nurodyt",
-   "edition_from": "2005-11-03T00:00:00",
-   "edition_to": "2006-07-17T00:00:00",
+   "ctx": "2 straipsnio 4 dalyje po žodžių „motinystės (tėvystės)“ įrašyt",
+   "edition_from": "2005-12-23T00:00:00",
+   "edition_to": "2006-06-07T00:00:00",
    "temporal_class": "genuine_part_absent_at_date",
    "adopt_date": "2005-12-23",
    "same_law_created": false,
-   "adoption_edition_from": "2005-11-03T00:00:00",
+   "adoption_edition_from": "2005-12-23T00:00:00",
    "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_264828",
+   "operative_instruction": false,
+   "suvestines_id": "TAIS_268605",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
   },
@@ -4517,363 +4080,27 @@
    "source_file": "amending",
    "act": "X-475",
    "dok_nr": "X-475",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_part_missing:5",
+   "from_article": "3",
+   "result": "resolved_target_in_force|prov_part_missing:4",
    "keys": [
-    "5"
+    "4"
    ],
-   "part": "4",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
+   "part": "5",
+   "target_dok": "VIII-1509",
+   "target_did": "TAR.4325B0C38B2F",
    "ref_date": "2005-12-23",
-   "ctx": " punkte, 4 dalies 2-4 punktuose ir 5 dalies 1 punkte nurodytų asmenų socialinio draudimo įmokas bei 5 straipsnio 4 dalyje nurodytų asmenų, kurie sumokėjo jiems ",
-   "edition_from": "2005-11-03T00:00:00",
-   "edition_to": "2006-07-17T00:00:00",
+   "ctx": "Pakeisti 4 straipsnio 5 dalį ir ją išdėstyti taip: „5. Tik nelaimingų a",
+   "edition_from": "2005-12-23T00:00:00",
+   "edition_to": "2006-06-07T00:00:00",
    "temporal_class": "genuine_part_absent_at_date",
    "adopt_date": "2005-12-23",
    "same_law_created": false,
-   "adoption_edition_from": "2005-11-03T00:00:00",
+   "adoption_edition_from": "2005-12-23T00:00:00",
    "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_264828",
+   "operative_instruction": true,
+   "suvestines_id": "TAIS_268605",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:10",
-   "keys": [
-    "10"
-   ],
-   "part": "2",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 10 straipsnio 2 dalies 7 punktą ir jį išdėstyti taip: „7) teiki",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "10"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:16",
-   "keys": [
-    "16"
-   ],
-   "part": "4",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 16 straipsnio 4 dalį ir ją išdėstyti taip: „4. Reguliariųjų paj",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "16"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "10",
-   "result": "resolved_target_in_force|prov_missing:36",
-   "keys": [
-    "36"
-   ],
-   "part": "8",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 36 straipsnio 8 dalį ir ją išdėstyti taip „8. Profesinės karo t",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "36"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "13",
-   "result": "resolved_target_in_force|prov_missing:50",
-   "keys": [
-    "50"
-   ],
-   "part": "3",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "1. Pakeisti 50 straipsnio 3 dalį ir ją išdėstyti taip: „3. Jeigu kario tarn",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "50"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "15",
-   "result": "resolved_target_in_force|prov_missing:52",
-   "keys": [
-    "52"
-   ],
-   "part": "2",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "52 straipsnio 2 dalies 2 punkte po žodžio „seržantai“ įrašyti ž",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "52"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "16",
-   "result": "resolved_target_in_force|prov_missing:53",
-   "keys": [
-    "53"
-   ],
-   "part": "1",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 53 straipsnio 1 dalį ir ją išdėstyti taip: „1. Pirmasis eilinio",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "53"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "17",
-   "result": "resolved_target_in_force|prov_missing:56",
-   "keys": [
-    "56"
-   ],
-   "part": "3",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 56 straipsnio 3 dalį ir ją išdėstyti taip: „3. Krašto apsaugos ",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "56"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "19",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "1",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "1. Pakeisti 65 straipsnio 1 dalį ir ją išdėstyti taip: „1. Pradinės privalo",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "65"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "19",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "3",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "aslaugos finansuojamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto lėšų.“ 2. Pakeisti 65 straipsnio 3 dalį ir ją išdėstyti taip: „3. Krašto apsaug",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "65"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "19",
-   "result": "resolved_target_in_force|prov_missing:65",
-   "keys": [
-    "65"
-   ],
-   "part": "5",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "omis paslaugomis bei patarnavimais. Už juos atsiskaitoma Vyriausybės nustatyta tvarka.“ 3. Pakeisti 65 straipsnio 5 dalį ir ją išdėstyti taip: „5. Karo prievoli",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "65"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "20",
-   "result": "resolved_target_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "3",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "1. Pakeisti 67 straipsnio 3 dalį ir ją išdėstyti taip: „3. Kario sveikatos ",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "X-662",
-   "dok_nr": "X-662",
-   "from_article": "22",
-   "result": "resolved_target_in_force|prov_missing:77-1",
-   "keys": [
-    "77-1"
-   ],
-   "part": "2",
-   "target_dok": "IX-118",
-   "target_did": "TAR.89A9AE51EA71",
-   "ref_date": "2006-06-08",
-   "ctx": "Pakeisti 77-1 straipsnio 2 dalį ir ją išdėstyti taip: „2. Antrajame operat",
-   "edition_from": "2001-01-01T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2006-06-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2001-01-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "CNxJwnwVvD",
-   "docx_missing": [
-    "77-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -5062,32 +4289,6 @@
    "triage": "survivor_part_absent_at_adoption",
    "operative_instruction": false,
    "suvestines_id": "TAIS_289842",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1072",
-   "dok_nr": "XI-1072",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_part_missing:7",
-   "keys": [
-    "7"
-   ],
-   "part": "4",
-   "target_dok": "VIII-1370",
-   "target_did": "TAR.C6C5599DD9A1",
-   "ref_date": "2010-10-26",
-   "ctx": "Pakeisti 7 straipsnio 4 dalį ir ją išdėstyti taip: „4. Asmenims, kurie ",
-   "edition_from": "2009-12-28T00:00:00",
-   "edition_to": "2011-05-02T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2010-10-26",
-   "same_law_created": false,
-   "adoption_edition_from": "2009-12-28T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "FfVyZNYpFL",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
   },
@@ -5714,229 +4915,6 @@
    "suvestines_id": "TAIS_387386",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1337",
-   "dok_nr": "XI-1337",
-   "from_article": "16",
-   "result": "resolved_target_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-04-21",
-   "ctx": "udito įmonė, jei ji ar auditorius neatitinka (nevykdo) įstatymų nustatytų reikalavimų.“ 2. Pakeisti 67 straipsnio 2 dalies 3 punktą ir jį išdėstyti taip: „3) pe",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-04-21",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1667",
-   "dok_nr": "XI-1667",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_part_missing:5",
-   "keys": [
-    "5"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-11-17",
-   "ctx": "Pakeisti 5 straipsnio 5 dalį ir ją išdėstyti taip: „5. Pakeisti 11 stra",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2011-11-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1668",
-   "dok_nr": "XI-1668",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_missing:59",
-   "keys": [
-    "59"
-   ],
-   "part": "8",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-11-17",
-   "ctx": "59 straipsnio 8 dalies pirmajame sakinyje išbraukti žodžius „Li",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-11-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "59"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1668",
-   "dok_nr": "XI-1668",
-   "from_article": "5",
-   "result": "resolved_target_in_force|prov_missing:72",
-   "keys": [
-    "72"
-   ],
-   "part": "1",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-11-17",
-   "ctx": "Pakeisti 72 straipsnio 1 dalies 8 punktą ir jį išdėstyti taip: „8) atšau",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-11-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "72"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1712",
-   "dok_nr": "XI-1712",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:76-1",
-   "keys": [
-    "76-1"
-   ],
-   "part": null,
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-11-17",
-   "ctx": "pervesdama lėšas laikinajam bankui ar kitam bankui, kuris pagal Lietuvos Respublikos bankų įstatymo 76-1 straipsnio nuostatas perima banko turtą, teises ir įsip",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-11-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.5,
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "76-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1869",
-   "dok_nr": "XI-1869",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_missing:85",
-   "keys": [
-    "85"
-   ],
-   "part": "4",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-12-22",
-   "ctx": "Pakeisti 85 straipsnio 4 dalį ir ją išdėstyti taip: „4. Šio straipsnio 3",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-12-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "85"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1883",
-   "dok_nr": "XI-1883",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:64",
-   "keys": [
-    "64"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-12-22",
-   "ctx": "1. Pakeisti 64 straipsnio 2 dalį ir ją išdėstyti taip: „2. Priežiūros insti",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-12-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "64"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1883",
-   "dok_nr": "XI-1883",
-   "from_article": "6",
-   "result": "resolved_target_in_force|prov_missing:70-1",
-   "keys": [
-    "70-1"
-   ],
-   "part": "3",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2011-12-22",
-   "ctx": "Pakeisti 70-1 straipsnio 3 dalį ir ją išdėstyti taip: „3. Lietuvos Respubl",
-   "edition_from": "2011-04-16T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2011-12-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-04-16T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_397153",
-   "docx_missing": [
-    "70-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -7224,53 +6202,27 @@
   },
   {
    "source_file": "amending",
-   "act": "XI-1671",
-   "dok_nr": "XI-1671",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_part_missing:19",
+   "act": "XI-1667",
+   "dok_nr": "XI-1667",
+   "from_article": "4",
+   "result": "resolved_target_in_force|prov_part_missing:5",
    "keys": [
-    "19"
+    "5"
    ],
-   "part": "14",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
+   "part": "5",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
    "ref_date": "2011-11-17",
-   "ctx": "pat gali taikyti poveikio priemones, numatytas Lietuvos Respublikos draudimo įstatyme.“ 2. Pakeisti 19 straipsnio 14 dalį ir ją išdėstyti taip: „14. Ginčai tarp",
-   "edition_from": "2010-11-23T00:00:00",
+   "ctx": "Pakeisti 5 straipsnio 5 dalį ir ją išdėstyti taip: „5. Pakeisti 11 stra",
+   "edition_from": "2011-04-16T00:00:00",
    "edition_to": "2011-12-31T00:00:00",
    "temporal_class": "genuine_part_absent_at_date",
    "adopt_date": "2011-11-17",
    "same_law_created": false,
-   "adoption_edition_from": "2010-11-23T00:00:00",
+   "adoption_edition_from": "2011-04-16T00:00:00",
    "triage": "survivor_part_absent_at_adoption",
    "operative_instruction": true,
-   "suvestines_id": "TAIS_386840",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-1671",
-   "dok_nr": "XI-1671",
-   "from_article": "3",
-   "result": "resolved_target_in_force|prov_part_missing:29",
-   "keys": [
-    "29"
-   ],
-   "part": "9",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
-   "ref_date": "2011-11-17",
-   "ctx": "ilinės atsakomybės privalomąjį draudimą, pritaikytą draudikui kaip poveikio priemonę;“. 2. Pakeisti 29 straipsnio 9 dalį ir ją išdėstyti taip: „9. Teisė dalyvau",
-   "edition_from": "2010-11-23T00:00:00",
-   "edition_to": "2011-12-31T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2011-11-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2010-11-23T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_386840",
+   "suvestines_id": "TAIS_397153",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
   },
@@ -7378,6 +6330,35 @@
    "suvestines_id": "TAIS_384449",
    "docx_missing": [],
    "doc_verdict": "unnumbered_convention_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "XI-1712",
+   "dok_nr": "XI-1712",
+   "from_article": "1",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:76-1",
+   "keys": [
+    "76-1"
+   ],
+   "part": null,
+   "target_dok": "IX-2085",
+   "target_did": "TAR.B6B636C7384A",
+   "ref_date": "2011-11-17",
+   "ctx": "pervesdama lėšas laikinajam bankui ar kitam bankui, kuris pagal Lietuvos Respublikos bankų įstatymo 76-1 straipsnio nuostatas perima banko turtą, teises ir įsip",
+   "edition_from": "2011-10-01T00:00:00",
+   "edition_to": "2011-11-17T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2011-11-17",
+   "same_law_created": false,
+   "adoption_edition_from": "2011-10-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "name_overlap": 0.5,
+   "operative_instruction": false,
+   "suvestines_id": "TAIS_407646",
+   "docx_missing": [
+    "76-1"
+   ],
+   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -7615,32 +6596,6 @@
    "triage": "survivor_absent_at_adoption",
    "operative_instruction": false,
    "suvestines_id": "TAIS_331098",
-   "docx_missing": [],
-   "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-2027",
-   "dok_nr": "XI-2027",
-   "from_article": "4",
-   "result": "resolved_target_in_force|prov_missing:12-1",
-   "keys": [
-    "12-1"
-   ],
-   "part": "3",
-   "target_dok": "XI-329",
-   "target_did": "TAR.B77E00EAEBEB",
-   "ref_date": "2012-05-22",
-   "ctx": "12-1 straipsnio 3 dalies 1 punkte vietoj žodžių „aplinkos ministr",
-   "edition_from": "2010-12-11T00:00:00",
-   "edition_to": "2012-06-04T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2012-05-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2010-12-11T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": false,
-   "suvestines_id": "qNCJWjPJHf",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
   },
@@ -8137,32 +7092,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XI-2388",
-   "dok_nr": "XI-2388",
-   "from_article": "8",
-   "result": "resolved_target_in_force|prov_part_missing:13",
-   "keys": [
-    "13"
-   ],
-   "part": "7",
-   "target_dok": "XI-549",
-   "target_did": "TAR.4A05AB3730DD",
-   "ref_date": "2012-11-08",
-   "ctx": " ministerijos įgaliotos Valstybinio socialinio draudimo fondo administravimo įstaigos.“ 2. Pakeisti 13 straipsnio 7 dalį ir ją išdėstyti taip: „7. Kompensacinė ",
-   "edition_from": "2011-05-03T00:00:00",
-   "edition_to": "2013-12-31T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2012-11-08",
-   "same_law_created": false,
-   "adoption_edition_from": "2011-05-03T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "DrOdZCYZtu",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XI-283",
    "dok_nr": "XI-283",
    "from_article": "6",
@@ -8266,6 +7195,66 @@
    "suvestines_id": "xGMCVHlPrk",
    "docx_missing": [
     "12"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "XI-373",
+   "dok_nr": "XI-373",
+   "from_article": "6",
+   "result": "resolved_otherlaw_in_force|prov_missing:4",
+   "keys": [
+    "4"
+   ],
+   "part": null,
+   "target_dok": "X-1079",
+   "target_did": "TAR.BCBD6620DC4B",
+   "ref_date": "2009-07-21",
+   "ctx": "mui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 4 straipsnio reikalavimas dėl sprendžiamosios galios akcinėj",
+   "edition_from": "2007-04-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2009-07-21",
+   "same_law_created": false,
+   "adoption_edition_from": "2007-04-26T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "name_overlap": 0.57,
+   "operative_instruction": false,
+   "suvestines_id": "RURGwNDeya",
+   "docx_missing": [
+    "4"
+   ],
+   "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "XI-375",
+   "dok_nr": "XI-375",
+   "from_article": "3",
+   "result": "resolved_otherlaw_in_force|prov_missing:7",
+   "keys": [
+    "7",
+    "8"
+   ],
+   "part": null,
+   "target_dok": "X-1079",
+   "target_did": "TAR.BCBD6620DC4B",
+   "ref_date": "2009-07-21",
+   "ctx": "mui turinčių įmonių ir įrenginių bei kitų nacionaliniam saugumui užtikrinti svarbių įmonių įstatymo 7 ir 8 straipsniai įsigalioja 2009 m. spalio 1 d. Skelbiu šį",
+   "edition_from": "2007-04-26T00:00:00",
+   "edition_to": "",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2009-07-21",
+   "same_law_created": false,
+   "adoption_edition_from": "2007-04-26T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "name_overlap": 0.57,
+   "operative_instruction": false,
+   "suvestines_id": "RURGwNDeya",
+   "docx_missing": [
+    "7",
+    "8"
    ],
    "doc_verdict": "genuine_absent_docx"
   },
@@ -8511,90 +7500,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XI-551",
-   "dok_nr": "XI-551",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "6",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2009-12-10",
-   "ctx": "1. Pakeisti 2 straipsnio 6 dalies 2 punktą ir jį išdėstyti taip: „2) Mokėj",
-   "edition_from": "2009-04-04T00:00:00",
-   "edition_to": "2009-12-11T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2009-12-10",
-   "same_law_created": false,
-   "adoption_edition_from": "2009-04-04T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_340488",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "base",
-   "act": "XI-393",
-   "dok_nr": "XI-393",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "4",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2025-07-01",
-   "ctx": "priemonių savininkai. 2. Ankstyvosios intervencijos priemonės – Lietuvos Respublikos bankų įstatymo 67 straipsnio 4 dalyje, Lietuvos Respublikos centrinių kredi",
-   "edition_from": "2025-07-01T00:00:00",
-   "edition_to": "2026-04-28T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2009-07-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2009-04-04T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_340488",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "base",
-   "act": "XI-393",
-   "dok_nr": "XI-393",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2025-07-01",
-   "ctx": "vertės šaltiniai. 14-1. Papildomo kapitalo reikalavimas – pagal Lietuvos Respublikos bankų įstatymo 67 straipsnio 2 dalies 2 punktą arba pagal Lietuvos Respubli",
-   "edition_from": "2025-07-01T00:00:00",
-   "edition_to": "2026-04-28T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2009-07-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2009-04-04T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_340488",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XI-564",
    "dok_nr": "XI-564",
    "from_article": "11",
@@ -8672,32 +7577,6 @@
    "suvestines_id": "TAIS_340569",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XI-640",
-   "dok_nr": "XI-640",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:3",
-   "keys": [
-    "3"
-   ],
-   "part": "9",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
-   "ref_date": "2009-12-22",
-   "ctx": "Pakeisti 3 straipsnio 9 dalį ir ją išdėstyti taip: „9. Kompensavimo koe",
-   "edition_from": "2009-04-04T00:00:00",
-   "edition_to": "2009-12-27T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2009-12-22",
-   "same_law_created": false,
-   "adoption_edition_from": "2009-04-04T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_340569",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
   },
   {
    "source_file": "amending",
@@ -8963,35 +7842,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XII-1048",
-   "dok_nr": "XII-1048",
-   "from_article": "5",
-   "result": "resolved_otherlaw_in_force|prov_missing:76-1",
-   "keys": [
-    "76-1"
-   ],
-   "part": null,
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2014-07-17",
-   "ctx": "pervesdama lėšas laikinajam bankui ar kitam bankui, kuris pagal Lietuvos Respublikos bankų įstatymo 76-1 straipsnio nuostatas perima banko turtą, teises, sandor",
-   "edition_from": "2014-04-30T00:00:00",
-   "edition_to": "2014-08-01T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2014-07-17",
-   "same_law_created": false,
-   "adoption_edition_from": "2014-04-30T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.5,
-   "operative_instruction": false,
-   "suvestines_id": "TAIS_470212",
-   "docx_missing": [
-    "76-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XII-1047",
    "dok_nr": "XII-1047",
    "from_article": "44",
@@ -9074,6 +7924,33 @@
     "65-1"
    ],
    "doc_verdict": "genuine_absent_docx"
+  },
+  {
+   "source_file": "amending",
+   "act": "XII-1048",
+   "dok_nr": "XII-1048",
+   "from_article": "5",
+   "result": "resolved_otherlaw_in_force|prov_repealed_placeholder:76-1",
+   "keys": [
+    "76-1"
+   ],
+   "part": null,
+   "target_dok": "IX-2085",
+   "target_did": "TAR.B6B636C7384A",
+   "ref_date": "2014-07-17",
+   "ctx": "pervesdama lėšas laikinajam bankui ar kitam bankui, kuris pagal Lietuvos Respublikos bankų įstatymo 76-1 straipsnio nuostatas perima banko turtą, teises, sandor",
+   "edition_from": "2012-01-01T00:00:00",
+   "edition_to": "2014-08-01T00:00:00",
+   "temporal_class": "genuine_absent_at_date",
+   "adopt_date": "2014-07-17",
+   "same_law_created": false,
+   "adoption_edition_from": "2012-01-01T00:00:00",
+   "triage": "survivor_absent_at_adoption",
+   "name_overlap": 0.5,
+   "operative_instruction": false,
+   "suvestines_id": "TAIS_416815",
+   "docx_missing": [],
+   "doc_verdict": "extraction_artefact_docx"
   },
   {
    "source_file": "amending",
@@ -9922,35 +8799,6 @@
    "suvestines_id": "VLmUbilkDQ",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XII-2053",
-   "dok_nr": "XII-2053",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "3",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2015-11-19",
-   "ctx": "priemonių savininkai. 2. Ankstyvosios intervencijos priemonės – Lietuvos Respublikos bankų įstatymo 67 straipsnio 3 dalyje, Lietuvos Respublikos centrinės kredi",
-   "edition_from": "2015-05-21T00:00:00",
-   "edition_to": "2015-12-02T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2015-11-19",
-   "same_law_created": false,
-   "adoption_edition_from": "2015-05-21T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "EUUhTcYLWG",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -11095,34 +9943,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XII-415",
-   "dok_nr": "XII-415",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:19",
-   "keys": [
-    "19"
-   ],
-   "part": "3",
-   "target_dok": "VIII-49",
-   "target_did": "TAR.A0BAB27D768C",
-   "ref_date": "2013-06-27",
-   "ctx": "Pakeisti 19 straipsnio 3 dalį ir ją išdėstyti taip: „3. Teisės akto įreg",
-   "edition_from": "2013-01-30T00:00:00",
-   "edition_to": "2014-10-28T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2013-06-27",
-   "same_law_created": false,
-   "adoption_edition_from": "2013-01-30T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_442449",
-   "docx_missing": [
-    "19"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XII-50",
    "dok_nr": "XII-50",
    "from_article": "2",
@@ -11251,58 +10071,6 @@
    "suvestines_id": "TAIS_456637",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XII-741",
-   "dok_nr": "XII-741",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:3",
-   "keys": [
-    "3"
-   ],
-   "part": "11",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
-   "ref_date": "2013-12-23",
-   "ctx": "1. Pakeisti 3 straipsnio 11 dalį ir ją išdėstyti taip: „11. Nelaimingas at",
-   "edition_from": "2013-07-13T00:00:00",
-   "edition_to": "2013-12-31T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2013-12-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2013-07-13T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_453556",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XII-741",
-   "dok_nr": "XII-741",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:3",
-   "keys": [
-    "3"
-   ],
-   "part": "12",
-   "target_dok": "IX-1737",
-   "target_did": "TAR.8447F63760E9",
-   "ref_date": "2013-12-23",
-   "ctx": "buotojas miršta, nustatyta tvarka ištirtas ir pripažintas nelaimingu atsitikimu darbe.“ 2. Pakeisti 3 straipsnio 12 dalį ir ją išdėstyti taip: „12. Nelaimingas ",
-   "edition_from": "2013-07-13T00:00:00",
-   "edition_to": "2013-12-31T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2013-12-23",
-   "same_law_created": false,
-   "adoption_edition_from": "2013-07-13T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "operative_instruction": true,
-   "suvestines_id": "TAIS_453556",
-   "docx_missing": [],
-   "doc_verdict": "genuine_part_absent_docx"
   },
   {
    "source_file": "amending",
@@ -11749,93 +10517,6 @@
    "suvestines_id": "QbrXkHNaXT",
    "docx_missing": [],
    "doc_verdict": "genuine_part_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-1231",
-   "dok_nr": "XIII-1231",
-   "from_article": "9",
-   "result": "resolved_otherlaw_in_force|prov_missing:59",
-   "keys": [
-    "59"
-   ],
-   "part": "8",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2018-06-05",
-   "ctx": "funkcijoms atlikti; 15) kritinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 8 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvos",
-   "edition_from": "2018-06-01T00:00:00",
-   "edition_to": "2018-06-14T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2018-06-05",
-   "same_law_created": false,
-   "adoption_edition_from": "2018-06-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "IWxSDLMMmL",
-   "docx_missing": [
-    "59"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-1231",
-   "dok_nr": "XIII-1231",
-   "from_article": "9",
-   "result": "resolved_otherlaw_in_force|prov_missing:70-1",
-   "keys": [
-    "70-1"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2018-06-05",
-   "ctx": "itinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 8 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvos Respublikos finansų minis",
-   "edition_from": "2018-06-01T00:00:00",
-   "edition_to": "2018-06-14T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2018-06-05",
-   "same_law_created": false,
-   "adoption_edition_from": "2018-06-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "IWxSDLMMmL",
-   "docx_missing": [
-    "70-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-1249",
-   "dok_nr": "XIII-1249",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "4",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2018-06-05",
-   "ctx": "r ją išdėstyti taip: „2. Ankstyvosios intervencijos priemonės – Lietuvos Respublikos bankų įstatymo 67 straipsnio 4 dalyje, Lietuvos Respublikos centrinių kredi",
-   "edition_from": "2018-06-01T00:00:00",
-   "edition_to": "2018-06-14T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2018-06-05",
-   "same_law_created": false,
-   "adoption_edition_from": "2018-06-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.5,
-   "operative_instruction": false,
-   "suvestines_id": "IWxSDLMMmL",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -12462,64 +11143,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XIII-1854",
-   "dok_nr": "XIII-1854",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:59",
-   "keys": [
-    "59"
-   ],
-   "part": "8",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2018-12-20",
-   "ctx": "jį išdėstyti taip: „15) kritinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 8 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvos",
-   "edition_from": "2018-08-01T00:00:00",
-   "edition_to": "2019-01-12T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2018-12-20",
-   "same_law_created": false,
-   "adoption_edition_from": "2018-08-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "QPHVknXGyQ",
-   "docx_missing": [
-    "59"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-1854",
-   "dok_nr": "XIII-1854",
-   "from_article": "2",
-   "result": "resolved_otherlaw_in_force|prov_missing:70-1",
-   "keys": [
-    "70-1"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2018-12-20",
-   "ctx": "itinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 8 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvos Respublikos finansų minis",
-   "edition_from": "2018-08-01T00:00:00",
-   "edition_to": "2019-01-12T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2018-12-20",
-   "same_law_created": false,
-   "adoption_edition_from": "2018-08-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "QPHVknXGyQ",
-   "docx_missing": [
-    "70-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XIII-1858",
    "dok_nr": "XIII-1858",
    "from_article": "37",
@@ -12642,64 +11265,6 @@
    "suvestines_id": "dNzZVUZIMP",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-2021",
-   "dok_nr": "XIII-2021",
-   "from_article": "3",
-   "result": "resolved_otherlaw_in_force|prov_missing:87",
-   "keys": [
-    "87"
-   ],
-   "part": "6",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2019-03-26",
-   "ctx": "o straipsnio 2 dalyje. 2. Kreditorių reikalavimai, atsiradę dėl Lietuvos Respublikos bankų įstatymo 87 straipsnio 6 dalyje nurodytų ir toje dalyje nustatytus re",
-   "edition_from": "2019-02-01T00:00:00",
-   "edition_to": "2019-07-20T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2019-03-26",
-   "same_law_created": false,
-   "adoption_edition_from": "2019-02-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "YGtAvODpQW",
-   "docx_missing": [
-    "87"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIII-2024",
-   "dok_nr": "XIII-2024",
-   "from_article": "3",
-   "result": "resolved_otherlaw_in_force|prov_missing:87",
-   "keys": [
-    "87"
-   ],
-   "part": "6",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2019-03-26",
-   "ctx": "o straipsnio 2 dalyje. 2. Kreditorių reikalavimai, atsiradę dėl Lietuvos Respublikos bankų įstatymo 87 straipsnio 6 dalyje nurodytų ir toje dalyje nustatytus re",
-   "edition_from": "2019-02-01T00:00:00",
-   "edition_to": "2019-07-20T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2019-03-26",
-   "same_law_created": false,
-   "adoption_edition_from": "2019-02-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "YGtAvODpQW",
-   "docx_missing": [
-    "87"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -17003,35 +15568,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XIV-1695",
-   "dok_nr": "XIV-1695",
-   "from_article": "8",
-   "result": "resolved_otherlaw_in_force|prov_missing:87",
-   "keys": [
-    "87"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2022-12-20",
-   "ctx": "ja 2023 m. sausio 1 d. 3. Šio įstatymo 7 straipsnyje išdėstytos Lietuvos Respublikos bankų įstatymo 87 straipsnio 2 dalies nuostatos taikomos bankų pertvarkymo ",
-   "edition_from": "2022-12-01T00:00:00",
-   "edition_to": "2023-11-09T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2022-12-20",
-   "same_law_created": false,
-   "adoption_edition_from": "2022-12-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.6,
-   "operative_instruction": false,
-   "suvestines_id": "WDISVhInPX",
-   "docx_missing": [
-    "87"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XIV-1714",
    "dok_nr": "XIV-1714",
    "from_article": "4",
@@ -18614,35 +17150,6 @@
   },
   {
    "source_file": "amending",
-   "act": "XIV-2893",
-   "dok_nr": "XIV-2893",
-   "from_article": "1",
-   "result": "resolved_otherlaw_in_force|prov_missing:67",
-   "keys": [
-    "67"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2024-07-11",
-   "ctx": " išdėstyti taip: „14-1. Papildomo kapitalo reikalavimas – pagal Lietuvos Respublikos bankų įstatymo 67 straipsnio 2 dalies 2 punktą arba pagal Lietuvos Respubli",
-   "edition_from": "2024-05-01T00:00:00",
-   "edition_to": "2024-07-24T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2024-07-11",
-   "same_law_created": false,
-   "adoption_edition_from": "2024-05-01T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "IAjeVtKUpp",
-   "docx_missing": [
-    "67"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
    "act": "XIV-2896",
    "dok_nr": "XIV-2896",
    "from_article": "4",
@@ -18666,93 +17173,6 @@
    "suvestines_id": "lcIFFlnoKC",
    "docx_missing": [],
    "doc_verdict": "extraction_artefact_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIV-292",
-   "dok_nr": "XIV-292",
-   "from_article": "5",
-   "result": "resolved_otherlaw_in_force|prov_missing:77-1",
-   "keys": [
-    "77-1"
-   ],
-   "part": "2",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2021-05-13",
-   "ctx": "statymo nuostatos taikomos šio įstatymo 1 straipsnyje išdėstyto Lietuvos Respublikos bankų įstatymo 77-1 straipsnio 2 dalyje nurodytiems sandoriams, dėl kurių s",
-   "edition_from": "2020-12-30T00:00:00",
-   "edition_to": "2021-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2021-05-13",
-   "same_law_created": false,
-   "adoption_edition_from": "2020-12-30T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.5,
-   "operative_instruction": false,
-   "suvestines_id": "nHugauTokq",
-   "docx_missing": [
-    "77-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIV-771",
-   "dok_nr": "XIV-771",
-   "from_article": "4",
-   "result": "resolved_otherlaw_in_force|prov_missing:59",
-   "keys": [
-    "59"
-   ],
-   "part": "10",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2021-12-14",
-   "ctx": "jį išdėstyti taip: „15) kritinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 10 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvo",
-   "edition_from": "2020-12-30T00:00:00",
-   "edition_to": "2021-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2021-12-14",
-   "same_law_created": false,
-   "adoption_edition_from": "2020-12-30T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "nHugauTokq",
-   "docx_missing": [
-    "59"
-   ],
-   "doc_verdict": "genuine_absent_docx"
-  },
-  {
-   "source_file": "amending",
-   "act": "XIV-771",
-   "dok_nr": "XIV-771",
-   "from_article": "4",
-   "result": "resolved_otherlaw_in_force|prov_missing:70-1",
-   "keys": [
-    "70-1"
-   ],
-   "part": "5",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2021-12-14",
-   "ctx": "tinėmis situacijomis, kaip nustatyta Lietuvos Respublikos bankų įstatymo 59 straipsnio 10 dalyje ir 70-1 straipsnio 5 dalyje, Lietuvos Respublikos finansų minis",
-   "edition_from": "2020-12-30T00:00:00",
-   "edition_to": "2021-12-31T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2021-12-14",
-   "same_law_created": false,
-   "adoption_edition_from": "2020-12-30T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "nHugauTokq",
-   "docx_missing": [
-    "70-1"
-   ],
-   "doc_verdict": "genuine_absent_docx"
   },
   {
    "source_file": "amending",
@@ -22049,60 +20469,6 @@
    "doc_verdict": "genuine_absent_docx"
   },
   {
-   "source_file": "amending",
-   "act": "XV-937",
-   "dok_nr": "XV-937",
-   "from_article": "4",
-   "result": "resolved_otherlaw_in_force|prov_part_missing:25",
-   "keys": [
-    "25"
-   ],
-   "part": "4",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2026-05-14",
-   "ctx": "yje nustatytos procedūros. Lietuvos Respublikos priežiūros institucija, atsakinga už Bankų įstatymo 25 straipsnio 4 dalyje arba 56-2 straipsnio 7 dalyje nurodyt",
-   "edition_from": "2026-04-29T00:00:00",
-   "edition_to": "2026-06-29T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date",
-   "adopt_date": "2026-05-14",
-   "same_law_created": false,
-   "adoption_edition_from": "2026-04-29T00:00:00",
-   "triage": "survivor_part_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "wkJZRafmXH",
-   "doc_verdict": "docx_fetch_fail",
-   "doc_error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source_file": "amending",
-   "act": "XV-937",
-   "dok_nr": "XV-937",
-   "from_article": "4",
-   "result": "resolved_otherlaw_in_force|prov_missing:56-2",
-   "keys": [
-    "56-2"
-   ],
-   "part": "7",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2026-05-14",
-   "ctx": "ietuvos Respublikos priežiūros institucija, atsakinga už Bankų įstatymo 25 straipsnio 4 dalyje arba 56-2 straipsnio 7 dalyje nurodytus vertinimus, koordinuoja v",
-   "edition_from": "2026-04-29T00:00:00",
-   "edition_to": "2026-06-29T00:00:00",
-   "temporal_class": "genuine_absent_at_date",
-   "adopt_date": "2026-05-14",
-   "same_law_created": false,
-   "adoption_edition_from": "2026-04-29T00:00:00",
-   "triage": "survivor_absent_at_adoption",
-   "name_overlap": 0.43,
-   "operative_instruction": false,
-   "suvestines_id": "wkJZRafmXH",
-   "doc_verdict": "docx_fetch_fail",
-   "doc_error": "HTTP Error 404: Not Found"
-  },
-  {
    "source_file": "base",
    "act": "IX-957",
    "dok_nr": "IX-957",
@@ -22363,10 +20729,9 @@
  ],
  "counts": {
   "unnumbered_convention_docx": 39,
-  "genuine_absent_docx": 384,
-  "genuine_part_absent_docx": 110,
+  "genuine_absent_docx": 341,
+  "genuine_part_absent_docx": 96,
   "extraction_artefact_docx": 267,
-  "genuine_repealed_docx": 3,
-  "docx_fetch_fail": 2
+  "genuine_repealed_docx": 3
  }
 }

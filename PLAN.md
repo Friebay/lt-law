@@ -65,13 +65,14 @@ fix deferred to lemmatizer), 286 pending. Batch 7 DONE (`docs/BATCH7_REPORT.md`)
 ×8, multi-act IX-2538 ×6, …); XII-1869 closed as DOCX artefacts; 206 pending
 (VIII-1835 arts. 26-1/26-2 phantom question first). Promotions still 0 (LT-013+ open).
 
-### A6. Temporal adjudication, batch 8 (recommended, highest yield per hour)
+### A6. Temporal adjudication, batch 8 DONE 2026-12-12 (`docs/BATCH8_REPORT.md`)
 
-Queue: `pending_manual_read` rows in `data/batch7_verdicts.json` (206 genuine_docx;
-VIII-1835 arts. 26-1/26-2 first — needs DOCX-edition archaeology beyond suvestine
-tables). Yield is thinning (batches 5–7: 0 promotions, mechanism closures only);
-consider Workstream B (lemmatizer) or D (bill-linting demo) next instead.
-Method (proven in batches 1–7, reports in `docs/BATCH{1,2,3,4,5,6,7}_REPORT.md`):
+Post-fix re-triage 2,520 → 746 survivors → 440 genuine_docx; 241 demoted (incl.
+VIII-1835 superscript-numbering artefact ×12 — 26¹/26² headings missed by
+parser/suvestine). 199 genuine pending in small clusters (top ×8) =
+`data/batch8_verdicts.json`. Batch 9 would be long-tail only; queue effectively
+exhausted. B, C (DK scope), D also done — see sections below.
+Method (proven in batches 1–8, reports in `docs/BATCH{1,2,3,4,5,6,7,8}_REPORT.md`):
 1. Group rows by (citing act × target provision); rank by target volume.
 2. For each group: read citing sentence in official extracted text; check target
    article status in the edition DOCX valid at **adoption** date (fetch via
@@ -85,7 +86,7 @@ Method (proven in batches 1–7, reports in `docs/BATCH{1,2,3,4,5,6,7}_REPORT.md
 4. Promote via `scripts/gen_lean_batch1.py` pattern (new LT-013+): Gen module if needed,
    theorems, `errori.json` entry with quote + repeal law (extract from target DOCX segment:
    heading para “Neteko galios nuo …” + following `Nr.` entry — pick latest Nr. date ≤ repeal date).
-5. Demote with reason codes into `docs/BATCH8_REPORT.md`; commit per ~10 findings.
+5. Demote with reason codes into `docs/BATCH9_REPORT.md`; commit per ~10 findings.
 
 Pitfalls learned (all documented in batch reports): chained amendments (chase to ultimate
 base target — implemented), multi-target amending laws (single-target assumption fails —
