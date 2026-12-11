@@ -1,0 +1,1512 @@
+{
+ "v1_counts_prefix": {
+  "ok_self": 603,
+  "self_missing": 346,
+  "self_part_missing": 167,
+  "ok_sample9": 103,
+  "konst": 87,
+  "eu": 53,
+  "resolved_otherlaw_in_force": 50,
+  "other_not_yet_in_force": 16,
+  "sample9_missing": 14,
+  "BROKEN_ACT_repealed": 4,
+  "resolved_otherlaw_in_force|pilotprov_ok": 2,
+  "self_part_repealed": 1,
+  "sample9_part_missing": 1
+ },
+ "v2_counts_prefix": {
+  "resolved_target_in_force": 574,
+  "ok_self": 484,
+  "ok_sample9": 96,
+  "resolved_otherlaw_in_force": 93,
+  "konst": 85,
+  "eu": 42,
+  "resolved_target_in_force|targetprov_missing": 24,
+  "other_not_yet_in_force": 15,
+  "sample9_missing": 14,
+  "resolved_otherlaw_in_force|pilotprov_ok": 6,
+  "resolved_target_in_force|targetprov_ok": 6,
+  "resolved_otherlaw_in_force|pilotprov_missing": 3,
+  "resolved_target_in_force|targetprov_part_missing": 3,
+  "self_missing": 1,
+  "sample9_part_missing": 1
+ },
+ "v1_total_flags": 549,
+ "v2_total_flags": 61,
+ "v2_clean_subset": {
+  "acts": 22,
+  "articles": 738,
+  "flag_rows_v1": 10,
+  "flag_rows_v2": 2,
+  "flags_v2": [
+   {
+    "act": "rand_IX-1768",
+    "dok_nr": "IX-1768",
+    "from_article": "14",
+    "result": "resolved_otherlaw_in_force|pilotprov_missing:15",
+    "keys": [
+     "6",
+     "15"
+    ],
+    "part": null,
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "IX-1768",
+     "pavadinimas": "Lietuvos Respublikos valstybinės darbo inspekcijos įstatymas",
+     "how": "fuzzy_title"
+    },
+    "ctx": "įstatymas (Žin., 1994, Nr. 87-1644); 2) Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo 6 ir 15 straipsnių pakeitimo ir papildymo įstatymas (Žin., 1996, Nr."
+   },
+   {
+    "act": "rand_IX-1768",
+    "dok_nr": "IX-1768",
+    "from_article": "14",
+    "result": "resolved_otherlaw_in_force|pilotprov_missing:15",
+    "keys": [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "12",
+     "13",
+     "15",
+     "18",
+     "21",
+     "25"
+    ],
+    "part": null,
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "IX-1768",
+     "pavadinimas": "Lietuvos Respublikos valstybinės darbo inspekcijos įstatymas",
+     "how": "fuzzy_title"
+    },
+    "ctx": "įstatymas (Žin., 1997, Nr. 67-1654); 4) Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo 4, 5, 6, 7, 8, 12, 13, 15, 18, 21, 25 straipsnių pakeitimo ir papildymo įstatymas (Žin., 1998, Nr."
+   }
+  ]
+ },
+ "golden_cases_v2": [
+  {
+   "id": "G1 Kodekso self-ref",
+   "act": "code_IX-2152",
+   "from_article": "29-3",
+   "keys": [
+    "29-2"
+   ],
+   "v2_rows": [
+    {
+     "result": "ok_self",
+     "target": "code_IX-2152",
+     "target_row": null
+    }
+   ]
+  },
+  {
+   "id": "G2 unknown-law list",
+   "act": "code_IX-2152",
+   "from_article": "69",
+   "keys": [
+    "93",
+    "94"
+   ],
+   "v2_rows": [
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "IX-2135",
+      "pavadinimas": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+      "how": "fuzzy_title"
+     }
+    }
+   ]
+  },
+  {
+   "id": "G3 named-law second ref",
+   "act": "rand_IX-110",
+   "from_article": "3",
+   "keys": [
+    "6"
+   ],
+   "v2_rows": [
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "I-1336",
+      "pavadinimas": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+      "how": "fuzzy_title"
+     }
+    },
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "I-1336",
+      "pavadinimas": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+      "how": "fuzzy_title"
+     }
+    }
+   ]
+  },
+  {
+   "id": "G4 duplicate title Energetikos",
+   "act": "rand_IX-1565",
+   "from_article": "30",
+   "keys": [
+    "16-1"
+   ],
+   "v2_rows": [
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "IX-884",
+      "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+      "how": "fuzzy_title"
+     }
+    }
+   ]
+  },
+  {
+   "id": "G4b duplicate title Energetikos",
+   "act": "rand_IX-1565",
+   "from_article": "34",
+   "keys": [
+    "16-1"
+   ],
+   "v2_rows": [
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "IX-884",
+      "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+      "how": "fuzzy_title"
+     }
+    },
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "IX-884",
+      "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+      "how": "fuzzy_title"
+     }
+    }
+   ]
+  },
+  {
+   "id": "G5 EU treaty 140",
+   "act": "rand_XII-828",
+   "from_article": "2",
+   "keys": [
+    "140"
+   ],
+   "v2_rows": [
+    {
+     "result": "eu",
+     "target": "EU",
+     "target_row": null
+    },
+    {
+     "result": "eu",
+     "target": "EU",
+     "target_row": null
+    }
+   ]
+  },
+  {
+   "id": "G6 named law no quote",
+   "act": "rand_XIV-3051",
+   "from_article": "11",
+   "keys": [
+    "6"
+   ],
+   "v2_rows": [
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "XI-1307",
+      "pavadinimas": "Lietuvos Respublikos žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinė",
+      "how": "fuzzy_title"
+     }
+    },
+    {
+     "result": "resolved_otherlaw_in_force",
+     "target": "OTHERLAW",
+     "target_row": {
+      "dok_nr": "XI-1307",
+      "pavadinimas": "Lietuvos Respublikos žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinė",
+      "how": "fuzzy_title"
+     }
+    }
+   ]
+  }
+ ],
+ "amending_acts_v2": {
+  "code_XIII-153": {
+   "dok_nr": "XIII-153",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "XII-1869",
+    "pavadinimas": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+    "how": "title_nr:XII-1869"
+   }
+  },
+  "rand_IX-842": {
+   "dok_nr": "IX-842",
+   "flags_v1": 20,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-486",
+    "pavadinimas": "Dėl Lietuvos Respublikos Vyriausybės įstatymo įgyvendinimo",
+    "how": "title:fuzzy_title:Lietuvos Respublikos Vyriausybės įstatymo"
+   }
+  },
+  "rand_X-1171": {
+   "dok_nr": "X-1171",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-1095",
+    "pavadinimas": "Lietuvos Respublikos profesinės sveikatos priežiūros įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos profesinės sveikatos priežiūros įstatym"
+   }
+  },
+  "rand_X-1240": {
+   "dok_nr": "X-1240",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-118",
+    "pavadinimas": "Lietuvos Respublikos patentų įstatymo papildymo 41(1) straipsniu įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos teritorijos administracinių vienetų ir "
+   }
+  },
+  "rand_X-520": {
+   "dok_nr": "X-520",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-2178",
+    "pavadinimas": "Lietuvos Respublikos cukraus ir perdirbtų produktų atsargų deklaravimo ir perteklinių atsa",
+    "how": "title:fuzzy_title:Lietuvos Respublikos cukraus ir perdirbtų produktų atsargų d"
+   }
+  },
+  "rand_XI-643": {
+   "dok_nr": "XI-643",
+   "flags_v1": 33,
+   "flags_v2": 27,
+   "target": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   }
+  },
+  "rand_XI-739": {
+   "dok_nr": "XI-739",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-1516",
+    "pavadinimas": "Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos Klaipėdos laisvosios ekonominės zonos į"
+   }
+  },
+  "rand_XI-870": {
+   "dok_nr": "XI-870",
+   "flags_v1": 30,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-1012",
+    "pavadinimas": "Lietuvos Respublikos diplomatinės tarnybos įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos diplomatinės tarnybos įstatymo"
+   }
+  },
+  "rand_XII-1826": {
+   "dok_nr": "XII-1826",
+   "flags_v1": 37,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-857",
+    "pavadinimas": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+    "how": "title_nr:I-857"
+   }
+  },
+  "rand_XII-2607": {
+   "dok_nr": "XII-2607",
+   "flags_v1": 31,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-1672",
+    "pavadinimas": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+    "how": "title_nr:IX-1672"
+   }
+  },
+  "rand_XII-2750": {
+   "dok_nr": "XII-2750",
+   "flags_v1": 2,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "X-1809",
+    "pavadinimas": "Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės t",
+    "how": "title_nr:X-1809"
+   }
+  },
+  "rand_XIII-1231": {
+   "dok_nr": "XIII-1231",
+   "flags_v1": 18,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-678",
+    "pavadinimas": "Lietuvos Respublikos Lietuvos banko įstatymas",
+    "how": "title_nr:I-678"
+   }
+  },
+  "rand_XIII-1239": {
+   "dok_nr": "XIII-1239",
+   "flags_v1": 35,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-1737",
+    "pavadinimas": "Lietuvos Respublikos draudimo įstatymas",
+    "how": "title_nr:IX-1737"
+   }
+  },
+  "rand_XIII-1267": {
+   "dok_nr": "XIII-1267",
+   "flags_v1": 0,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-61",
+    "pavadinimas": "Lietuvos Respublikos žemės sklypų perleidimo ir nuomos užsienio valstybių diplomatinėms at",
+    "how": "title_nr:I-61"
+   }
+  },
+  "rand_XIII-2358": {
+   "dok_nr": "XIII-2358",
+   "flags_v1": 13,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "X-1024",
+    "pavadinimas": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+    "how": "title_nr:X-1024"
+   }
+  },
+  "rand_XIII-3349": {
+   "dok_nr": "XIII-3349",
+   "flags_v1": 30,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "XII-1322",
+    "pavadinimas": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosio",
+    "how": "title_nr:XII-1322"
+   }
+  },
+  "rand_XIV-162": {
+   "dok_nr": "XIV-162",
+   "flags_v1": 27,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-602",
+    "pavadinimas": "Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymas",
+    "how": "title_nr:VIII-602"
+   }
+  },
+  "rand_XIV-1747": {
+   "dok_nr": "XIV-1747",
+   "flags_v1": 8,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "XII-336",
+    "pavadinimas": "Lietuvos Respublikos pluoštinių kanapių įstatymas",
+    "how": "title_nr:XII-336"
+   }
+  },
+  "rand_XIV-1754": {
+   "dok_nr": "XIV-1754",
+   "flags_v1": 74,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "I-1240",
+    "pavadinimas": "Lietuvos Respublikos statybos įstatymas",
+    "how": "title_nr:I-1240"
+   }
+  },
+  "rand_XIV-1953": {
+   "dok_nr": "XIV-1953",
+   "flags_v1": 7,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "XII-2589",
+    "pavadinimas": "Lietuvos Respublikos baudžiamojo kodekso papildymo 182-1 straipsniu įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos administracinių nusižengimų kodekso 589"
+   }
+  },
+  "rand_XIV-280": {
+   "dok_nr": "XIV-280",
+   "flags_v1": 3,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-368",
+    "pavadinimas": "Lietuvos Respublikos juridinių asmenų registro įstatymas",
+    "how": "title_nr:IX-368"
+   }
+  },
+  "rand_XIV-3037": {
+   "dok_nr": "XIV-3037",
+   "flags_v1": 9,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "XII-2604",
+    "pavadinimas": "Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio dar",
+    "how": "title_nr:XII-2604"
+   }
+  },
+  "rand_XIV-407": {
+   "dok_nr": "XIV-407",
+   "flags_v1": 61,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-787",
+    "pavadinimas": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+    "how": "title_nr:VIII-787"
+   }
+  },
+  "rand_XIV-767": {
+   "dok_nr": "XIV-767",
+   "flags_v1": 9,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "X-1024",
+    "pavadinimas": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+    "how": "title_nr:X-1024"
+   }
+  },
+  "rand_XIV-942": {
+   "dok_nr": "XIV-942",
+   "flags_v1": 2,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "IX-751",
+    "pavadinimas": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+    "how": "title_nr:IX-751"
+   }
+  },
+  "rand_XV-326": {
+   "dok_nr": "XV-326",
+   "flags_v1": 28,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-275",
+    "pavadinimas": "Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymas",
+    "how": "title_nr:VIII-275"
+   }
+  },
+  "rand_XV-441": {
+   "dok_nr": "XV-441",
+   "flags_v1": 28,
+   "flags_v2": 0,
+   "target": {
+    "dok_nr": "VIII-1234",
+    "pavadinimas": "Lietuvos Respublikos viešojo administravimo įstatymas",
+    "how": "title_nr:VIII-1234"
+   }
+  }
+ },
+ "v2_broken_rows": [
+  {
+   "act": "rand_IX-1162",
+   "dok_nr": "IX-1162",
+   "from_article": "16",
+   "result": "self_missing:78",
+   "keys": [
+    "78"
+   ],
+   "part": null,
+   "target": "rand_IX-1162",
+   "target_row": null,
+   "ctx": "ų rūšių pataisos darbų įstaigos, 22 straipsnyje nustatytos pataisos darbų kolonijos-gyvenvietės bei 78 straipsnio 1 ir 3 dalyse nustatytos pataisos darbų įstaigos "
+  },
+  {
+   "act": "rand_IX-1162",
+   "dok_nr": "IX-1162",
+   "from_article": "19",
+   "result": "resolved_otherlaw_in_force|pilotprov_missing:51-61",
+   "keys": [
+    "51-61"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "fuzzy_title"
+   },
+   "ctx": " joms įstatymų nustatyta tvarka, tačiau laikantis Bausmių vykdymo kodekso 50 straipsnio 2 dalies ir 51-61 straipsnių reikalavimų."
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:82-1",
+   "keys": [
+    "82-1"
+   ],
+   "part": "2",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "lstybės sieną perėjusių užsieniečių gabenimą Lietuvos Respublikos teritorijoje (Baudžiamojo kodekso 82-1 straipsnio 2 dalis); susisiekimo kelių ir transporto priemon"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:131-1",
+   "keys": [
+    "131-1"
+   ],
+   "part": "1",
+   "target": "BK",
+   "target_row": null,
+   "ctx": " tvirkinamuosius veiksmus (Baudžiamojo kodekso 121 straipsnis); įkaitų paėmimą (Baudžiamojo kodekso 131-1 straipsnio 1 dalis); chuliganizmą (Baudžiamojo kodekso 225 s"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:227-1",
+   "keys": [
+    "227-1"
+   ],
+   "part": "1",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "nizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 227-1 straipsnio 1 dalis); neteisėtą psichotropinių ar narkotinių "
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:232-1",
+   "keys": [
+    "232-1"
+   ],
+   "part": "3",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "aminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 232-1 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų g"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:232-2",
+   "keys": [
+    "232-2"
+   ],
+   "part": "1",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "dekso 232-1 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 232-2 straipsnio 1 dalis); lindynių psichotropinėms ar narkotinėms"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "7",
+   "result": "sample9_missing:232-5",
+   "keys": [
+    "232-5"
+   ],
+   "part": "1",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "ekso 232-4 straipsnis); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 232-5 straipsnio 1 dalis); šaunamojo ginklo, šaudmenų, sprogmenų a"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:82-1",
+   "keys": [
+    "82-1"
+   ],
+   "part": "3",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "ą perėjusių užsieniečių slėpimo ar gabenimo Lietuvos Respublikoje organizavimą (Baudžiamojo kodekso 82-1 straipsnio 3 dalis); susisiekimo kelių ir transporto priemon"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:131-1",
+   "keys": [
+    "131-1"
+   ],
+   "part": "2",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "; išžaginimą (Baudžiamojo kodekso 118 straipsnio 2 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 131-1 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:227-1",
+   "keys": [
+    "227-1"
+   ],
+   "part": "2",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "mėjo gyvybę (Baudžiamojo kodekso 203-1 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 227-1 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 227-3 "
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_part_missing:232",
+   "keys": [
+    "232"
+   ],
+   "part": "2",
+   "target": "BK",
+   "target_row": null,
+   "ctx": "neteisėtą stipriai veikiančių ar nuodingųjų medžiagų gaminimą arba realizavimą (Baudžiamojo kodekso 232 straipsnio 2 dalis); neteisėtą psichotropinių ar narkotinių "
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:232-1",
+   "keys": [
+    "232-1"
+   ],
+   "part": null,
+   "target": "BK",
+   "target_row": null,
+   "ctx": "aminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 232-1 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medži"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:232-2",
+   "keys": [
+    "232-2"
+   ],
+   "part": null,
+   "target": "BK",
+   "target_row": null,
+   "ctx": " 232-1 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 232-2 straipsnio 2 ir 3 dalys); lenkimą vartoti psichotropines ar "
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:232-5",
+   "keys": [
+    "232-5"
+   ],
+   "part": null,
+   "target": "BK",
+   "target_row": null,
+   "ctx": "raipsnio 2 ir 3 dalys); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 232-5 straipsnio 2 ir 3 dalys); radioaktyviųjų medžiagų grobimą (B"
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "8",
+   "result": "sample9_missing:333",
+   "keys": [
+    "333",
+    "339"
+   ],
+   "part": null,
+   "target": "BK",
+   "target_row": null,
+   "ctx": "); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+  },
+  {
+   "act": "rand_IX-1182",
+   "dok_nr": "IX-1182",
+   "from_article": "9",
+   "result": "sample9_missing:54-2",
+   "keys": [
+    "54",
+    "54-2",
+    "55"
+   ],
+   "part": null,
+   "target": "BK",
+   "target_row": null,
+   "ctx": " bausmės prieš terminą, taip pat lygtinai paleistiems iš laisvės atėmimo vietų (Baudžiamojo kodekso 54, 54-2, 55 straipsniai) laisvės atėmimo bausmės daliai, nuo kurios jie l"
+  },
+  {
+   "act": "rand_IX-1768",
+   "dok_nr": "IX-1768",
+   "from_article": "14",
+   "result": "resolved_otherlaw_in_force|pilotprov_missing:15",
+   "keys": [
+    "6",
+    "15"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "IX-1768",
+    "pavadinimas": "Lietuvos Respublikos valstybinės darbo inspekcijos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "įstatymas (Žin., 1994, Nr. 87-1644); 2) Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo 6 ir 15 straipsnių pakeitimo ir papildymo įstatymas (Žin., 1996, Nr."
+  },
+  {
+   "act": "rand_IX-1768",
+   "dok_nr": "IX-1768",
+   "from_article": "14",
+   "result": "resolved_otherlaw_in_force|pilotprov_missing:15",
+   "keys": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "12",
+    "13",
+    "15",
+    "18",
+    "21",
+    "25"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "IX-1768",
+    "pavadinimas": "Lietuvos Respublikos valstybinės darbo inspekcijos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "įstatymas (Žin., 1997, Nr. 67-1654); 4) Lietuvos Respublikos valstybinės darbo inspekcijos įstatymo 4, 5, 6, 7, 8, 12, 13, 15, 18, 21, 25 straipsnių pakeitimo ir papildymo įstatymas (Žin., 1998, Nr."
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "2",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "11"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": " statusą turi, kol bus įgyvendintos Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 11 straipsnio 2 ir 3 dalių nuostatos, bet ne trumpiau kaip iki "
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "3",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "37",
+    "38"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "jeigu jos anksčiau nebus nutrauktos Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 37 ir 38 straipsniuose numatytais pagrindais. 3. Profesinėje karo tarnyb"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "3",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "39"
+   ],
+   "part": "1",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "įstatymo sąlygas, atleidžiami pagal Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 39 straipsnio 1 dalies reikalavimus."
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "5",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "45"
+   ],
+   "part": "4",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "sniojo karininko laipsnį, netaikoma Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 45 straipsnio 4 dalyje nustatyta jaunesniųjų karininkų ir major"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "5",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "38"
+   ],
+   "part": "1",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "orai (komandorai leitenantai) pagal Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 38 straipsnio 1 dalies 7 punktą išleidžiami į atsargą sukakę 47"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "6",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "57"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "iją krašto apsaugos sistemoje pagal Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 57 straipsnio reikalavimus krašto apsaugos ministras turi įgyve"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "7",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "60"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": " karių atlyginimus ir priedus pagal Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 60 straipsnio 3, 4 ir 5 dalis, atlyginimai ir priedai profesinė"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "7",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "60"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": " karių atlyginimus ir priedus pagal Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 60 straipsnio 3, 4 ir 5 dalis, taikant Krašto apsaugos sistemos"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "7",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "40"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "straipsnio 3, 4 ir 5 dalis, taikant Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 40 straipsnio, 66 straipsnio 6 dalies ir 67 straipsnio normas, "
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "7",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "66"
+   ],
+   "part": "6",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": " ir 5 dalis, taikant Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 40 straipsnio, 66 straipsnio 6 dalies ir 67 straipsnio normas, tarnybiniam atl"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "7",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "67"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "o apsaugos sistemos organizavimo ir karo tarnybos įstatymo 40 straipsnio, 66 straipsnio 6 dalies ir 67 straipsnio normas, tarnybiniam atlyginimui prilyginamas kari"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "8",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "63"
+   ],
+   "part": "9",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "1. Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 63 straipsnio 9 dalyje numatytų butpinigių dydžius Vyriausybė n"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "8",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "63"
+   ],
+   "part": "9",
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "au kaip iki 1998 m. spalio 31 d. 2. Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 63 straipsnio 9 dalyje nustatyta butpinigių mokėjimo sąlyga pra"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "9",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "71-77"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "1. Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 71-77 straipsniuose nustatytos civilinės krašto apsaugos tarnybos sąl"
+  },
+  {
+   "act": "rand_VIII-724",
+   "dok_nr": "VIII-724",
+   "from_article": "10",
+   "result": "other_not_yet_in_force",
+   "keys": [
+    "20"
+   ],
+   "part": null,
+   "target": "OTHERLAW",
+   "target_row": {
+    "dok_nr": "VIII-723",
+    "pavadinimas": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+    "how": "fuzzy_title"
+   },
+   "ctx": "Karo akademijos statutas, išskyrus Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 20 straipsnio normoms prieštaraujančias nuostatas, galioja tol,"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "1",
+   "result": "resolved_target_in_force|targetprov_missing:1.32",
+   "keys": [
+    "1.32"
+   ],
+   "part": "4",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.32 straipsnio 4 dalyje išbraukti žodžius „taip pat atidėjęs bau"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "1",
+   "result": "resolved_target_in_force|targetprov_missing:2.32",
+   "keys": [
+    "2.32"
+   ],
+   "part": "5",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "usmę arba viešųjų teisių atėmimo bausmę vykdančiai institucijai pagal nuteistojo gyvenamąją vietą.“ 2.32 straipsnio 5 dalyje vietoj žodžių „baudos, arešto ar laisvės"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "4",
+   "result": "resolved_target_in_force|targetprov_missing:1.54",
+   "keys": [
+    "1.54"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.54 straipsnio 2 dalyje išbraukti žodžius „Nuteistųjų siunčiami "
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "4",
+   "result": "resolved_target_in_force|targetprov_part_missing:54",
+   "keys": [
+    "54"
+   ],
+   "part": "3",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "aroma nuteistųjų asmens krata. Nuteistųjų asmens kratą daro tos pačios lyties asmenys.“ 2. Pakeisti 54 straipsnio 3 dalį ir ją išdėstyti taip: „3. Areštinėse nusta"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "7",
+   "result": "resolved_target_in_force|targetprov_part_missing:66",
+   "keys": [
+    "66"
+   ],
+   "part": "7",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "Pakeisti 66 straipsnio 7 dalį ir ją dalį išdėstyti taip: „7. Į pataisos "
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "13",
+   "result": "resolved_target_in_force|targetprov_missing:142",
+   "keys": [
+    "142"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "ktų sunaudotą elektros energiją, – iki bus sumokėta skola; 3) perkeltų į drausmės grupę šio Kodekso 142 straipsnio 2 dalyje nurodytais atvejais. 5. Šio straipsnio 4"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "14",
+   "result": "resolved_target_in_force|targetprov_part_missing:99",
+   "keys": [
+    "99"
+   ],
+   "part": "5",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1. Pakeisti 99 straipsnio 5 dalį ir ją išdėstyti taip: „5. Nuteistųjų gauna"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "16",
+   "result": "resolved_target_in_force|targetprov_missing:105",
+   "keys": [
+    "105"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "105 straipsnio 1 dalyje vietoj žodžių „laikomiems atvirose kolon"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "17",
+   "result": "resolved_target_in_force|targetprov_missing:1.112",
+   "keys": [
+    "1.112"
+   ],
+   "part": "3",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.112 straipsnio 3 dalyje išbraukti žodžius „Nuteistųjų gaunami ir"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "18",
+   "result": "resolved_target_in_force|targetprov_missing:114",
+   "keys": [
+    "114"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "114 straipsnio 2 dalyje vietoj žodžių „Vidaus reikalų ministerij"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "18",
+   "result": "resolved_target_in_force|targetprov_missing:123",
+   "keys": [
+    "123"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "dalį išdėstyti taip: „2. Jeigu pataisos įstaigoje susidaro ypatinga situacija, numatyta šio Kodekso 123 straipsnio 1 dalyje, įstaigos apsaugai ir tvarkai palaikyti "
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "19",
+   "result": "resolved_target_in_force|targetprov_missing:118",
+   "keys": [
+    "118"
+   ],
+   "part": null,
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "118 straipsnio 1 ir 2 dalyse po žodžių „arba jį pavaduojantis“ į"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "20",
+   "result": "resolved_target_in_force|targetprov_missing:1.120",
+   "keys": [
+    "1.120"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.120 straipsnio 1 dalyje išbraukti žodį „guminės“ ir šią dalį išd"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "20",
+   "result": "resolved_target_in_force|targetprov_missing:121",
+   "keys": [
+    "121",
+    "123"
+   ],
+   "part": null,
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.120 straipsnio 1 dalyje išbraukti žodį „guminės“ ir šią dalį išdėstyti taip: „1. Šio Kodekso 121–123 straipsniuose nustatytais pagrindais ir tvarka pataisos įst"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "20",
+   "result": "resolved_target_in_force|targetprov_missing:120",
+   "keys": [
+    "120"
+   ],
+   "part": "5",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "ynių veiksmai, dujos, vandensvaidžiai, tarnybiniai šunys, šarvuočiai ir kita technika.“ 2. Pakeisti 120 straipsnio 5 dalį ir ją išdėstyti taip: „5. Apie specialiųjų"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "21",
+   "result": "resolved_target_in_force|targetprov_missing:1.121",
+   "keys": [
+    "1.121"
+   ],
+   "part": null,
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1.121 straipsnio pavadinime išbraukti žodį „guminių“ ir šio straip"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "21",
+   "result": "resolved_target_in_force|targetprov_missing:121",
+   "keys": [
+    "121"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": " lazdų, kovinių imtynių veiksmų bei asmens apsaugai skirtų dujų panaudojimo pagrindai“. 2. Pakeisti 121 straipsnio 1 dalį ir ją išdėstyti taip: „1. Kalėjimų departa"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "22",
+   "result": "resolved_target_in_force|targetprov_missing:142",
+   "keys": [
+    "142"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "142 straipsnio 1 dalies 1 punkte išbraukti žodžius „įspėjimas ar"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "23",
+   "result": "resolved_target_in_force|targetprov_missing:143",
+   "keys": [
+    "143"
+   ],
+   "part": "7",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "143 straipsnio 7 dalyje išbraukti žodžius „įspėjimas arba“ ir ši"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "23",
+   "result": "resolved_target_in_force|targetprov_missing:142",
+   "keys": [
+    "142"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "oriją – skiriamos žodžiu arba raštu tam įgalioto pareigūno įsakymu arba nutarimu. Kitos šio Kodekso 142 straipsnio 1 dalyje numatytos nuobaudos skiriamos pataisos į"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "23",
+   "result": "resolved_target_in_force|targetprov_missing:142",
+   "keys": [
+    "142"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "aipsnio 1 dalyje numatytos nuobaudos skiriamos pataisos įstaigos direktoriaus nutarimu. Šio Kodekso 142 straipsnio 2 dalyje numatytos nuobaudos skiriamos tik tais a"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "24",
+   "result": "resolved_target_in_force|targetprov_missing:146",
+   "keys": [
+    "146"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "146 straipsnio 1 dalyje vietoj žodžio „magnetofonais“ įrašyti žo"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "26",
+   "result": "resolved_target_in_force|targetprov_missing:154",
+   "keys": [
+    "154"
+   ],
+   "part": "3",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "Pakeisti 154 straipsnio 3 dalies 2 punktą ir jį išdėstyti taip: „2) asmen"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "27",
+   "result": "resolved_target_in_force|targetprov_missing:155",
+   "keys": [
+    "155"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "Pakeisti 155 straipsnio 1 dalį ir ją išdėstyti taip: „1. Nuteistajam teis"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "28",
+   "result": "resolved_target_in_force|targetprov_missing:165",
+   "keys": [
+    "165"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "praėjus penkeriems metams po teismo nutarties dėl grąžinimo į kalėjimą priėmimo dienos.“ 3. Buvusią 165 straipsnio 2 dalį laikyti 4 dalimi."
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "29",
+   "result": "resolved_target_in_force|targetprov_missing:183",
+   "keys": [
+    "183"
+   ],
+   "part": "1",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "1. Pakeisti 183 straipsnio 1 dalį ir ją išdėstyti taip: „1. Teisės dirbti ta"
+  },
+  {
+   "act": "rand_XI-643",
+   "dok_nr": "XI-643",
+   "from_article": "29",
+   "result": "resolved_target_in_force|targetprov_missing:183",
+   "keys": [
+    "183"
+   ],
+   "part": "2",
+   "target": "TARGET",
+   "target_row": {
+    "dok_nr": "IX-994",
+    "pavadinimas": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+    "how": "title:fuzzy_title:Lietuvos Respublikos bausmių vykdymo kodekso"
+   },
+   "ctx": "dą turi išnagrinėti ne vėliau kaip per dvidešimt darbo dienų nuo skundo gavimo dienos.“ 2. Pakeisti 183 straipsnio 2 dalį ir ją išdėstyti taip: „2. Šio straipsnio 1"
+  }
+ ]
+}

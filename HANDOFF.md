@@ -1,6 +1,7 @@
 # Handoff — LtLaw status, reproduction, next steps
 
-_Last updated: 2026-12-11 (Step 3 + pilot complete, repo published)._
+_Last updated: 2026-12-11 (Step 3 + pilot complete, repo published; hour 0 baseline +
+classifier v2 done — see docs/HOUR0_BASELINE.md, docs/CLASSIFIER_V2_REPORT.md)._
 
 ## Status in one paragraph
 
@@ -81,10 +82,12 @@ regenerable data above.
 
 ## Next steps (prioritized, from pilot + discussion)
 
-1. **Classifier upgrades for amending laws** (~half day): target-act context from title/first
-   article (bare article numbers in amending laws cite the *target* act); unknown-law list
-   carry-over (track last named act per paragraph, not only indicator list); duplicate-title
-   disambiguation preferring act in force at reference date. Also code self-reference `Kodekso`.
+1. ~~**Classifier upgrades for amending laws**~~ **DONE (hours 1–4, 2026-12-11)** — see
+   `docs/CLASSIFIER_V2_REPORT.md`: pilot flags 549→61 (all residual = temporal/bibliography
+   classes), clean subset 10→2 (both IX-1768 bibliography G7), golden G1–G6 fixed,
+   sample-9 resolver regression clean (LT-003/004/005 preserved; 2 correct routing fixes
+   BPK 362/CPK 739 → BVK). Tests: `scripts/test_classify_v2.py` (19/19).
+   Next: scalable fetcher for ~2,100 base acts (hours 4–6), then full base run.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. **Scale run:** all in-force base/approval acts (~2,100; 12,377 Įstatymas rows incl. 9,344
    amending + 925 supplementing — amending laws are the expected richest source and become

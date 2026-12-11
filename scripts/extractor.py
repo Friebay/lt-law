@@ -252,7 +252,16 @@ def sentence_start(s, pos):
         best = m.end()
     return best
 
-def classify_at(s, pos, selfkey):
+EU_PHRASES = ['reglamento', 'reglamentas', 'direktyvos', 'direktyva', 'pagrindų sprendimo',
+              'sutarties dėl europos sąjungos veikimo', 'sutartis dėl europos sąjungos veikimo',
+              'europos sąjungos sutarties', 'europos sąjungos veikimo sutarties']
+# generic named-act indicator: "<X> įstatymo/kodekso" followed by quote / Nr. / article number /
+# capitalised title word. Excludes "šio įstatymo" (SELF handled by TARGET_PHRASES).
+GENERIC_LAW_RE = re.compile(r'(?<!šio )(?<!šiame )(?<![A-Za-zĄČĘĖĮŠŲŪŽ])(?:įstatym\w*|kodeks\w*)(?:\s+(?:„[^“]{2,}“|"[^"]{2,}"|nr\.?\s*[A-Z0-9]|\d[\d.\-]*(?:\s*,\s*\d[\d.\-]*)*(?:\s+ir\s+\d[\d.\-]*)?\s+straipsni|[A-ZĄČĘĖĮŠŲŪŽ][A-Za-zĄČĘĖĮŠŲŪŽ]+\s+(?:įstatym|kodeks)))', re.I)
+BARE_KODEKSO_RE = re.compile(r'(?<![A-Za-zĄČĘĖĮŠŲŪŽ])Kodekso(?![A-Za-zĄČĘĖĮŠŲŪŽ])')
+SAMPLE_CODES = {'CK', 'BK', 'BPK', 'CPK', 'DK', 'ANK', 'KEL', 'VVT'}
+
+def classify_at_v1(s, pos, selfkey):
     ss = sentence_start(s, pos)
     seg = s[ss:pos]; low = seg.lower()
     best = None; best_end = -1
@@ -264,9 +273,6 @@ def classify_at(s, pos, selfkey):
             if m.end() > best_end: best_end = m.end(); best = target
     eu_pos = max([low.rfind(x) for x in ['reglamento', 'reglamentas', 'direktyvos', 'direktyva', 'pagrindų sprendimo']] + [-1])
     if eu_pos >= 0 and eu_pos + 8 > best_end: return 'EU'
-    # other named law only if its indicator ends nearer the reference than any
-    # named/self/abbreviation indicator (fixes 'šio įstatymo' self-refs being stolen by a
-    # distant 'įstatymo Nr.' in the preceding sentence)
     ol_end = -1
     for mm in re.finditer(r'įstatym\w*\s+(?:„[^“]{3,}“|"[^"]{3,}"|nr\.?)', low):
         ol_end = max(ol_end, mm.end())
@@ -275,9 +281,8 @@ def classify_at(s, pos, selfkey):
     if best is None and re.search(r'(?:įstatymo|įstatymu)\s*$', seg.lower()[-40:]):
         return 'OTHERLAW'
     if best is None and re.search(r'(?<![a-ząčęėįšųūž])kodekso\s*$', seg.lower()[-40:]):
-        return 'OTHERLAW'  # named code not in sample9/indicators (e.g. Bausmių vykdymo kodeksas)
+        return 'OTHERLAW'
     if best is None:
-        # fallback: last named indicator within 700 chars before ref (long enumerations)
         win = s[max(ss, pos - 700):pos].lower()
         b2 = None; be2 = -1
         for target, phrase in TARGET_PHRASES:
@@ -285,6 +290,100 @@ def classify_at(s, pos, selfkey):
             p = win.rfind(phrase)
             if p >= 0 and p + len(phrase) > be2: be2 = p + len(phrase); b2 = target
         if b2: return b2
+        return selfkey
+    return selfkey if best == 'SELF' else best
+
+def classify_at(s, pos, selfkey, ctx=None):
+    """v2: proximity-scored indicators (end position, then priority).
+
+    ctx may carry: self_is_code (bool; default: selfkey in SAMPLE_CODES),
+    amending_target (truthy label: bare refs in an amending law cite the
+    target act -> returns 'TARGET'; quoted replacement text likewise).
+    Returns selfkey / sample code / 'OTHERLAW' / 'EU' / 'KONST' / 'TARGET'.
+    """
+    ctx = ctx or {}
+    self_is_code = ctx.get('self_is_code', selfkey in SAMPLE_CODES)
+    amending = bool(ctx.get('amending_target'))
+    ss = sentence_start(s, pos)
+    # segment boundaries: numbered points ("3. Pakeisti ...") and closing-quote ends
+    # (".“ ") start a fresh instruction; indicators before them belong to the prior point.
+    _b = ss
+    for m in re.finditer(r'(?<![\d.])\d+\.\s+(?=[A-ZĄČĘĖĮŠŲŪŽ])', s[_b:pos]):
+        ss = _b + m.end()
+    _b = ss
+    for m in re.finditer(r'[“”]\.\s+', s[_b:pos]):
+        ss = _b + m.end()
+    seg = s[ss:pos]; low = seg.lower()
+    # candidates: (end, priority, target) -- higher priority wins ties at same end
+    cands = []
+    for target, phrase in TARGET_PHRASES:
+        p = low.rfind(phrase)
+        if p >= 0: cands.append((p + len(phrase), 3, target))
+    for abbr, target in ABBR.items():
+        for m in re.finditer(rf'(?<![A-Za-zĄČĘĖĮŠŲŪŽ]){abbr}(?![A-Za-zĄČĘĖĖĮŠŲŪŽ])', seg):
+            cands.append((m.end(), 3, target))
+    eu_end = -1
+    for x in EU_PHRASES:
+        p = low.rfind(x)
+        if p >= 0: eu_end = max(eu_end, p + len(x))
+    if eu_end >= 0: cands.append((eu_end, 3, 'EU'))
+    # generic named act (any "X įstatymo ..."), low priority: sample/SELF phrases win ties.
+    # Match on text extended past pos: the required following context ("6 straipsnio")
+    # is the reference itself, so it is not inside seg. Head must end at/before pos.
+    seg_ext = s[ss:pos + 80].lower()
+    gen_end = -1
+    for mm in GENERIC_LAW_RE.finditer(seg_ext):
+        mhead = re.match(r'(?:įstatym\w*|kodeks\w*)', seg_ext[mm.start():])
+        if mhead and mm.start() + len(mhead.group(0)) <= len(seg):
+            gen_end = max(gen_end, mm.start() + len(mhead.group(0)))
+    if gen_end >= 0: cands.append((gen_end, 1, 'OTHERLAW'))
+    # bare capitalised "Kodekso" = own code when citing act is a code (G1)
+    bk = None
+    for mm in BARE_KODEKSO_RE.finditer(seg):
+        bk = mm.end()
+    if bk is not None:
+        cands.append((bk, 2, 'SELF' if self_is_code else 'OTHERLAW'))
+    best = None; best_key = (-1, -1)
+    for end, pri, t in cands:
+        if (end, pri) > best_key: best_key = (end, pri); best = t
+    best_end = best_key[0]
+    # quoted amendment text in an amending law: "šio įstatymo" inside „...“ denotes the TARGET.
+    # Track quote depth from the start of the article text (s is per-article norm_text);
+    # the opener may be thousands of chars before the reference.
+    stack = []
+    for i, ch in enumerate(s[:pos]):
+        if ch == '„': stack.append(i)
+        elif ch == '“' and stack: stack.pop()
+    in_quote = len(stack) > 0
+    if amending and in_quote and (best is None or best == 'SELF'):
+        if best is None or ss + best_end > stack[-1]: return 'TARGET'
+    if best is None:
+        if amending: return 'TARGET'
+        if re.search(r'(?:įstatym\w*|kodeks\w*)\s*$', seg.lower()[-40:]):
+            return 'OTHERLAW'
+        # fallback: named sample/generic indicator within 700 chars (long enumerations),
+        # unless a SELF phrase intervenes between indicator and reference
+        win_start = max(ss, pos - 700)
+        win = s[win_start:pos].lower()
+        b2 = None; be2 = -1; b2pri = -1
+        for target, phrase in TARGET_PHRASES:
+            if target == 'SELF': continue
+            p = win.rfind(phrase)
+            if p >= 0 and (p + len(phrase), 3) > (be2, b2pri): be2 = p + len(phrase); b2pri = 3; b2 = target
+        gen2 = -1
+        win_ext = s[win_start:pos + 80].lower()
+        for mm in GENERIC_LAW_RE.finditer(win_ext):
+            mhead = re.match(r'(?:įstatym\w*|kodeks\w*)', win_ext[mm.start():])
+            if mhead and mm.start() + len(mhead.group(0)) <= len(win):
+                gen2 = max(gen2, mm.start() + len(mhead.group(0)))
+        if gen2 > be2: b2 = 'OTHERLAW'; be2 = gen2
+        for x in EU_PHRASES:
+            p = win.rfind(x)
+            if p >= 0 and p + len(x) > be2: be2 = p + len(x); b2 = 'EU'
+        if b2:
+            tail = win[be2:]
+            if not re.search(r'šio\s+(?:įstatymo|kodekso)|šiame\s+(?:įstatyme|kodekse)', tail):
+                return b2
         return selfkey
     return selfkey if best == 'SELF' else best
 

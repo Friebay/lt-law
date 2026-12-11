@@ -11,8 +11,9 @@ from collections import Counter, defaultdict
 from datetime import date
 
 BASE = os.environ.get('LT_LAW_DATA', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extractor.py'), encoding='utf-8').read().split("if __name__ == '__main__':")[0]
-ns = {}; exec(src, ns)
+_epath = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extractor.py')
+src = open(_epath, encoding='utf-8').read().split("if __name__ == '__main__':")[0]
+ns = {'__file__': _epath}; exec(src, ns)
 classify_at = ns['classify_at']; sentence_start = ns['sentence_start']; ACTS = ns['ACTS']
 
 def parse_date(s):
@@ -74,7 +75,18 @@ class TarIndex:
                     self.by_title_stems.append((stems, r, amending))
         print(f'TAR index: {len(self.rows)} rows, {len(self.by_dok_nr)} dok_nr keys')
 
-    def lookup(self, dok_nr, quoted_title, phrase):
+    def lookup(self, dok_nr, quoted_title, phrase, ref_date=None):
+        # temporal bonus: prefer the act in force AT the reference date (duplicate titles:
+        # e.g. Energetikos įstatymas I-828 repealed 2002 vs IX-884 in force since 2002).
+        def tbonus(r):
+            if ref_date is None: return 0
+            di = parse_date(r.get('isigalioja')); dn = parse_date(r.get('negalioja'))
+            if di and ref_date < di: return -10
+            if dn and dn <= ref_date: return -10
+            if di or dn: return 10
+            if (r.get('galioj_busena') or '').lower() == 'galioja': return 5
+            if (r.get('galioj_busena') or '').lower() == 'negalioja': return -5
+            return 0
         # 1) document number
         if dok_nr:
             cands = self.by_dok_nr.get(dok_nr.upper(), [])
@@ -85,7 +97,7 @@ class TarIndex:
                     if (r.get('rusis') or '') in ('Įstatymas', 'Konstitucinis įstatymas'): s += 2
                     if phrase:
                         s += len(content_stems(phrase) & content_stems(r.get('pavadinimas') or ''))
-                    return s
+                    return s + tbonus(r)
                 return max(cands, key=score), 'dok_nr'
         # 2) quoted title exact-ish (token subset both ways), then fuzzy phrase suffixes
         attempts = []
@@ -104,7 +116,8 @@ class TarIndex:
                 inter = len(want & stems); union = len(want | stems)
                 jac = inter / union if union else 0
                 if jac < 0.5: continue
-                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1
+                rusis_bonus = 5 if (r.get('rusis') or '') in ('Įstatymas', 'Konstitucinis įstatymas', 'Kodeksas') else 0
+                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1 + tbonus(r) + rusis_bonus
                 if score > best_score: best_score = score; best = r
             if best: return best, how
         return None, None
@@ -256,7 +269,7 @@ def main():
                 elif target == 'OTHERLAW':
                     dok, quoted, phrase = identifiers(seg)
                     rec['identifiers'] = {'dok_nr': dok, 'quoted': quoted, 'phrase': phrase}
-                    row, how = idx.lookup(dok, quoted, phrase)
+                    row, how = idx.lookup(dok, quoted, phrase, ref_date=ref_date)
                     if row is None:
                         rec['result'] = 'unresolved_otherlaw'
                         rec['lookup_how'] = how
