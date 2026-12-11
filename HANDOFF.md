@@ -8,7 +8,8 @@ Sample pipeline is complete end-to-end (Steps 1–3 + pilot): 9 core codes forma
 Lean 4 from official e-TAR DOCX texts, references resolved against a 482,833-act TAR
 index, **5 verified broken references** proved by kernel theorems (`rezultatai/errori.json`).
 Pilot (remaining codes + random 100 base laws) found **0 verified errors** in the clean
-current-edition subset (738 articles) and 1 unresolved candidate (below). `lake build`
+current-edition subset (738 articles); its 1 candidate (IX-1565 → Energetikos 16¹) was
+**retracted at hour 0** — IX-884 art. 16¹ exists live. `lake build`
 passes at repo root (Lean 4.36.0, no `sorry`/`native_decide`). Reports: `docs/STEP{1,2,3}_REPORT.md`, `docs/PILOT_REPORT.md`.
 
 ## Verified findings (do not re-litigate)
@@ -26,9 +27,14 @@ exists in DOCX). All other Step-1 routing errors were parser artefacts — see S
 
 ## Unresolved / open items
 
-1. **IX-1565 candidate (pilot):** Šilumos ūkio įstatymas arts. 30, 34 → Energetikos įstatymo
-   16¹ straipsnio (×3). TAR lookup matched repealed I-828 (identical title) over current
-   IX-1589. **Next check (5 min):** fetch IX-1589 DOCX, confirm whether art. 16¹ exists there.
+1. ~~**IX-1565 candidate (pilot)**~~ **RESOLVED 2026-12-11 (hour 0): RETRACTED.**
+   Šilumos ūkio įstatymas (IX-1565) arts. 30, 34 → Energetikos įstatymo 16¹ straipsnio (×3).
+   Current act is **IX-884** (`TAR.44235B485568`, in force 2002-07-01; an earlier note saying
+   IX-1589 was wrong — that number is an unrelated ratification law). IX-884 current edition
+   (suvestinė nuo 2026-11-01) art. 16¹ exists and is live: "16-1 straipsnis. Reguliuojamosios
+   veiklos ataskaitų ir reguliavimo apskaitos sistemos patikra". Repealed I-828 never had a 16¹.
+   The pilot flag was purely duplicate-title lookup. Evidence: `data/candidate_ix1565_check.json`,
+   script `scripts/check_candidate_ix1565.py`.
 2. **Undated placeholders:** CK 6.887–6.891, BPK 306, VVT 29 are repealed-placeholder articles
    without an ISO repeal date in heading/footnote paras we parsed. Model encodes them as
    `abrogato=true, repealDate=0` (any current reference flags broken; historical semantics unclear).
@@ -79,7 +85,7 @@ regenerable data above.
    article (bare article numbers in amending laws cite the *target* act); unknown-law list
    carry-over (track last named act per paragraph, not only indicator list); duplicate-title
    disambiguation preferring act in force at reference date. Also code self-reference `Kodekso`.
-2. **Resolve IX-1565 candidate** (IX-1589 art. 16¹ provision check).
+2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. **Scale run:** all in-force base/approval acts (~2,100; 12,377 Įstatymas rows incl. 9,344
    amending + 925 supplementing — amending laws are the expected richest source and become
    measurable after (1)). Pilot density so far: codes 5/5,184 articles; clean base subset 0/738.

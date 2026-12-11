@@ -1,0 +1,389 @@
+{
+ "source_file": "C:\\Users\\zabit\\AppData\\Local\\Temp\\opencode\\lt-law-sample\\pilot_results.json",
+ "pilot_acts": 107,
+ "pilot_articles": 1357,
+ "pilot_ref_occurrences": 1447,
+ "pilot_result_counts_prefix": {
+  "ok_self": 603,
+  "self_missing": 346,
+  "self_part_missing": 167,
+  "ok_sample9": 103,
+  "konst": 87,
+  "eu": 53,
+  "resolved_otherlaw_in_force": 50,
+  "other_not_yet_in_force": 16,
+  "sample9_missing": 14,
+  "BROKEN_ACT_repealed": 4,
+  "resolved_otherlaw_in_force|pilotprov_ok": 2,
+  "self_part_repealed": 1,
+  "sample9_part_missing": 1
+ },
+ "pilot_broken_act_rows": [
+  {
+   "act": "code_IX-2152",
+   "dok_nr": "IX-2152",
+   "from_article": "29-3",
+   "keys": [
+    "29-2"
+   ],
+   "target_row": {
+    "dok_nr": "X-2703",
+    "pavadinimas": "Lietuvos Respublikos butų kodeksas",
+    "how": "fuzzy_title"
+   }
+  },
+  {
+   "act": "rand_IX-1565",
+   "dok_nr": "IX-1565",
+   "from_article": "30",
+   "keys": [
+    "16-1"
+   ],
+   "target_row": {
+    "dok_nr": "I-828",
+    "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+    "how": "fuzzy_title"
+   }
+  },
+  {
+   "act": "rand_IX-1565",
+   "dok_nr": "IX-1565",
+   "from_article": "34",
+   "keys": [
+    "16-1"
+   ],
+   "target_row": {
+    "dok_nr": "I-828",
+    "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+    "how": "fuzzy_title"
+   }
+  },
+  {
+   "act": "rand_IX-1565",
+   "dok_nr": "IX-1565",
+   "from_article": "34",
+   "keys": [
+    "16-1"
+   ],
+   "target_row": {
+    "dok_nr": "I-828",
+    "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+    "how": "fuzzy_title"
+   }
+  }
+ ],
+ "clean_subset": {
+  "definition": "suvestine_from present, title (70-char truncated) without pakeitim/papildym, dok_nr not in EXCL",
+  "excluded_dok_nr": [
+   "IX-1162",
+   "XII-2607",
+   "XIII-3349",
+   "XIV-767"
+  ],
+  "acts": 22,
+  "articles": 738,
+  "ref_occurrences": 550,
+  "acts_list": {
+   "code_IX-2152": {
+    "dok_nr": "IX-2152",
+    "articles": 103,
+    "flags": 2
+   },
+   "code_IX-994": {
+    "dok_nr": "IX-994",
+    "articles": 100,
+    "flags": 0
+   },
+   "code_X-816": {
+    "dok_nr": "X-816",
+    "articles": 10,
+    "flags": 0
+   },
+   "code_XIV-1381": {
+    "dok_nr": "XIV-1381",
+    "articles": 197,
+    "flags": 0
+   },
+   "rand_I-14": {
+    "dok_nr": "I-14",
+    "articles": 0,
+    "flags": 0
+   },
+   "rand_I-2375": {
+    "dok_nr": "I-2375",
+    "articles": 2,
+    "flags": 0
+   },
+   "rand_IX-110": {
+    "dok_nr": "IX-110",
+    "articles": 36,
+    "flags": 1
+   },
+   "rand_IX-1541": {
+    "dok_nr": "IX-1541",
+    "articles": 13,
+    "flags": 0
+   },
+   "rand_IX-1565": {
+    "dok_nr": "IX-1565",
+    "articles": 43,
+    "flags": 3
+   },
+   "rand_IX-1768": {
+    "dok_nr": "IX-1768",
+    "articles": 22,
+    "flags": 0
+   },
+   "rand_IX-672": {
+    "dok_nr": "IX-672",
+    "articles": 11,
+    "flags": 0
+   },
+   "rand_VIII-1021": {
+    "dok_nr": "VIII-1021",
+    "articles": 4,
+    "flags": 0
+   },
+   "rand_VIII-1666": {
+    "dok_nr": "VIII-1666",
+    "articles": 41,
+    "flags": 0
+   },
+   "rand_VIII-2025": {
+    "dok_nr": "VIII-2025",
+    "articles": 4,
+    "flags": 0
+   },
+   "rand_VIII-499": {
+    "dok_nr": "VIII-499",
+    "articles": 29,
+    "flags": 0
+   },
+   "rand_VIII-588": {
+    "dok_nr": "VIII-588",
+    "articles": 1,
+    "flags": 0
+   },
+   "rand_X-1771": {
+    "dok_nr": "X-1771",
+    "articles": 4,
+    "flags": 0
+   },
+   "rand_XI-1336": {
+    "dok_nr": "XI-1336",
+    "articles": 51,
+    "flags": 0
+   },
+   "rand_XI-2218": {
+    "dok_nr": "XI-2218",
+    "articles": 13,
+    "flags": 0
+   },
+   "rand_XII-828": {
+    "dok_nr": "XII-828",
+    "articles": 33,
+    "flags": 3
+   },
+   "rand_XIV-2349": {
+    "dok_nr": "XIV-2349",
+    "articles": 8,
+    "flags": 0
+   },
+   "rand_XIV-3051": {
+    "dok_nr": "XIV-3051",
+    "articles": 13,
+    "flags": 1
+   }
+  },
+  "flag_rows": [
+   {
+    "act": "code_IX-2152",
+    "dok_nr": "IX-2152",
+    "from_article": "29-3",
+    "result": "BROKEN_ACT_repealed",
+    "keys": [
+     "29-2"
+    ],
+    "part": "7",
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "X-2703",
+     "pavadinimas": "Lietuvos Respublikos butų kodeksas",
+     "how": "fuzzy_title"
+    },
+    "ctx": "siūlymų dėl pirminio tarnybinio traukinių tvarkaraščio projekto pateikimo termino, nurodyto Kodekso 29-2 straipsnio 7 dalyje, pabaigos su paraiškas skirti viešosios "
+   },
+   {
+    "act": "code_IX-2152",
+    "dok_nr": "IX-2152",
+    "from_article": "69",
+    "result": "self_missing:93",
+    "keys": [
+     "93",
+     "94"
+    ],
+    "part": null,
+    "target": "code_IX-2152",
+    "target_row": null,
+    "ctx": "aikant Lietuvos Respublikos elektroninių ryšių įstatymo 85 straipsnio 2 ir 3 dalių, 86, 88, 89, 92, 93 ir 94 straipsnių nuostatas."
+   },
+   {
+    "act": "rand_IX-110",
+    "dok_nr": "IX-110",
+    "from_article": "3",
+    "result": "self_part_repealed:6",
+    "keys": [
+     "6"
+    ],
+    "part": "4",
+    "target": "rand_IX-110",
+    "target_row": null,
+    "ctx": "ius asmenys – asmenys, nurodyti Valstybinio socialinio draudimo įstatymo 4 straipsnio 1–4 dalyse ir 6 straipsnio 4 dalyje."
+   },
+   {
+    "act": "rand_IX-1565",
+    "dok_nr": "IX-1565",
+    "from_article": "30",
+    "result": "BROKEN_ACT_repealed",
+    "keys": [
+     "16-1"
+    ],
+    "part": null,
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "I-828",
+     "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+     "how": "fuzzy_title"
+    },
+    "ctx": " ir reguliavimo apskaitos sistemos patikra, vadovaujantis Lietuvos Respublikos energetikos įstatymo 16-1 straipsnio nuostatomis, ir kasmet skelbti duomenis apie lice"
+   },
+   {
+    "act": "rand_IX-1565",
+    "dok_nr": "IX-1565",
+    "from_article": "34",
+    "result": "BROKEN_ACT_repealed",
+    "keys": [
+     "16-1"
+    ],
+    "part": null,
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "I-828",
+     "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+     "how": "fuzzy_title"
+    },
+    "ctx": " ir reguliavimo apskaitos sistemos patikra, vadovaujantis Lietuvos Respublikos energetikos įstatymo 16-1 straipsnio nuostatomis. 5. Karšto vandens tiekėjai privalo t"
+   },
+   {
+    "act": "rand_IX-1565",
+    "dok_nr": "IX-1565",
+    "from_article": "34",
+    "result": "BROKEN_ACT_repealed",
+    "keys": [
+     "16-1"
+    ],
+    "part": null,
+    "target": "OTHERLAW",
+    "target_row": {
+     "dok_nr": "I-828",
+     "pavadinimas": "Lietuvos Respublikos energetikos įstatymas",
+     "how": "fuzzy_title"
+    },
+    "ctx": " ir reguliavimo apskaitos sistemos patikra, vadovaujantis Lietuvos Respublikos energetikos įstatymo 16-1 straipsnio nuostatomis. 6. Valstybės institucijos, įstatymų "
+   },
+   {
+    "act": "rand_XII-828",
+    "dok_nr": "XII-828",
+    "from_article": "2",
+    "result": "self_missing:140",
+    "keys": [
+     "140"
+    ],
+    "part": "3",
+    "target": "rand_XII-828",
+    "target_row": null,
+    "ctx": "rskaičiavimo kursas (toliau – perskaičiavimo kursas) – pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio 3 dalį neatšaukiamai nustatytas kursas, kuriuo eu"
+   },
+   {
+    "act": "rand_XII-828",
+    "dok_nr": "XII-828",
+    "from_article": "2",
+    "result": "self_missing:140",
+    "keys": [
+     "140"
+    ],
+    "part": "2",
+    "target": "rand_XII-828",
+    "target_row": null,
+    "ctx": "rybos sprendime panaikinti išimtį Lietuvos Respublikai pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio 2 dalį, kai Lietuvos Respublika tenkina eurui įve"
+   },
+   {
+    "act": "rand_XII-828",
+    "dok_nr": "XII-828",
+    "from_article": "33",
+    "result": "self_missing:140",
+    "keys": [
+     "140"
+    ],
+    "part": "2",
+    "target": "rand_XII-828",
+    "target_row": null,
+    "ctx": "riima sprendimą panaikinti išimtį Lietuvos Respublikai pagal Sutarties dėl Europos Sąjungos veikimo 140 straipsnio 2 dalį. Skelbiu šį Lietuvos Respublikos Seimo pri"
+   },
+   {
+    "act": "rand_XIV-3051",
+    "dok_nr": "XIV-3051",
+    "from_article": "11",
+    "result": "self_part_missing:6",
+    "keys": [
+     "6"
+    ],
+    "part": "6",
+    "target": "rand_XIV-3051",
+    "target_row": null,
+    "ctx": "s Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymo 6 straipsnio 6 dalies nuostatos."
+   }
+  ]
+ },
+ "golden_classifier_cases": {
+  "note": "Hand-adjudicated artefacts the v2 classifier must fix without losing true positives LT-001..005.",
+  "cases": [
+   {
+    "id": "G1-Kodekso-selfref",
+    "act": "code_IX-2152",
+    "from_article": "29-3",
+    "phenomenon": "\"Kodekso 29-2 straipsnio\" bare code self-reference misread as OTHERLAW, fuzzy-matched to X-2703"
+   },
+   {
+    "id": "G2-unknown-law-list",
+    "act": "code_IX-2152",
+    "from_article": "69",
+    "phenomenon": "list 86,88,89,92,93,94 under Elektroninių ryšių įstatymas fell back to self"
+   },
+   {
+    "id": "G3-unknown-law-list",
+    "act": "rand_IX-110",
+    "from_article": "3",
+    "phenomenon": "Valstybinio socialinio draudimo įstatymo art. 6 misread as self"
+   },
+   {
+    "id": "G4-duplicate-title",
+    "act": "rand_IX-1565",
+    "from_article": "30/34",
+    "phenomenon": "Energetikos įstatymo 16-1 resolved to repealed I-828 instead of in-force IX-884 (candidate RETRACTED hour 0)"
+   },
+   {
+    "id": "G5-eu-treaty",
+    "act": "rand_XII-828",
+    "from_article": "2/33",
+    "phenomenon": "Sutarties dėl ES veikimo art. 140 misread as self_missing:140"
+   },
+   {
+    "id": "G6-named-law-no-quote",
+    "act": "rand_XIV-3051",
+    "from_article": "11",
+    "phenomenon": "\"Žemės paėmimo ... įstatymo 6 straipsnio 6 dalies\" misread as self_part_missing:6"
+   }
+  ]
+ }
+}

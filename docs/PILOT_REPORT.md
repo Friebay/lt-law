@@ -27,9 +27,11 @@ Other flags in clean subset, all adjudicated artefacts except one candidate fami
 - IX-1162 (transitional, 2003 edition) — refs to Bausmių vykdymo kodekso articles
   misclassified self; temporal artefacts vs later BVK amendments.
 - XII-828 — refs to Sutarties dėl ES veikimo art. 140 misclassified self.
-- **Candidate (unresolved): IX-1565 Šilumos ūkio įstatymas arts. 30, 34 → Energetikos įstatymo
-  16¹ straipsnio (×3).** TAR lookup matched repealed predecessor I-828 (identical title) instead
-  of current IX-1589; needs provision check on IX-1589 art. 16¹ to adjudicate. Not counted verified.
+- ~~**Candidate (unresolved): IX-1565 Šilumos ūkio įstatymas arts. 30, 34 → Energetikos įstatymo
+  16¹ straipsnio (×3).**~~ **RESOLVED (hour 0, 2026-12-11): RETRACTED.** Current Energetikos
+  įstatymas is IX-884 (`TAR.44235B485568`), not IX-1589 (unrelated ratification law — earlier
+  note erred). IX-884 art. 16¹ exists live in the current edition (suvestinė nuo 2026-11-01);
+  I-828 never had 16¹. Flag was duplicate-title lookup only. See `../data/candidate_ix1565_check.json`.
 
 Dates: 339 month-day dates in pilot normative texts, **0 impossible**.
 Repeated words not re-run in pilot (sample codes: 0 genuine).
@@ -44,15 +46,15 @@ Repeated words not re-run in pilot (sample codes: 0 genuine).
    lists under unlisted laws (Elektroninių ryšių, Valstybinio socialinio draudimo) fall back to self.
 3. **Temporal artefacts:** legalact-original acts (2003 transitional laws etc.) reference
    provisions as numbered then; later renumbering (e.g. BK) makes them look missing now.
-4. **Duplicate titles:** Energetikos įstatymas I-828 (repealed predecessor) vs IX-1589 (current)
-   — lookup must prefer the act in force at the reference date.
+4. **Duplicate titles:** Energetikos įstatymas I-828 (repealed predecessor, 1995–2002) vs
+   IX-884 (current, since 2002-07-01) — lookup must prefer the act in force at the reference date.
 
 ## Density conclusion
 
 - Codes (sample9 + pilot codes): 5 verified errors / 5,594 articles (9 codes: 5/5,184;
   pilot codes: 0 verified / 410 articles).
 - Clean current-edition base laws in pilot: **0 verified errors in 738 articles**,
-  1 unresolved candidate family (IX-1565 → Energetikos 16¹ ×3).
+  1 candidate family (IX-1565 → Energetikos 16¹ ×3) — **retracted at hour 0** (IX-884 art. 16¹ live).
 - Ordinary/amending laws are where DVNS-style density is expected, but measuring it needs
   classifier upgrades (amending-law target context, unknown-law list carry-over,
   duplicate-title temporal disambiguation) — est. half a day, then full-scale run is mechanical.
