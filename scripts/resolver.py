@@ -116,12 +116,13 @@ class TarIndex:
         if quoted_title: attempts.append((quoted_title, 'quoted_title'))
         if phrase:
             toks = phrase.split()
+            attempts.append((phrase, 'fuzzy_title'))
             for n in range(min(6, len(toks)), 0, -1):
                 attempts.append((' '.join(toks[-n:]), 'fuzzy_title'))
         for text, how in attempts:
             if not text: continue
             want = content_stems(text)
-            if not want: continue
+            if len(want) < 2: continue
             best = None; best_score = -1
             # candidates via inverted index: rows containing either of the two rarest
             # want stems (superset matches contain all want stems; subset matches
