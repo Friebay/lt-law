@@ -1,0 +1,8129 @@
+{
+ "groups": [
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "17",
+    "37",
+    "39",
+    "40",
+    "53",
+    "54"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "1997, Nr. 64-1504); 10) Lietuvos Respublikos komercinių bankų įstatymo papildymo 53-1 straipsniu ir 17, 37, 39, 40, 53, 54 straipsnių pakeitimo įstatymas (Žin.,"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "37": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    },
+    "39": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "40": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "53": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "54": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "39": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "40": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "53": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "54": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "2",
+    "6",
+    "7",
+    "14",
+    "18",
+    "24",
+    "27",
+    "33",
+    "34"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "ų pakeitimo įstatymas (Žin., 2000, Nr. 61-1836); 17) Lietuvos Respublikos komercinių bankų įstatymo 2, 6, 7, 14, 18, 24, 27, 33, 34 straipsnių pakeitimo įstatym"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "7": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "27": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    },
+    "33": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "34": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "7": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "27": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "33": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "34": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "28"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "o pakeitimo įstatymas (Žin., 1997, Nr. 84-2092); 12) Lietuvos Respublikos komercinių bankų įstatymo 28 straipsnio pakeitimo įstatymas (Žin., 1997, Nr. 117-3004)"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "28": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "28": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "30"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "o papildymo įstatymas (Žin., 1996, Nr. 105-2397); 8) Lietuvos Respublikos komercinių bankų įstatymo 30 straipsnio papildymo įstatymas (Žin., 1997, Nr. 33-811); "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "30": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "37"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "ir papildymo įstatymas (Žin., 1996, Nr. 65-1535); 7) Lietuvos Respublikos komercinių bankų įstatymo 37 straipsnio papildymo įstatymas (Žin., 1996, Nr. 105-2397)"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "37": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "44",
+    "46",
+    "47",
+    "53",
+    "53-1"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "ų pakeitimo įstatymas (Žin., 2001, Nr. 39-1354); 22) Lietuvos Respublikos komercinių bankų įstatymo 44, 46, 47, 53, 53-1 straipsnių pakeitimo ir 50, 51, 52 stra"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "44": {
+     "placeholder": true,
+     "repeal_date": "2015-12-03",
+     "parts": []
+    },
+    "46": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "47": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "53": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "53-1": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2015-12-03",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "44": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "46": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "47": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "53": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "53-1": null
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2085",
+   "dok_nr": "IX-2085",
+   "from_article": "97",
+   "target_dok": "I-678",
+   "target_did": "TAR.1B4D7B687895",
+   "keys": [
+    "6",
+    "26"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2026-11-16",
+   "adopt_date": "2004-03-30",
+   "in_force_date": "2004-05-01",
+   "source_file": "base",
+   "ctxs": [
+    "io pakeitimo įstatymas (Žin., 2000, Nr. 28-768); 15) Lietuvos Respublikos komercinių bankų įstatymo 6, 26 straipsnių papildymo įstatymas (Žin., 2000, Nr. 29-804"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "26": {
+     "placeholder": true,
+     "repeal_date": "2015-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2004-03-23T00:00:00",
+   "suvestines_id": "TAIS_231385",
+   "adoption_edition_articles": {
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "26": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "IX-2538",
+   "dok_nr": "IX-2538",
+   "from_article": "1",
+   "target_dok": "VIII-1159",
+   "target_did": "TAR.769B541DD7F7",
+   "keys": [
+    "10"
+   ],
+   "part": "4",
+   "count": 1,
+   "ref_date": "2017-01-01",
+   "adopt_date": "2004-11-04",
+   "in_force_date": "2005-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "10 straipsnio 4 dalyje vietoj žodžių „draudžiami laisvai“ įrašy"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "repeal_date": "2009-03-05",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2003-04-01T00:00:00",
+   "suvestines_id": "TEQOUCzWpp",
+   "adoption_edition_articles": {
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "IX-2538",
+   "dok_nr": "IX-2538",
+   "from_article": "2",
+   "target_dok": "VIII-1159",
+   "target_did": "TAR.769B541DD7F7",
+   "keys": [
+    "10"
+   ],
+   "part": "4",
+   "count": 1,
+   "ref_date": "2017-01-01",
+   "adopt_date": "2004-11-04",
+   "in_force_date": "2005-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "10 straipsnio 4 dalies 3 punkte prieš žodžius „socialinio draud"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "repeal_date": "2009-03-05",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2003-04-01T00:00:00",
+   "suvestines_id": "TEQOUCzWpp",
+   "adoption_edition_articles": {
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "VIII-1725",
+   "dok_nr": "VIII-1725",
+   "from_article": "6",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "16"
+   ],
+   "part": "4",
+   "count": 1,
+   "ref_date": "2026-07-01",
+   "adopt_date": "2000-06-13",
+   "in_force_date": "2001-01-01",
+   "source_file": "base",
+   "ctxs": [
+    "dalyje nustatytą minimalų valstybės rinkliavos dydį; 25) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) "
+   ],
+   "ctx_class": "wrong_target_eu_visa_code",
+   "target_current": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": null,
+   "suvestines_id": null,
+   "same_law_created": false,
+   "verdict": "wrong_target_eu_visa_code"
+  },
+  {
+   "act": "VIII-1725",
+   "dok_nr": "VIII-1725",
+   "from_article": "6",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "16"
+   ],
+   "part": "5",
+   "count": 2,
+   "ref_date": "2026-07-01",
+   "adopt_date": "2000-06-13",
+   "in_force_date": "2001-01-01",
+   "source_file": "base",
+   "ctxs": [
+    "straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 26) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 5 dalyje numatytais atvejais, kai prašymus pat",
+    "stybė Lietuvos Respublikos piliečiams taiko ne mažiau palankias sąlygas, negu numatyta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 27) Neteko galios nuo 2"
+   ],
+   "ctx_class": "wrong_target_eu_visa_code",
+   "target_current": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": null,
+   "suvestines_id": null,
+   "same_law_created": false,
+   "verdict": "wrong_target_eu_visa_code"
+  },
+  {
+   "act": "VIII-1927",
+   "dok_nr": "VIII-1927",
+   "from_article": "2",
+   "target_dok": "VIII-1030",
+   "target_did": "TAR.FAFBBF47946B",
+   "keys": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2000-09-19",
+   "adopt_date": "2000-09-19",
+   "in_force_date": "2001-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Šio įstatymo įsigaliojimo tvarką nustato Administracinių teismų įsteigimo įstatymo 2, 3, 4, 5, 6 straipsnių pakeitimo ir papildymo įstatymo ir Administracini"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "3": {
+     "placeholder": true,
+     "repeal_date": "2018-01-01",
+     "parts": []
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "5": {
+     "placeholder": true,
+     "repeal_date": "2002-05-01",
+     "parts": []
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2018-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "1999-04-23T00:00:00",
+   "suvestines_id": "iftXGQcyyH",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "3": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "5": {
+     "placeholder": true,
+     "repeal_date": "1999-04-23",
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "X-1685",
+   "dok_nr": "X-1685",
+   "from_article": "47",
+   "target_dok": "I-480",
+   "target_did": "TAR.522B3E415B52",
+   "keys": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "15",
+    "17",
+    "18",
+    "20",
+    "30"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2014-12-30",
+   "adopt_date": "2008-07-03",
+   "in_force_date": "2008-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    " įstatymas (Žin., 1996, Nr. 64-1505); 3) Lietuvos Respublikos Lietuvos Aukščiausiojo Teismo statuto 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 17, 18, 20, 30 straip"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "1": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "3": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "7": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "8": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "9": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "11": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "17": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "20": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2012-07-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2008-06-27T00:00:00",
+   "suvestines_id": "TAIS_323497",
+   "adoption_edition_articles": {
+    "1": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "3": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "7": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "8": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "9": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "11": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "20": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "X-1685",
+   "dok_nr": "X-1685",
+   "from_article": "47",
+   "target_dok": "I-480",
+   "target_did": "TAR.522B3E415B52",
+   "keys": [
+    "17"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2014-12-30",
+   "adopt_date": "2008-07-03",
+   "in_force_date": "2008-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    "mo statutas (Žin., 1995, Nr. 36-887); 2) Lietuvos Respublikos Lietuvos Aukščiausiojo Teismo statuto 17 straipsnio pakeitimo įstatymas (Žin., 1996, Nr. 64-1505);"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "17": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2012-07-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2008-06-27T00:00:00",
+   "suvestines_id": "TAIS_323497",
+   "adoption_edition_articles": {
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "bibliography_title_internal"
+  },
+  {
+   "act": "XI-1347",
+   "dok_nr": "XI-1347",
+   "from_article": "3",
+   "target_dok": "VIII-1099",
+   "target_did": "TAR.B8B6AFC2BFF1",
+   "keys": [
+    "42"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2011-04-21",
+   "adopt_date": "2011-04-21",
+   "in_force_date": "2011-05-03",
+   "source_file": "amending",
+   "ctxs": [
+    "Papildyti 42 straipsnio 1 dalį 6 punktu: „6) ūkio subjekto prekių, tiesio"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "42": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2004-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2010-01-01T00:00:00",
+   "suvestines_id": "brXukiWRjv",
+   "adoption_edition_articles": {
+    "42": {
+     "placeholder": true,
+     "repeal_date": "2004-05-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XI-1480",
+   "dok_nr": "XI-1480",
+   "from_article": "111",
+   "target_dok": "IX-743",
+   "target_did": "TAR.2E7C18F61454",
+   "keys": [
+    "169"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2018-12-14",
+   "adopt_date": "2011-06-21",
+   "in_force_date": "2011-10-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Papildyti 169 straipsnio 2 dalį 13 punktu: „13) kita, teismo posėdžio pirm"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "169": {
+     "placeholder": true,
+     "repeal_date": "2014-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2014-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2010-10-26T00:00:00",
+   "suvestines_id": "TAIS_384484",
+   "adoption_edition_articles": {
+    "169": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XI-1480",
+   "dok_nr": "XI-1480",
+   "from_article": "112",
+   "target_dok": "IX-743",
+   "target_did": "TAR.2E7C18F61454",
+   "keys": [
+    "170"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2018-12-14",
+   "adopt_date": "2011-06-21",
+   "in_force_date": "2011-10-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 170 straipsnio 3 dalį ir ją išdėstyti taip: „3. Kiekviename teis"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "170": {
+     "placeholder": true,
+     "repeal_date": "2014-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2014-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2010-10-26T00:00:00",
+   "suvestines_id": "TAIS_384484",
+   "adoption_edition_articles": {
+    "170": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XI-1480",
+   "dok_nr": "XI-1480",
+   "from_article": "267",
+   "target_dok": "IX-743",
+   "target_did": "TAR.2E7C18F61454",
+   "keys": [
+    "563"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2018-12-14",
+   "adopt_date": "2011-06-21",
+   "in_force_date": "2011-10-01",
+   "source_file": "amending",
+   "ctxs": [
+    "563 straipsnio 3 dalyje vietoj žodžių „nuorašas išsiunčiamas“ įr"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "563": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2012-07-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2010-10-26T00:00:00",
+   "suvestines_id": "TAIS_384484",
+   "adoption_edition_articles": {
+    "563": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XI-1480",
+   "dok_nr": "XI-1480",
+   "from_article": "268",
+   "target_dok": "IX-743",
+   "target_did": "TAR.2E7C18F61454",
+   "keys": [
+    "564"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2018-12-14",
+   "adopt_date": "2011-06-21",
+   "in_force_date": "2011-10-01",
+   "source_file": "amending",
+   "ctxs": [
+    "564 straipsnio 1 dalyje vietoj žodžio „nuorašo“ įrašyti žodžius "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "564": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2012-07-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2010-10-26T00:00:00",
+   "suvestines_id": "TAIS_384484",
+   "adoption_edition_articles": {
+    "564": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XI-1510",
+   "dok_nr": "XI-1510",
+   "from_article": "1",
+   "target_dok": "VIII-1159",
+   "target_did": "TAR.769B541DD7F7",
+   "keys": [
+    "10"
+   ],
+   "part": "5",
+   "count": 1,
+   "ref_date": "2011-06-23",
+   "adopt_date": "2011-06-23",
+   "in_force_date": "2011-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    "10 straipsnio 5 dalį pripažinti netekusia galios."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "repeal_date": "2009-03-05",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2010-10-02T00:00:00",
+   "suvestines_id": "xbQJSEyiHH",
+   "adoption_edition_articles": {
+    "10": {
+     "placeholder": true,
+     "repeal_date": "2009-03-05",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XI-1987",
+   "dok_nr": "XI-1987",
+   "from_article": "18",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "69"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2012-04-24",
+   "adopt_date": "2012-04-24",
+   "in_force_date": "2012-05-08",
+   "source_file": "amending",
+   "ctxs": [
+    "stai dėl objektyvių aplinkybių negali būti parengti valstybinėse aukštosiose mokyklose.“ 2. Buvusią 69 straipsnio 3 dalį laikyti 4 dalimi."
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "69": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2012-01-28",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2012-01-28T00:00:00",
+   "suvestines_id": "TAIS_417759",
+   "adoption_edition_articles": {
+    "69": {
+     "placeholder": true,
+     "repeal_date": "2012-01-28",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "renumbering_instruction"
+  },
+  {
+   "act": "XI-2077",
+   "dok_nr": "XI-2077",
+   "from_article": "8",
+   "target_dok": "I-172",
+   "target_did": "TAR.C0FF21832A85",
+   "keys": [
+    "15"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2012-06-19",
+   "adopt_date": "2012-06-19",
+   "in_force_date": "2013-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 15 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) šio į"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2006-01-12",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2010-11-23T00:00:00",
+   "suvestines_id": "ZmXiQTYvDE",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2006-01-12",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XI-2077",
+   "dok_nr": "XI-2077",
+   "from_article": "8",
+   "target_dok": "I-172",
+   "target_did": "TAR.C0FF21832A85",
+   "keys": [
+    "15"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2012-06-19",
+   "adopt_date": "2012-06-19",
+   "in_force_date": "2013-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "yti taip: „1) šio įstatymo 3 straipsnio 3 dalyje nurodyta visuomenei naudinga veikla;“. 2. Pakeisti 15 straipsnio 2 dalį ir ją išdėstyti taip: „2. Paramos gavėj"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2006-01-12",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2010-11-23T00:00:00",
+   "suvestines_id": "ZmXiQTYvDE",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2006-01-12",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XI-2077",
+   "dok_nr": "XI-2077",
+   "from_article": "8",
+   "target_dok": "I-172",
+   "target_did": "TAR.C0FF21832A85",
+   "keys": [
+    "15"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2012-06-19",
+   "adopt_date": "2012-06-19",
+   "in_force_date": "2013-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "idinių asmenų registro nuostatuose, kuriuos tvirtina Lietuvos Respublikos Vyriausybė.“ 3. Papildyti 15 straipsnio 3 dalį 6 punktu: „6) asmuo per 3 metus nuo šio"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2006-01-12",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2010-11-23T00:00:00",
+   "suvestines_id": "ZmXiQTYvDE",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2006-01-12",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XI-216",
+   "dok_nr": "XI-216",
+   "from_article": "18",
+   "target_dok": "VIII-1099",
+   "target_did": "TAR.B8B6AFC2BFF1",
+   "keys": [
+    "42"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2009-04-09",
+   "adopt_date": "2009-04-09",
+   "in_force_date": "2009-04-25",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 42 straipsnio 2 dalį ir ją išdėstyti taip: „2. Atsakomybę lengv"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "42": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2004-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2008-03-01T00:00:00",
+   "suvestines_id": "kToFcXtjqP",
+   "adoption_edition_articles": {
+    "42": {
+     "placeholder": true,
+     "repeal_date": "2004-05-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XII-1234",
+   "dok_nr": "XII-1234",
+   "from_article": "18",
+   "target_dok": "I-722",
+   "target_did": "TAR.29FB2C8807FE",
+   "keys": [
+    "26"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2015-03-01",
+   "adopt_date": "2014-10-16",
+   "in_force_date": "2015-03-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 26 straipsnio 2 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "26": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "repeal_date": "2015-03-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2013-11-09T00:00:00",
+   "suvestines_id": "gcBnXcbfny",
+   "adoption_edition_articles": {
+    "26": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XII-1296",
+   "dok_nr": "XII-1296",
+   "from_article": "2",
+   "target_dok": "I-172",
+   "target_did": "TAR.C0FF21832A85",
+   "keys": [
+    "15"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2014-11-06",
+   "adopt_date": "2014-11-06",
+   "in_force_date": "2015-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 15 straipsnio 3 dalies 4 punktą ir jį išdėstyti taip: „4) asmuo"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2006-01-12",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2014-10-04T00:00:00",
+   "suvestines_id": "mubzTYUVev",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2006-01-12",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "39-1",
+   "target_dok": "IX-1709",
+   "target_did": "TAR.ED28779BEADF",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "count": 2,
+   "ref_date": "2025-07-01",
+   "adopt_date": "2014-12-18",
+   "in_force_date": "2015-01-01",
+   "source_file": "base",
+   "ctxs": [
+    "tiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalyje ar 30 straipsnio 1 dalyje nurodytą priežiūros institucijos spre",
+    "tiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalyje ar 30 straipsnio 1 dalyje nurodyti reikalavimai. 5. Valdymo įmo"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "30": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2013-07-01T00:00:00",
+   "suvestines_id": "TAIS_452527",
+   "adoption_edition_articles": {
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "41-1",
+   "target_dok": "IX-1709",
+   "target_did": "TAR.ED28779BEADF",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2025-07-01",
+   "adopt_date": "2014-12-18",
+   "in_force_date": "2015-01-01",
+   "source_file": "base",
+   "ctxs": [
+    "uotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalį ar 30 straipsnio 1 dalį. Valdymo įmonė šiai informacijai pateik"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "30": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2013-07-01T00:00:00",
+   "suvestines_id": "TAIS_452527",
+   "adoption_edition_articles": {
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "XII-1467",
+   "dok_nr": "XII-1467",
+   "from_article": "43",
+   "target_dok": "IX-1709",
+   "target_did": "TAR.ED28779BEADF",
+   "keys": [
+    "30"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2025-07-01",
+   "adopt_date": "2014-12-18",
+   "in_force_date": "2015-01-01",
+   "source_file": "base",
+   "ctxs": [
+    "uotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo 28 straipsnio 1 dalį ar 30 straipsnio 1 dalį, ir gauti šios informacijos ir dokument"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "30": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2013-07-01T00:00:00",
+   "suvestines_id": "TAIS_452527",
+   "adoption_edition_articles": {
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "XII-1818",
+   "dok_nr": "XII-1818",
+   "from_article": "87",
+   "target_dok": "IX-994",
+   "target_did": "TAR.A0A0CCC6B997",
+   "keys": [
+    "149",
+    "150"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2015-06-23",
+   "adopt_date": "2015-06-23",
+   "in_force_date": "2015-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    "atliekančių nuteistųjų bendrasis ugdymas ir profesinis mokymas organizuojamas šio Kodekso 147, 148, 149 ir 150 straipsniuose nustatyta tvarka. 3. Laisvės atėmim"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "149": {
+     "absent_current": true
+    },
+    "150": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2015-04-01T00:00:00",
+   "suvestines_id": "ZVqwpLdZkH",
+   "adoption_edition_articles": {
+    "149": {
+     "placeholder": true,
+     "repeal_date": "2010-03-01",
+     "parts": []
+    },
+    "150": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "excluded_already_promoted",
+   "reason": "LT-010"
+  },
+  {
+   "act": "XII-2137",
+   "dok_nr": "XII-2137",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 2,
+   "ref_date": "2015-12-08",
+   "adopt_date": "2015-12-08",
+   "in_force_date": "2016-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 2 straipsnio 3 dalies 8 punktą ir jį išdėstyti taip: „8) Seimo",
+    "lstybės biudžeto, vadovams (išskyrus policijos generalinį komisarą) bei pareigūnams;“. 2. Papildyti 2 straipsnio 3 dalį 12 punktu: „12) Specialiųjų tyrimų tarny"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-07-01T00:00:00",
+   "suvestines_id": "VcOydOMBsh",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XII-2302",
+   "dok_nr": "XII-2302",
+   "from_article": "2",
+   "target_dok": "VIII-1641",
+   "target_did": "TAR.2A629A227788",
+   "keys": [
+    "2"
+   ],
+   "part": "13",
+   "count": 1,
+   "ref_date": "2016-04-14",
+   "adopt_date": "2016-04-14",
+   "in_force_date": "2016-08-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 2 straipsnio 13 dalį ir ją išdėstyti taip: „13. Šiame įstatyme"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2010-12-31",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2016-01-01T00:00:00",
+   "suvestines_id": "yBjXBMeLDI",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2010-12-31",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XII-2427",
+   "dok_nr": "XII-2427",
+   "from_article": "2",
+   "target_dok": "I-1340",
+   "target_did": "TAR.D66F6A760DE7",
+   "keys": [
+    "2"
+   ],
+   "part": "23",
+   "count": 1,
+   "ref_date": "2016-06-16",
+   "adopt_date": "2016-06-16",
+   "in_force_date": "2017-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    " proporcingumo, skaidrumo, objektyvumo, aiškumo ir nedviprasmiškumo principų laikymąsi.“ 2. Buvusią 2 straipsnio 23 dalį laikyti 24 dalimi. 3. Pakeisti 2 straip"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-05-01T00:00:00",
+   "suvestines_id": "bmgNGzuxum",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-05-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "renumbering_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XII-2427",
+   "dok_nr": "XII-2427",
+   "from_article": "2",
+   "target_dok": "I-1340",
+   "target_did": "TAR.D66F6A760DE7",
+   "keys": [
+    "2"
+   ],
+   "part": "24",
+   "count": 1,
+   "ref_date": "2016-06-16",
+   "adopt_date": "2016-06-16",
+   "in_force_date": "2017-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "edviprasmiškumo principų laikymąsi.“ 2. Buvusią 2 straipsnio 23 dalį laikyti 24 dalimi. 3. Pakeisti 2 straipsnio 24 dalį ir ją išdėstyti taip: „24. Kitos šiame "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-05-01T00:00:00",
+   "suvestines_id": "bmgNGzuxum",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-05-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "renumbering_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XII-2430",
+   "dok_nr": "XII-2430",
+   "from_article": "2",
+   "target_dok": "I-1593",
+   "target_did": "TAR.E9CE9C91C255",
+   "keys": [
+    "4"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2018-06-06",
+   "adopt_date": "2016-06-16",
+   "in_force_date": "2016-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusiu galios 4 straipsnio 1 dalies 2 punktą."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2016-09-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2016-04-27T00:00:00",
+   "suvestines_id": "xVUBPTzIOm",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XII-2488",
+   "dok_nr": "XII-2488",
+   "from_article": "2",
+   "target_dok": "IX-2152",
+   "target_did": "TAR.6EA8AC8A483B",
+   "keys": [
+    "4"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2016-06-23",
+   "adopt_date": "2016-06-23",
+   "in_force_date": "2016-11-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 4 straipsnio 1 dalies 1 punktą ir jį išdėstyti taip: „1) nedis"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2011-10-08",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-11-01T00:00:00",
+   "suvestines_id": "tymrsNBQHt",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "unnumbered_convention",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XII-2489",
+   "dok_nr": "XII-2489",
+   "from_article": "15",
+   "target_dok": "VIII-723",
+   "target_did": "TAR.15C705E93776",
+   "keys": [
+    "64"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2016-06-23",
+   "adopt_date": "2016-06-23",
+   "in_force_date": "2016-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "yje išdėstytos Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 64 straipsnio 1 dalies nuostata taikoma po 2016 m. liepos 1 "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "64": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "4-1",
+      "4-2",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-04-21",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2016-01-01T00:00:00",
+   "suvestines_id": "uYEmAWebFY",
+   "adoption_edition_articles": {
+    "64": {
+     "placeholder": true,
+     "repeal_date": "2015-04-21",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "transitional_application",
+   "reason": "art64 part1 text in adoption DOCX is \"Neteko galios nuo 2015-04-21\"; citing sentence is a transitional cohort clause"
+  },
+  {
+   "act": "XII-2609",
+   "dok_nr": "XII-2609",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "29-2",
+   "count": 1,
+   "ref_date": "2016-09-14",
+   "adopt_date": "2016-09-14",
+   "in_force_date": "2017-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "dalyvis), ar vadovui – gauti leidimą gyventi Lietuvos Respublikoje.“ 3. Pripažinti netekusia galios 2 straipsnio 29-2 dalį. 4. Pakeisti 2 straipsnio 31 dalį ir "
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2016-01-01T00:00:00",
+   "suvestines_id": "lcikgdyiNN",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XII-2695",
+   "dok_nr": "XII-2695",
+   "from_article": "6",
+   "target_dok": "IX-2112",
+   "target_did": "TAR.3EB34933E485",
+   "keys": [
+    "87"
+   ],
+   "part": "14",
+   "count": 1,
+   "ref_date": "2016-11-03",
+   "adopt_date": "2016-11-03",
+   "in_force_date": "2017-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 87 straipsnio 14 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "87": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "2",
+      "3",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2016-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2016-10-01T00:00:00",
+   "suvestines_id": "LVRJfoSRDy",
+   "adoption_edition_articles": {
+    "87": {
+     "placeholder": true,
+     "repeal_date": "2016-01-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-101",
+   "dok_nr": "XIII-101",
+   "from_article": "1",
+   "target_dok": "VIII-1682",
+   "target_did": "TAR.29EEB33AFCD0",
+   "keys": [
+    "29"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2016-12-15",
+   "adopt_date": "2016-12-15",
+   "in_force_date": "2016-12-24",
+   "source_file": "amending",
+   "ctxs": [
+    " suma turi būti sukaupta ne vėliau kaip iki 2028 m. sausio 1 d. 9. Centrinių kredito unijų įstatymo 29 straipsnio 3 dalies nuostata dėl minimalaus pagrindinio p"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "29": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2015-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-12-03T00:00:00",
+   "suvestines_id": "eHUBGaJFFw",
+   "adoption_edition_articles": {
+    "29": {
+     "placeholder": true,
+     "repeal_date": "2015-05-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "same_law_restoration",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIII-102",
+   "dok_nr": "XIII-102",
+   "from_article": "1",
+   "target_dok": "I-796",
+   "target_did": "TAR.DE0B1FF26D01",
+   "keys": [
+    "2",
+    "4",
+    "5",
+    "9",
+    "10",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "18",
+    "22",
+    "23",
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "42",
+    "45",
+    "47",
+    "52",
+    "53",
+    "58",
+    "61",
+    "62",
+    "64",
+    "65",
+    "70",
+    "74"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2016-12-15",
+   "adopt_date": "2016-12-15",
+   "in_force_date": "2016-12-24",
+   "source_file": "amending",
+   "ctxs": [
+    "o dienos.“ 29. Pripažinti netekusiomis galios Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 4, 5, 9, 10, 12, 13, 14, 15, 16, 18, 22, 23, 24, 26, 27, "
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "1-1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "9": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "12": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "13": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "16": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "23": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "26": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "27": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "28": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "29": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "32": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "33": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "34": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "35": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "36": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "38": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "39": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "42": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "45": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "47": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "52": {
+     "placeholder": true,
+     "repeal_date": "2023-01-01",
+     "parts": []
+    },
+    "53": {
+     "placeholder": true,
+     "repeal_date": "2023-01-01",
+     "parts": []
+    },
+    "58": {
+     "placeholder": true,
+     "repeal_date": "2018-06-15",
+     "parts": []
+    },
+    "61": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "62": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "64": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    "65": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "70": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "74": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2023-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2015-12-03T00:00:00",
+   "suvestines_id": "ucXwkNxJrH",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    },
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2014-11-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+     ]
+    },
+    "10": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "12": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "13": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+     ]
+    },
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2014-08-05",
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "18": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "23": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "26": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "27": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+     ]
+    },
+    "28": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    },
+    "29": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "30": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+     ]
+    },
+    "32": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "33": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "34": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "35": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "36": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "38": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "39": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "42": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    "45": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "47": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "52": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "53": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "58": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "61": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    "62": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    "64": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    },
+    "65": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    },
+    "70": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    },
+    "74": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-1376",
+   "dok_nr": "XIII-1376",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2018-06-29",
+   "adopt_date": "2018-06-29",
+   "in_force_date": "2019-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusiu galios 2 straipsnio 3 dalies 10 punktą."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-01-01T00:00:00",
+   "suvestines_id": "vfdoNzDYJN",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-1376",
+   "dok_nr": "XIII-1376",
+   "from_article": "3",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2018-06-29",
+   "adopt_date": "2018-06-29",
+   "in_force_date": "2019-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Šis įstatymas, išskyrus 2 straipsnio 1 dalį, įsigalioja 2019 m. sausio 1 d. 2. Šio įst"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-01-01T00:00:00",
+   "suvestines_id": "vfdoNzDYJN",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-1415",
+   "dok_nr": "XIII-1415",
+   "from_article": "7",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "24"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2019-01-01",
+   "adopt_date": "2018-06-30",
+   "in_force_date": "2019-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 24 straipsnio 1 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2019-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2018-06-29T00:00:00",
+   "suvestines_id": "wyOfdmCoRT",
+   "adoption_edition_articles": {
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-1456",
+   "dok_nr": "XIII-1456",
+   "from_article": "23",
+   "target_dok": "VIII-1881",
+   "target_did": "TAR.F57794B7899F",
+   "keys": [
+    "21",
+    "22"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2018-06-30",
+   "adopt_date": "2018-06-30",
+   "in_force_date": "2018-11-01",
+   "source_file": "amending",
+   "ctxs": [
+    " Respublikos elektros energetikos įstatymo 67 straipsnio 7 dalies 3 punkto ir 7-1 dalies nuostatos, 21 ir 22 straipsniai įsigalioja 2019 m. sausio 1 d. 3. Šio į"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "21": {
+     "placeholder": true,
+     "repeal_date": "2015-07-01",
+     "parts": []
+    },
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "2",
+      "3",
+      "3-1",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "9-1",
+      "9-2",
+      "9-3",
+      "9-5",
+      "9-6",
+      "9-7",
+      "9-8"
+     ]
+    }
+   },
+   "repeal_date": "2015-07-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-05-01T00:00:00",
+   "suvestines_id": "lBhYCJQwgT",
+   "adoption_edition_articles": {
+    "21": {
+     "placeholder": true,
+     "repeal_date": "2015-07-01",
+     "parts": []
+    },
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-1481",
+   "dok_nr": "XIII-1481",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2018-09-18",
+   "adopt_date": "2018-09-18",
+   "in_force_date": "2019-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Papildyti 2 straipsnio 3 dalį 13 punktu: „13) Vyriausybės atstovams.“"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-07-06T00:00:00",
+   "suvestines_id": "ktknOuUkRM",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-149",
+   "dok_nr": "XIII-149",
+   "from_article": "1",
+   "target_dok": "IX-1904",
+   "target_did": "TAR.FDF42614DE52",
+   "keys": [
+    "3"
+   ],
+   "part": "8",
+   "count": 1,
+   "ref_date": "2016-12-20",
+   "adopt_date": "2016-12-20",
+   "in_force_date": "2017-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "spublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.“ 2. Pakeisti 3 straipsnio 8 dalį ir ją išdėstyti taip: „8. Nedarbo draudi"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "3": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "repeal_date": "2009-08-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2015-01-01T00:00:00",
+   "suvestines_id": "sAclTEkToy",
+   "adoption_edition_articles": {
+    "3": {
+     "placeholder": true,
+     "repeal_date": "2009-08-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-1858",
+   "dok_nr": "XIII-1858",
+   "from_article": "37",
+   "target_dok": "IX-2152",
+   "target_did": "TAR.6EA8AC8A483B",
+   "keys": [
+    "8"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2019-07-04",
+   "adopt_date": "2018-12-20",
+   "in_force_date": "2019-12-08",
+   "source_file": "amending",
+   "ctxs": [
+    "20 ir 26 dalis, 2 straipsnio 2 dalį, 3 straipsnį, 6 straipsnio 1, 4, 5, 7 ir 11 dalis, 7 straipsnį, 8 straipsnio 1–6 dalis, 9 straipsnį, 10 straipsnio 3, 4, 7–1"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "8": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": []
+    }
+   },
+   "repeal_date": "2011-10-08",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-01-01T00:00:00",
+   "suvestines_id": "PxRbJBJexa",
+   "adoption_edition_articles": {
+    "8": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": []
+    }
+   },
+   "same_law_created": true,
+   "verdict": "entry_into_force_list",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIII-1864",
+   "dok_nr": "XIII-1864",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "11-2",
+   "count": 1,
+   "ref_date": "2018-12-20",
+   "adopt_date": "2018-12-20",
+   "in_force_date": "2019-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 2 straipsnio 11-2 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2018-10-01T00:00:00",
+   "suvestines_id": "gvpRIHJotX",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-1972",
+   "dok_nr": "XIII-1972",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2019-02-14",
+   "adopt_date": "2019-02-14",
+   "in_force_date": "2019-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 2 straipsnio 3 dalies 9 punktą ir jį išdėstyti taip: „9) Seimo"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2019-01-01T00:00:00",
+   "suvestines_id": "MFMoqXMUNt",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-2017",
+   "dok_nr": "XIII-2017",
+   "from_article": "11",
+   "target_dok": "XI-1375",
+   "target_did": "TAR.FC7AB69BE291",
+   "keys": [
+    "54"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2019-03-21",
+   "adopt_date": "2019-03-21",
+   "in_force_date": "2019-06-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 54 straipsnio 2 dalies 4 punktą ir jį išdėstyti taip: „4) priem"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "54": {
+     "placeholder": true,
+     "repeal_date": "2022-04-08",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-04-08",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2019-01-01T00:00:00",
+   "suvestines_id": "jrjOibtlJf",
+   "adoption_edition_articles": {
+    "54": {
+     "placeholder": true,
+     "repeal_date": "2017-11-01",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "XIII-219",
+   "dok_nr": "XIII-219",
+   "from_article": "5",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "57"
+   ],
+   "part": "5",
+   "count": 1,
+   "ref_date": "2017-03-14",
+   "adopt_date": "2017-03-14",
+   "in_force_date": "2017-05-01",
+   "source_file": "amending",
+   "ctxs": [
+    "us metus, išskyrus užsienietį, kuris atvyksta dirbti kaip stažuotojas ar praktikantas.“ 3. Pakeisti 57 straipsnio 5 dalį ir ją išdėstyti taip: „5. Leidimo dirbt"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "57": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "repeal_date": "2017-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2017-01-01T00:00:00",
+   "suvestines_id": "YoysBPamaM",
+   "adoption_edition_articles": {
+    "57": {
+     "placeholder": true,
+     "repeal_date": "2017-01-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-2254",
+   "dok_nr": "XIII-2254",
+   "from_article": "4",
+   "target_dok": "IX-2152",
+   "target_did": "TAR.6EA8AC8A483B",
+   "keys": [
+    "8"
+   ],
+   "part": null,
+   "count": 3,
+   "ref_date": "2019-06-27",
+   "adopt_date": "2019-06-27",
+   "in_force_date": "2019-07-04",
+   "source_file": "amending",
+   "ctxs": [
+    "20 ir 26 dalis, 2 straipsnio 2 dalį, 3 straipsnį, 6 straipsnio 1, 4, 5, 7 ir 11 dalis, 7 straipsnį, 8 straipsnio 1–6 dalis, 9 straipsnį, 10 straipsnio 3, 4, 7–1",
+    "2. Šio įstatymo 1 straipsnio 5, 6, 13 ir 26 dalys, 2 straipsnio 2 dalis, 6 straipsnio 1 ir 7 dalys, 8 straipsnio 1–6 dalys, 11 straipsnis, 21 straipsnio 1 dalis",
+    "jimo galiojusio Lietuvos Respublikos geležinkelių transporto kodekso reikalavimais. 9. Šio įstatymo 8 straipsnio 1 ir 2 dalyse išdėstytuose Lietuvos Respublikos"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "8": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": []
+    }
+   },
+   "repeal_date": "2011-10-08",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2019-06-01T00:00:00",
+   "suvestines_id": "ysgHXwWcQq",
+   "adoption_edition_articles": {
+    "8": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-2264",
+   "dok_nr": "XIII-2264",
+   "from_article": "19",
+   "target_dok": "IX-994",
+   "target_did": "TAR.A0A0CCC6B997",
+   "keys": [
+    "108",
+    "110"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2020-07-01",
+   "adopt_date": "2019-06-27",
+   "in_force_date": "2019-07-06",
+   "source_file": "amending",
+   "ctxs": [
+    "jų teisės ir pareigos 1. Areštą atliekantys nuteistieji turi šio Kodekso 11–15, 100, 101, 105, 106, 108–110 straipsniuose nustatytas teises ir pareigas. 2. Areš"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "108": {
+     "absent_current": true
+    },
+    "110": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2019-04-03T00:00:00",
+   "suvestines_id": "JkHyrHuQvG",
+   "adoption_edition_articles": {
+    "108": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "110": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction"
+  },
+  {
+   "act": "XIII-2264",
+   "dok_nr": "XIII-2264",
+   "from_article": "45",
+   "target_dok": "IX-994",
+   "target_did": "TAR.A0A0CCC6B997",
+   "keys": [
+    "110"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2020-07-01",
+   "adopt_date": "2019-06-27",
+   "in_force_date": "2019-07-06",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pripažinti netekusiu galios 110 straipsnio 1 dalies 4 punktą. 2. Pakeisti 110 straipsnio 2 d"
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "110": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2019-04-03T00:00:00",
+   "suvestines_id": "JkHyrHuQvG",
+   "adoption_edition_articles": {
+    "110": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-2264",
+   "dok_nr": "XIII-2264",
+   "from_article": "45",
+   "target_dok": "IX-994",
+   "target_did": "TAR.A0A0CCC6B997",
+   "keys": [
+    "110"
+   ],
+   "part": "2",
+   "count": 2,
+   "ref_date": "2020-07-01",
+   "adopt_date": "2019-06-27",
+   "in_force_date": "2019-07-06",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pripažinti netekusiu galios 110 straipsnio 1 dalies 4 punktą. 2. Pakeisti 110 straipsnio 2 dalies 3 punktą ir jį išdėstyti taip: „3) varto",
+    "gatus, taip pat vartoti be gydytojo leidimo medikamentus, naudoti toksines priemones;“. 3. Pakeisti 110 straipsnio 2 dalies 4 punktą ir jį išdėstyti taip: „4) p"
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "110": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2019-04-03T00:00:00",
+   "suvestines_id": "JkHyrHuQvG",
+   "adoption_edition_articles": {
+    "110": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-2338",
+   "dok_nr": "XIII-2338",
+   "from_article": "28",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "20"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2020-11-21",
+   "adopt_date": "2019-07-16",
+   "in_force_date": "2019-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    " Lietuvos Respublikos darbo rinkos poreikius, jeigu nėra išnaudota kvota, 13, 16 ir 19 straipsnius, 20 straipsnio 2 ir 4 dalis, 29 straipsnį ir šio straipsnio 1"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "20": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2019-07-01T00:00:00",
+   "suvestines_id": "BtLUSJVLWm",
+   "adoption_edition_articles": {
+    "20": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-2661",
+   "dok_nr": "XIII-2661",
+   "from_article": "13",
+   "target_dok": "VIII-1897",
+   "target_did": "TAR.8FBB384266D1",
+   "keys": [
+    "39"
+   ],
+   "part": "8",
+   "count": 1,
+   "ref_date": "2019-12-12",
+   "adopt_date": "2019-12-12",
+   "in_force_date": "2020-05-01",
+   "source_file": "amending",
+   "ctxs": [
+    "ančius atlikti atitinkamos laivų priešgaisrinių priemonių įrangos patikrą ar remontą.“ 2. Papildyti 39 straipsnio 8 dalį 6 punktu: „6) užtikrinti, kad terminala"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "39": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   },
+   "repeal_date": "2019-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2019-01-01T00:00:00",
+   "suvestines_id": "kzuBvgfnrI",
+   "adoption_edition_articles": {
+    "39": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-2670",
+   "dok_nr": "XIII-2670",
+   "from_article": "2",
+   "target_dok": "I-1593",
+   "target_did": "TAR.E9CE9C91C255",
+   "keys": [
+    "4"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2019-12-12",
+   "adopt_date": "2019-12-12",
+   "in_force_date": "2020-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 4 straipsnio 2 dalies 3 punktą ir jį išdėstyti taip: „3) ištar"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2016-09-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2019-01-01T00:00:00",
+   "suvestines_id": "bfcEJtlpfo",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2016-09-01",
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-268",
+   "dok_nr": "XIII-268",
+   "from_article": "1",
+   "target_dok": "IX-2152",
+   "target_did": "TAR.6EA8AC8A483B",
+   "keys": [
+    "4"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2017-03-30",
+   "adopt_date": "2017-03-30",
+   "in_force_date": "2017-04-08",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 4 straipsnio 1 dalį ir ją išdėstyti taip: „1. Geležinkelių tra"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2011-10-08",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2017-01-01T00:00:00",
+   "suvestines_id": "PRmYEeFixA",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2011-10-08",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "unnumbered_convention",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIII-2869",
+   "dok_nr": "XIII-2869",
+   "from_article": "39",
+   "target_dok": "XI-1375",
+   "target_did": "TAR.FC7AB69BE291",
+   "keys": [
+    "15"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2020-04-28",
+   "adopt_date": "2020-04-28",
+   "in_force_date": "2020-05-31",
+   "source_file": "amending",
+   "ctxs": [
+    "tymas, išskyrus 1 straipsnį, 2 straipsnio 1, 2, 4, 6, 10–14 dalis, 5 ir 6 straipsnius, 8 straipsnį, 15 straipsnio 1 dalį, 22, 23, 24, 26, 27, 29–35, 38 straipsn"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2019-05-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2019-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-01-01T00:00:00",
+   "suvestines_id": "NslcvCFOSO",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2019-05-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-2972",
+   "dok_nr": "XIII-2972",
+   "from_article": "6",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "16"
+   ],
+   "part": "4",
+   "count": 1,
+   "ref_date": "2020-05-21",
+   "adopt_date": "2020-05-21",
+   "in_force_date": "2020-12-01",
+   "source_file": "amending",
+   "ctxs": [
+    "rkos supaprastinimo numatytais atvejais nagrinėjimą; 12) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 13) "
+   ],
+   "ctx_class": "wrong_target_eu_visa_code",
+   "target_current": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-02-01T00:00:00",
+   "suvestines_id": "WRLrMiWQiT",
+   "adoption_edition_articles": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "wrong_target_eu_visa_code"
+  },
+  {
+   "act": "XIII-2972",
+   "dok_nr": "XIII-2972",
+   "from_article": "6",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "16"
+   ],
+   "part": "5",
+   "count": 2,
+   "ref_date": "2020-05-21",
+   "adopt_date": "2020-05-21",
+   "in_force_date": "2020-12-01",
+   "source_file": "amending",
+   "ctxs": [
+    "straipsnio 4 dalyje numatytais atvejais nagrinėjimą; 13) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 5 dalyje numatytais atvejais, kai prašymus pat",
+    "stybė Lietuvos Respublikos piliečiams taiko ne mažiau palankias sąlygas, negu numatyta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 14) prašymų išduoti Šen"
+   ],
+   "ctx_class": "wrong_target_eu_visa_code",
+   "target_current": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-02-01T00:00:00",
+   "suvestines_id": "WRLrMiWQiT",
+   "adoption_edition_articles": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "wrong_target_eu_visa_code"
+  },
+  {
+   "act": "XIII-2972",
+   "dok_nr": "XIII-2972",
+   "from_article": "6",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "16"
+   ],
+   "part": "6",
+   "count": 1,
+   "ref_date": "2020-05-21",
+   "adopt_date": "2020-05-21",
+   "in_force_date": "2020-12-01",
+   "source_file": "amending",
+   "ctxs": [
+    "ta Vizų kodekso 16 straipsnio 5 dalyje, nagrinėjimą; 14) prašymų išduoti Šengeno vizas Vizų kodekso 16 straipsnio 6 dalyje numatytais atvejais nagrinėjimą konsu"
+   ],
+   "ctx_class": "wrong_target_eu_visa_code",
+   "target_current": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-02-01T00:00:00",
+   "suvestines_id": "WRLrMiWQiT",
+   "adoption_edition_articles": {
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "wrong_target_eu_visa_code"
+  },
+  {
+   "act": "XIII-3023",
+   "dok_nr": "XIII-3023",
+   "from_article": "23",
+   "target_dok": "IX-994",
+   "target_did": "TAR.A0A0CCC6B997",
+   "keys": [
+    "110"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2020-06-04",
+   "adopt_date": "2020-06-04",
+   "in_force_date": "2020-06-20",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 110 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) pasib"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "110": {
+     "absent_current": true
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-05-01T00:00:00",
+   "suvestines_id": "jFINozQnka",
+   "adoption_edition_articles": {
+    "110": {
+     "placeholder": true,
+     "repeal_date": "2019-07-06",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-3025",
+   "dok_nr": "XIII-3025",
+   "from_article": "16",
+   "target_dok": "I-1175",
+   "target_did": "TAR.11A8B08A7405",
+   "keys": [
+    "32"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2020-06-04",
+   "adopt_date": "2020-06-04",
+   "in_force_date": "2020-06-20",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 32 straipsnio 1 dalies 5 punktą ir jį išdėstyti taip: „5) pasib"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "32": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-01-01T00:00:00",
+   "suvestines_id": "znDCuALbMX",
+   "adoption_edition_articles": {
+    "32": {
+     "placeholder": true,
+     "repeal_date": "2019-07-06",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-3025",
+   "dok_nr": "XIII-3025",
+   "from_article": "16",
+   "target_dok": "I-1175",
+   "target_did": "TAR.11A8B08A7405",
+   "keys": [
+    "32"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2020-06-04",
+   "adopt_date": "2020-06-04",
+   "in_force_date": "2020-06-20",
+   "source_file": "amending",
+   "ctxs": [
+    ") pasibaigus pasivaikščiojimui ir pasimatymui, sutvarkyti tam skirtą vietą ar patalpą.“ 2. Pakeisti 32 straipsnio 3 dalį ir ją išdėstyti taip: „3. Suimtiesiems "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "32": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2019-07-06",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-01-01T00:00:00",
+   "suvestines_id": "znDCuALbMX",
+   "adoption_edition_articles": {
+    "32": {
+     "placeholder": true,
+     "repeal_date": "2019-07-06",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-3390",
+   "dok_nr": "XIII-3390",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "20"
+   ],
+   "part": "4",
+   "count": 1,
+   "ref_date": "2020-11-10",
+   "adopt_date": "2020-11-10",
+   "in_force_date": "2020-11-21",
+   "source_file": "amending",
+   "ctxs": [
+    "ti 28 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio įstatymo 8 straipsnio 2 dalis, 16 straipsnis, 20 straipsnio 4 dalis įsigalioja Jungtinės Didžiosios Britan"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "20": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-02-01T00:00:00",
+   "suvestines_id": "WRLrMiWQiT",
+   "adoption_edition_articles": {
+    "20": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIII-3412",
+   "dok_nr": "XIII-3412",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "17-1",
+   "count": 1,
+   "ref_date": "2020-11-10",
+   "adopt_date": "2020-11-10",
+   "in_force_date": "2021-03-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėlių "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-02-01T00:00:00",
+   "suvestines_id": "WRLrMiWQiT",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-382",
+   "dok_nr": "XIII-382",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "17-1",
+   "count": 1,
+   "ref_date": "2017-05-25",
+   "adopt_date": "2017-05-25",
+   "in_force_date": "2017-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    " perkeliamam įmonės viduje užsieniečiui – gauti leidimą gyventi Lietuvos Respublikoje.“ 2. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2017-05-01T00:00:00",
+   "suvestines_id": "XzNthKlcec",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIII-899",
+   "dok_nr": "XIII-899",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2017-12-19",
+   "adopt_date": "2017-12-19",
+   "in_force_date": "2018-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusiu galios 2 straipsnio 3 dalies 1 punktą."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2017-12-14T00:00:00",
+   "suvestines_id": "FGieFkAYni",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIII-939",
+   "dok_nr": "XIII-939",
+   "from_article": "1",
+   "target_dok": "VIII-1904",
+   "target_did": "TAR.7E60B29052C0",
+   "keys": [
+    "2"
+   ],
+   "part": "3",
+   "count": 2,
+   "ref_date": "2017-12-19",
+   "adopt_date": "2017-12-19",
+   "in_force_date": "2018-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 2 straipsnio 3 dalies 8 punktą ir jį išdėstyti taip: „8) Seimo",
+    "jų tyrimų tarnybos direktorių ir jo pavaduotojus) bei pareigūnams;“. 2. Pripažinti netekusiu galios 2 straipsnio 3 dalies 12 punktą."
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-11-15",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2017-12-14T00:00:00",
+   "suvestines_id": "FGieFkAYni",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2008-11-15",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIV-114",
+   "dok_nr": "XIV-114",
+   "from_article": "1",
+   "target_dok": "I-480",
+   "target_did": "TAR.522B3E415B52",
+   "keys": [
+    "14",
+    "15",
+    "16"
+   ],
+   "part": null,
+   "count": 2,
+   "ref_date": "2020-12-22",
+   "adopt_date": "2020-12-22",
+   "in_force_date": "2020-12-29",
+   "source_file": "amending",
+   "ctxs": [
+    ". Pakeisti 38 straipsnio 2 dalį ir ją išdėstyti taip: „2. Šio įstatymo 10 straipsnio 2, 3, 4 dalys, 14, 15, 16 straipsniai įsigalioja 2022 m. sausio 1 d.“ 2. Pa",
+    ". Pakeisti 38 straipsnio 5 dalį ir ją išdėstyti taip: „5. Šio įstatymo 10 straipsnio 2, 3, 4 dalys, 14, 15, 16 straipsniai taikomi asmenims, dalyvaujantiems pre"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2012-07-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2020-06-30T00:00:00",
+   "suvestines_id": "depwbUlTtd",
+   "adoption_edition_articles": {
+    "14": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "15": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "16": {
+     "placeholder": true,
+     "repeal_date": "2012-07-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-1258",
+   "dok_nr": "XIV-1258",
+   "from_article": "2",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "9"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2022-06-30",
+   "adopt_date": "2022-06-30",
+   "in_force_date": "2022-07-16",
+   "source_file": "amending",
+   "ctxs": [
+    "ip: „2. Šio įstatymo 3 straipsnio 2 dalis, 4 straipsnis, 5 straipsnio 2 dalis, 6, 7, 8 straipsniai, 9 straipsnio 2 dalis, 10 ir 11 straipsniai, 12 straipsnio 2,"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-05-01T00:00:00",
+   "suvestines_id": "FKRczKchyz",
+   "adoption_edition_articles": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-1262",
+   "dok_nr": "XIV-1262",
+   "from_article": "3",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "9"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2022-06-30",
+   "adopt_date": "2022-06-30",
+   "in_force_date": "2022-07-15",
+   "source_file": "amending",
+   "ctxs": [
+    "io 6 dalį, įsigalioja 2022 m. sausio 1 d.“ 2. Papildyti 16 straipsnį 1-2 dalimi: „1-2. Šio įstatymo 9 straipsnio 1 dalis įsigalioja 2023 m. sausio 1 d.“ 3. Pake"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-05-01T00:00:00",
+   "suvestines_id": "FKRczKchyz",
+   "adoption_edition_articles": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": true,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-1262",
+   "dok_nr": "XIV-1262",
+   "from_article": "3",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "9"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2022-06-30",
+   "adopt_date": "2022-06-30",
+   "in_force_date": "2022-07-15",
+   "source_file": "amending",
+   "ctxs": [
+    "ip: „2. Šio įstatymo 3 straipsnio 2 dalis, 4 straipsnis, 5 straipsnio 2 dalis, 6, 7, 8 straipsniai, 9 straipsnio 2 dalis, 10, 11 straipsniai, 12 straipsnio 2, 3"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-05-01T00:00:00",
+   "suvestines_id": "FKRczKchyz",
+   "adoption_edition_articles": {
+    "9": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": true,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-1277",
+   "dok_nr": "XIV-1277",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "17-1",
+   "count": 1,
+   "ref_date": "2022-06-30",
+   "adopt_date": "2022-06-30",
+   "in_force_date": "2022-08-01",
+   "source_file": "amending",
+   "ctxs": [
+    "tvykti į Lietuvos Respublikos teritoriją ir būti joje visą vizos galiojimo laikotarpį.“ 3. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-04-01T00:00:00",
+   "suvestines_id": "CVcLowgsRC",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIV-1697",
+   "dok_nr": "XIV-1697",
+   "from_article": "3",
+   "target_dok": "XI-1375",
+   "target_did": "TAR.FC7AB69BE291",
+   "keys": [
+    "15",
+    "17"
+   ],
+   "part": null,
+   "count": 2,
+   "ref_date": "2022-12-20",
+   "adopt_date": "2022-12-20",
+   "in_force_date": "2022-12-30",
+   "source_file": "amending",
+   "ctxs": [
+    "ir ją išdėstyti taip: „1. Šio įstatymo 2 straipsnio 1 ir 2 dalys, 3 straipsnio 1–4 dalys, 5, 7, 10, 15 ir 17 straipsniai įsigalioja 2022 m. liepos 1 d., kai yra",
+    " registro tvarkytoją apie šio įstatymo 2 straipsnio 1 ir 2 dalių, 3 straipsnio 1–4 dalių, 5, 7, 10, 15 ir 17 straipsnių įsigaliojimo datą po Europos Komisijos p"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2019-05-01",
+     "parts": []
+    },
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "repeal_date": "2019-05-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-11-01T00:00:00",
+   "suvestines_id": "GDllxZkIFo",
+   "adoption_edition_articles": {
+    "15": {
+     "placeholder": true,
+     "repeal_date": "2019-05-01",
+     "parts": []
+    },
+    "17": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-1732",
+   "dok_nr": "XIV-1732",
+   "from_article": "18",
+   "target_dok": "VIII-450",
+   "target_did": "TAR.44FA08A7226F",
+   "keys": [
+    "11"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2023-12-30",
+   "adopt_date": "2022-12-22",
+   "in_force_date": "2023-09-01",
+   "source_file": "amending",
+   "ctxs": [
+    "yti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat k"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "11": {
+     "placeholder": true,
+     "repeal_date": "2023-09-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-09-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2022-06-01T00:00:00",
+   "suvestines_id": "PZauBokXIm",
+   "adoption_edition_articles": {
+    "11": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "same_law_repealer_transitional",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-2059",
+   "dok_nr": "XIV-2059",
+   "from_article": "2",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "16",
+    "18",
+    "19",
+    "21",
+    "23",
+    "24"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2023-06-15",
+   "adopt_date": "2023-06-15",
+   "in_force_date": "2023-06-28",
+   "source_file": "amending",
+   "ctxs": [
+    "2023 m. liepos 1 d.“ 2. Papildyti 29 straipsnį 3-1 dalimi: „3-1. Šio įstatymo 1 straipsnio 1 dalis, 16, 18, 19, 21, 23, 24 straipsniai įsigalioja 2024 m. sausio"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "16": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "18": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": []
+    },
+    "19": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "21": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "23": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "24": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2019-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2023-01-01T00:00:00",
+   "suvestines_id": "IDxVhdBLVF",
+   "adoption_edition_articles": {
+    "16": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "18": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": []
+    },
+    "19": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "21": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "23": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    },
+    "24": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-2059",
+   "dok_nr": "XIV-2059",
+   "from_article": "2",
+   "target_dok": "XI-242",
+   "target_did": "TAR.C595FF45F869",
+   "keys": [
+    "22",
+    "25"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2023-06-15",
+   "adopt_date": "2023-06-15",
+   "in_force_date": "2023-06-28",
+   "source_file": "amending",
+   "ctxs": [
+    " Pakeisti 29 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio įstatymo 1 straipsnio 2 dalis, 17, 20, 22 ir 25 straipsniai įsigalioja 2023 m. liepos 1 d.“ 2. Papi"
+   ],
+   "ctx_class": "entry_into_force_list",
+   "target_current": {
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "25": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2019-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2023-01-01T00:00:00",
+   "suvestines_id": "IDxVhdBLVF",
+   "adoption_edition_articles": {
+    "22": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    "25": {
+     "placeholder": true,
+     "repeal_date": "2019-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-2312",
+   "dok_nr": "XIV-2312",
+   "from_article": "1",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "4"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2023-12-05",
+   "adopt_date": "2023-12-05",
+   "in_force_date": "2023-12-15",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2023-11-22T00:00:00",
+   "suvestines_id": "UVCBwLGCoe",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-2406",
+   "dok_nr": "XIV-2406",
+   "from_article": "2",
+   "target_dok": "VIII-450",
+   "target_did": "TAR.44FA08A7226F",
+   "keys": [
+    "11"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2023-12-19",
+   "adopt_date": "2023-12-19",
+   "in_force_date": "2023-12-30",
+   "source_file": "amending",
+   "ctxs": [
+    "yti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat k"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "11": {
+     "placeholder": true,
+     "repeal_date": "2023-09-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-09-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2023-09-01T00:00:00",
+   "suvestines_id": "oGOZgxBayP",
+   "adoption_edition_articles": {
+    "11": {
+     "placeholder": true,
+     "repeal_date": "2023-09-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "excluded_promoted": true,
+   "verdict": "excluded_already_promoted",
+   "reason": "LT-012"
+  },
+  {
+   "act": "XIV-2673",
+   "dok_nr": "XIV-2673",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "17-1",
+   "count": 1,
+   "ref_date": "2024-05-30",
+   "adopt_date": "2024-05-30",
+   "in_force_date": "2025-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "espublikoje.“ 4. Buvusią 2 straipsnio 14-1 dalį laikyti 14-3 dalimi. 5. Pripažinti netekusia galios 2 straipsnio 17-1 dalį. 6. Papildyti 2 straipsnį nauja 23-1 "
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-01-01T00:00:00",
+   "suvestines_id": "DokonckEON",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIV-2673",
+   "dok_nr": "XIV-2673",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "25-1",
+   "count": 1,
+   "ref_date": "2024-05-30",
+   "adopt_date": "2024-05-30",
+   "in_force_date": "2025-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "s 2 straipsnio 23-1–23-3dalis laikyti atitinkamai 23-2–23-4 dalimis. 8. Pripažinti netekusia galios 2 straipsnio 25-1 dalį. 9. Pakeisti 2 straipsnio 31 dalį ir "
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-01-01T00:00:00",
+   "suvestines_id": "DokonckEON",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIV-2729",
+   "dok_nr": "XIV-2729",
+   "from_article": "3",
+   "target_dok": "I-1593",
+   "target_did": "TAR.E9CE9C91C255",
+   "keys": [
+    "4"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2025-12-31",
+   "adopt_date": "2024-06-13",
+   "in_force_date": "2024-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Papildyti 4 straipsnio 2 dalį 6 punktu: „6) ne mažiau kaip 90 dienų daly"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2016-09-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2021-01-01T00:00:00",
+   "suvestines_id": "TkjJcPWAwX",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2016-09-01",
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIV-2783",
+   "dok_nr": "XIV-2783",
+   "from_article": "29",
+   "target_dok": "XI-329",
+   "target_did": "TAR.B77E00EAEBEB",
+   "keys": [
+    "23"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2024-06-20",
+   "adopt_date": "2024-06-20",
+   "in_force_date": "2024-07-15",
+   "source_file": "amending",
+   "ctxs": [
+    " vieta); 2) bylos dėl ekonominės sankcijos skyrimo nagrinėjimo vieta, data, laikas; 3) šio įstatymo 23 straipsnio 1 dalies 1 punkte nurodyti pažeidėjo duomenys;"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "23": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "repeal_date": "2021-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2022-01-01T00:00:00",
+   "suvestines_id": "pqxZcHXmPh",
+   "adoption_edition_articles": {
+    "23": {
+     "placeholder": true,
+     "repeal_date": "2021-01-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "unnumbered_convention",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-2784",
+   "dok_nr": "XIV-2784",
+   "from_article": "41",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "13"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-06-20",
+   "adopt_date": "2024-06-20",
+   "in_force_date": "2024-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Šis įstatymas, išskyrus 2 straipsnį, 6 straipsnio 3, 5 ir 7 dalis, 7, 10 straipsnį, 13 straipsnio 1, 2, 5 ir 7 dalis, 16, 17, 18 ir 22 straipsnius,"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "13": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2013-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-06-08T00:00:00",
+   "suvestines_id": "WilLbwTXqI",
+   "adoption_edition_articles": {
+    "13": {
+     "placeholder": true,
+     "repeal_date": "2013-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-2935",
+   "dok_nr": "XIV-2935",
+   "from_article": "1",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "4"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-07-16",
+   "adopt_date": "2024-07-16",
+   "in_force_date": "2024-07-26",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-07-01T00:00:00",
+   "suvestines_id": "DTdFDyXcQY",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XIV-3023",
+   "dok_nr": "XIV-3023",
+   "from_article": "1",
+   "target_dok": "XI-2000",
+   "target_did": "TAR.4CF08CA2BA45",
+   "keys": [
+    "13"
+   ],
+   "part": "5",
+   "count": 1,
+   "ref_date": "2024-10-15",
+   "adopt_date": "2024-10-15",
+   "in_force_date": "2024-10-25",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 13 straipsnio 5 dalį ir ją išdėstyti taip: „5. Šio įstatymo 9 s"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "13": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2020-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-04-24T00:00:00",
+   "suvestines_id": "RLFRIKGlup",
+   "adoption_edition_articles": {
+    "13": {
+     "placeholder": true,
+     "repeal_date": "2020-01-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XIV-3033",
+   "dok_nr": "XIV-3033",
+   "from_article": "1",
+   "target_dok": "VIII-1968",
+   "target_did": "TAR.2B866DFF7D43",
+   "keys": [
+    "37",
+    "45"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-10-15",
+   "adopt_date": "2024-10-15",
+   "in_force_date": "2024-10-24",
+   "source_file": "amending",
+   "ctxs": [
+    "aipsnio 3 dalyje nustatytą taisyklę. 3. Šio įstatymo 5, 6, 7, 8, 9, 10, 11, 12, 19, 22, 23, 26, 27, 37 ir 45 straipsnių nuostatos tiek, kiek jos lengvina asmenų"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "45": {
+     "placeholder": true,
+     "repeal_date": "2011-07-05",
+     "parts": []
+    }
+   },
+   "repeal_date": "2011-07-05",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-06-14T00:00:00",
+   "suvestines_id": "YStPNuBKfm",
+   "adoption_edition_articles": {
+    "37": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    },
+    "45": {
+     "placeholder": true,
+     "repeal_date": "2011-07-05",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "wrong_target_self_reference",
+   "reason": "\"Šio įstatymo 5,6,...,37 ir 45 straipsnių\" = citing act own arts, misresolved to VIII-1968"
+  },
+  {
+   "act": "XIV-3128",
+   "dok_nr": "XIV-3128",
+   "from_article": "1",
+   "target_dok": "X-709",
+   "target_did": "TAR.FF33B3BF23DD",
+   "keys": [
+    "2"
+   ],
+   "part": "63",
+   "count": 1,
+   "ref_date": "2024-11-12",
+   "adopt_date": "2024-11-12",
+   "in_force_date": "2025-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pripažinti netekusia galios 2 straipsnio 63 dalį. 2. Pripažinti netekusia galios 2 straips"
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "13-1",
+      "14",
+      "15",
+      "16",
+      "16-1",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "20-1",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "24",
+      "24-1",
+      "24-2",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "28",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "3-1",
+      "3-2",
+      "30",
+      "30-1",
+      "30-2",
+      "30-3",
+      "30-4",
+      "30-5",
+      "30-6",
+      "31",
+      "31-1",
+      "31-2",
+      "32",
+      "33",
+      "33-1",
+      "34",
+      "34-1",
+      "35",
+      "36",
+      "37",
+      "38",
+      "38-1",
+      "39",
+      "4",
+      "40",
+      "41",
+      "41-1",
+      "41-2",
+      "41-3",
+      "42",
+      "43",
+      "44",
+      "45",
+      "45-1",
+      "45-2",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "54-1",
+      "54-2",
+      "54-3",
+      "55",
+      "56",
+      "57",
+      "57-1",
+      "58",
+      "59",
+      "6",
+      "60",
+      "60-1",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "67-1",
+      "67-2",
+      "68",
+      "68-1",
+      "69",
+      "69-1",
+      "69-2",
+      "69-3",
+      "7",
+      "70",
+      "71",
+      "71-1",
+      "72",
+      "72-1",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "8",
+      "8-1",
+      "8-2",
+      "80",
+      "81",
+      "81-1",
+      "82",
+      "83",
+      "9",
+      "9-1"
+     ]
+    }
+   },
+   "repeal_date": "2023-11-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-05-01T00:00:00",
+   "suvestines_id": "jYGuJHFPeY",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2023-11-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIV-3128",
+   "dok_nr": "XIV-3128",
+   "from_article": "1",
+   "target_dok": "X-709",
+   "target_did": "TAR.FF33B3BF23DD",
+   "keys": [
+    "2"
+   ],
+   "part": "64",
+   "count": 1,
+   "ref_date": "2024-11-12",
+   "adopt_date": "2024-11-12",
+   "in_force_date": "2025-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pripažinti netekusia galios 2 straipsnio 63 dalį. 2. Pripažinti netekusia galios 2 straipsnio 64 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "13-1",
+      "14",
+      "15",
+      "16",
+      "16-1",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "20-1",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "24",
+      "24-1",
+      "24-2",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "28",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "3-1",
+      "3-2",
+      "30",
+      "30-1",
+      "30-2",
+      "30-3",
+      "30-4",
+      "30-5",
+      "30-6",
+      "31",
+      "31-1",
+      "31-2",
+      "32",
+      "33",
+      "33-1",
+      "34",
+      "34-1",
+      "35",
+      "36",
+      "37",
+      "38",
+      "38-1",
+      "39",
+      "4",
+      "40",
+      "41",
+      "41-1",
+      "41-2",
+      "41-3",
+      "42",
+      "43",
+      "44",
+      "45",
+      "45-1",
+      "45-2",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "54-1",
+      "54-2",
+      "54-3",
+      "55",
+      "56",
+      "57",
+      "57-1",
+      "58",
+      "59",
+      "6",
+      "60",
+      "60-1",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "67-1",
+      "67-2",
+      "68",
+      "68-1",
+      "69",
+      "69-1",
+      "69-2",
+      "69-3",
+      "7",
+      "70",
+      "71",
+      "71-1",
+      "72",
+      "72-1",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "8",
+      "8-1",
+      "8-2",
+      "80",
+      "81",
+      "81-1",
+      "82",
+      "83",
+      "9",
+      "9-1"
+     ]
+    }
+   },
+   "repeal_date": "2023-11-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-05-01T00:00:00",
+   "suvestines_id": "jYGuJHFPeY",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2023-11-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIV-627",
+   "dok_nr": "XIV-627",
+   "from_article": "3",
+   "target_dok": "VIII-1881",
+   "target_did": "TAR.F57794B7899F",
+   "keys": [
+    "5"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2026-07-16",
+   "adopt_date": "2021-11-11",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 5 straipsnio 1 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2021-09-01T00:00:00",
+   "suvestines_id": "pykcGeGWEY",
+   "adoption_edition_articles": {
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XIV-635",
+   "dok_nr": "XIV-635",
+   "from_article": "60",
+   "target_dok": "IX-2135",
+   "target_did": "TAR.82D8168D3049",
+   "keys": [
+    "63"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2021-11-11",
+   "adopt_date": "2021-11-11",
+   "in_force_date": "2021-12-01",
+   "source_file": "amending",
+   "ctxs": [
+    " radijo dažnių (kanalų) naudojimo terminą, Ryšių reguliavimo tarnyba atsižvelgia į: 1) šio įstatymo 63 straipsnio 3 dalyje nurodytus tikslus; 2) poreikį užtikri"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "63": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2011-08-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2021-08-02T00:00:00",
+   "suvestines_id": "MMYCXVRSng",
+   "adoption_edition_articles": {
+    "63": {
+     "placeholder": true,
+     "repeal_date": "2011-08-01",
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "excluded_promoted": true,
+   "verdict": "excluded_already_promoted",
+   "reason": "LT-011"
+  },
+  {
+   "act": "XIV-785",
+   "dok_nr": "XIV-785",
+   "from_article": "16",
+   "target_dok": "XII-1869",
+   "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "keys": [
+    "591"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-07-01",
+   "adopt_date": "2021-12-16",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "psnio nuostatos netaikomos, jeigu administracinio nusižengimo bylos teisena nutraukiama šio kodekso 591 straipsnio 6 ir 8 punktuose nustatytais pagrindais.“"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "591": {
+     "placeholder": true,
+     "repeal_date": "2023-06-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-06-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2021-12-04T00:00:00",
+   "suvestines_id": "AUETDHDWTS",
+   "adoption_edition_articles": {
+    "591": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-785",
+   "dok_nr": "XIV-785",
+   "from_article": "22",
+   "target_dok": "XII-1869",
+   "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "keys": [
+    "591"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-07-01",
+   "adopt_date": "2021-12-16",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "608 straipsnio 6 dalyje nurodyto nutarimo nutraukti administracinio nusižengimo teiseną šio kodekso 591 straipsnio 1 punkte numatytu pagrindu kopija (nuorašas) "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "591": {
+     "placeholder": true,
+     "repeal_date": "2023-06-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-06-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2021-12-04T00:00:00",
+   "suvestines_id": "AUETDHDWTS",
+   "adoption_edition_articles": {
+    "591": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-785",
+   "dok_nr": "XIV-785",
+   "from_article": "23",
+   "target_dok": "XII-1869",
+   "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "keys": [
+    "591"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-07-01",
+   "adopt_date": "2021-12-16",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "ų atstovai), o šio kodekso 592 straipsnio 5 dalyje nurodytais atvejais – ir prokuroras. Šio kodekso 591 straipsnio 1 punkte nustatytu pagrindu priimtus šio kode"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "591": {
+     "placeholder": true,
+     "repeal_date": "2023-06-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-06-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2021-12-04T00:00:00",
+   "suvestines_id": "AUETDHDWTS",
+   "adoption_edition_articles": {
+    "591": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-785",
+   "dok_nr": "XIV-785",
+   "from_article": "24",
+   "target_dok": "XII-1869",
+   "target_did": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "keys": [
+    "591"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-07-01",
+   "adopt_date": "2021-12-16",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "as atliko administracinio nusižengimo tyrimą, nukentėjusysis (ar jų atstovai), taip pat šio kodekso 591 straipsnio 1 punkte nustatytu pagrindu priimtą šio kodek"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "591": {
+     "placeholder": true,
+     "repeal_date": "2023-06-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2023-06-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2021-12-04T00:00:00",
+   "suvestines_id": "AUETDHDWTS",
+   "adoption_edition_articles": {
+    "591": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "spent_instruction",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XIV-816",
+   "dok_nr": "XIV-816",
+   "from_article": "1",
+   "target_dok": "IX-2206",
+   "target_did": "TAR.42837E5A79DD",
+   "keys": [
+    "2"
+   ],
+   "part": "17-1",
+   "count": 1,
+   "ref_date": "2021-12-23",
+   "adopt_date": "2021-12-23",
+   "in_force_date": "2022-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "likoje ir (arba) socialinių išmokų skyrimas šioms reikmėms, taip pat piniginė pašalpa.“ 2. Pakeisti 2 straipsnio 17-1 dalį ir ją išdėstyti taip: „17-1. Pabėgėli"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "2": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "10",
+      "10-1",
+      "11",
+      "11-1",
+      "11-2",
+      "11-3",
+      "12",
+      "12-1",
+      "13",
+      "14",
+      "14-1",
+      "14-2",
+      "14-3",
+      "15",
+      "15-1",
+      "15-2",
+      "16",
+      "16-1",
+      "17",
+      "17-1",
+      "18",
+      "18-1",
+      "18-2",
+      "18-3",
+      "18-4",
+      "19",
+      "2",
+      "2-1",
+      "20",
+      "21",
+      "22",
+      "23",
+      "23-1",
+      "23-2",
+      "23-3",
+      "23-4",
+      "24",
+      "25",
+      "25-1",
+      "25-2",
+      "26",
+      "27",
+      "27-1",
+      "27-2",
+      "27-3",
+      "27-4",
+      "27-5",
+      "28",
+      "28-1",
+      "28-2",
+      "29",
+      "29-1",
+      "29-2",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "4",
+      "4-1",
+      "5",
+      "6",
+      "6-1",
+      "6-2",
+      "6-3",
+      "6-4",
+      "7",
+      "7-1",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "repeal_date": "2015-12-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2021-08-12T00:00:00",
+   "suvestines_id": "pOWXJDtHoX",
+   "adoption_edition_articles": {
+    "2": {
+     "placeholder": true,
+     "repeal_date": "2015-12-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "extraction_artefact_present_in_docx"
+  },
+  {
+   "act": "XV-111",
+   "dok_nr": "XV-111",
+   "from_article": "4",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "8"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2025-07-01",
+   "adopt_date": "2025-01-14",
+   "in_force_date": "2025-02-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 8 straipsnio 1 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "8": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "repeal_date": "2025-02-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2024-12-13T00:00:00",
+   "suvestines_id": "szagiPxeyt",
+   "adoption_edition_articles": {
+    "8": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XV-155",
+   "dok_nr": "XV-155",
+   "from_article": "25",
+   "target_dok": "IX-751",
+   "target_did": "TAR.ED68997709F5",
+   "keys": [
+    "122"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2025-04-10",
+   "adopt_date": "2025-04-10",
+   "in_force_date": "2025-05-01",
+   "source_file": "amending",
+   "ctxs": [
+    "toje valstybėje narėje buvo patiektos iš kitos valstybės narės įsigytos prekės taikant šio Įstatymo 122 straipsnio 3 dalies nuostatas, ir PVM mokėtojus, kuriems"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "122": {
+     "placeholder": true,
+     "repeal_date": "2008-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2008-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2023-05-01T00:00:00",
+   "suvestines_id": "PPjUIJTMJe",
+   "adoption_edition_articles": {
+    "122": {
+     "placeholder": true,
+     "repeal_date": "2008-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "occurrence_theorem_only_LT007",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XV-33",
+   "dok_nr": "XV-33",
+   "from_article": "1",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "4"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2024-12-05",
+   "adopt_date": "2024-12-05",
+   "in_force_date": "2024-12-13",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2024-07-26T00:00:00",
+   "suvestines_id": "HxoiHMHjLt",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XV-330",
+   "dok_nr": "XV-330",
+   "from_article": "49",
+   "target_dok": "XI-1375",
+   "target_did": "TAR.FC7AB69BE291",
+   "keys": [
+    "65"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2026-05-05",
+   "adopt_date": "2025-06-25",
+   "in_force_date": "2025-07-14",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 65 straipsnio 3 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "65": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "repeal_date": "2017-11-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-06-01T00:00:00",
+   "suvestines_id": "ThekDOYNTF",
+   "adoption_edition_articles": {
+    "65": {
+     "placeholder": true,
+     "repeal_date": "2017-11-01",
+     "parts": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XV-348",
+   "dok_nr": "XV-348",
+   "from_article": "32",
+   "target_dok": "IX-1691",
+   "target_did": "TAR.1F58348F79F7",
+   "keys": [
+    "6"
+   ],
+   "part": "6",
+   "count": 1,
+   "ref_date": "2026-01-01",
+   "adopt_date": "2025-06-26",
+   "in_force_date": "2026-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "kymo dalyvauti pensijų kaupime pagal iki 2025 m. gruodžio 31 d. galiojusią Pensijų kaupimo įstatymo 6 straipsnio 6 dalį procedūros baigiamos vadovaujantis iki 2"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "6": {
+     "placeholder": true,
+     "repeal_date": "2026-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2026-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2024-03-07T00:00:00",
+   "suvestines_id": "rdqDBhkXQs",
+   "adoption_edition_articles": {
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "same_law_repealer_transitional",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XV-348",
+   "dok_nr": "XV-348",
+   "from_article": "5",
+   "target_dok": "IX-1691",
+   "target_did": "TAR.1F58348F79F7",
+   "keys": [
+    "6"
+   ],
+   "part": "6",
+   "count": 1,
+   "ref_date": "2026-01-01",
+   "adopt_date": "2025-06-26",
+   "in_force_date": "2026-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 6 straipsnio 6 dalį ir ją išdėstyti taip: „6. Asmenys, išskyru"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "6": {
+     "placeholder": true,
+     "repeal_date": "2026-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2026-01-01",
+   "adopt_after_repeal": false,
+   "adoption_edition_from": "2024-03-07T00:00:00",
+   "suvestines_id": "rdqDBhkXQs",
+   "adoption_edition_articles": {
+    "6": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "same_law_repealer_transitional",
+   "batch1_adjudicated": true
+  },
+  {
+   "act": "XV-373",
+   "dok_nr": "XV-373",
+   "from_article": "6",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "8"
+   ],
+   "part": "3",
+   "count": 1,
+   "ref_date": "2025-06-30",
+   "adopt_date": "2025-06-30",
+   "in_force_date": "2026-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 8 straipsnio 3 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "8": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "repeal_date": "2025-02-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-02-01T00:00:00",
+   "suvestines_id": "OBayLCvxkX",
+   "adoption_edition_articles": {
+    "8": {
+     "placeholder": true,
+     "repeal_date": "2025-02-01",
+     "parts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XV-374",
+   "dok_nr": "XV-374",
+   "from_article": "3",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "3"
+   ],
+   "part": "2",
+   "count": 1,
+   "ref_date": "2025-06-30",
+   "adopt_date": "2025-06-30",
+   "in_force_date": "2025-07-01",
+   "source_file": "amending",
+   "ctxs": [
+    "Pripažinti netekusia galios 3 straipsnio 2 dalį."
+   ],
+   "ctx_class": "repealer_context",
+   "target_current": {
+    "3": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-02-01T00:00:00",
+   "suvestines_id": "OBayLCvxkX",
+   "adoption_edition_articles": {
+    "3": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "repealer_context"
+  },
+  {
+   "act": "XV-512",
+   "dok_nr": "XV-512",
+   "from_article": "38",
+   "target_dok": "VIII-1881",
+   "target_did": "TAR.F57794B7899F",
+   "keys": [
+    "5"
+   ],
+   "part": "1",
+   "count": 1,
+   "ref_date": "2025-11-13",
+   "adopt_date": "2025-11-13",
+   "in_force_date": "2026-01-01",
+   "source_file": "amending",
+   "ctxs": [
+    " Šis įstatymas, išskyrus 1 straipsnio 5, 6, 7, 8, 9 dalis, 3 straipsnį, 4 straipsnio 2, 5, 6 dalis, 5 straipsnio 1 dalį, 6 straipsnį, 10 straipsnio 5, 6, 7, 8 d"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "5": {
+     "placeholder": false,
+     "repeal_date": null,
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-10-02T00:00:00",
+   "suvestines_id": "sDoepRSMCX",
+   "adoption_edition_articles": {
+    "5": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": [
+      "1",
+      "2"
+     ]
+    }
+   },
+   "same_law_created": true,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XV-634",
+   "dok_nr": "XV-634",
+   "from_article": "1",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "4"
+   ],
+   "part": null,
+   "count": 1,
+   "ref_date": "2025-12-09",
+   "adopt_date": "2025-12-09",
+   "in_force_date": "2025-12-16",
+   "source_file": "amending",
+   "ctxs": [
+    "1. Pakeisti 7 straipsnio 1 dalį ir ją išdėstyti taip: „1. Šis įstatymas, išskyrus 4 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalis ir šio straipsnio 3 "
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-07-01T00:00:00",
+   "suvestines_id": "nxPbezDQiK",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "entry_into_force_list"
+  },
+  {
+   "act": "XV-663",
+   "dok_nr": "XV-663",
+   "from_article": "2",
+   "target_dok": "VIII-2032",
+   "target_did": "TAR.A7D82E8EDC6B",
+   "keys": [
+    "4"
+   ],
+   "part": "8",
+   "count": 1,
+   "ref_date": "2025-12-11",
+   "adopt_date": "2025-12-11",
+   "in_force_date": "2025-12-24",
+   "source_file": "amending",
+   "ctxs": [
+    "Pakeisti 4 straipsnio 8 dalį ir ją išdėstyti taip: „8. Pakeisti 9 strai"
+   ],
+   "ctx_class": null,
+   "target_current": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "repeal_date": "2022-01-01",
+   "adopt_after_repeal": true,
+   "adoption_edition_from": "2025-07-01T00:00:00",
+   "suvestines_id": "nxPbezDQiK",
+   "adoption_edition_articles": {
+    "4": {
+     "placeholder": true,
+     "repeal_date": "2022-01-01",
+     "parts": []
+    }
+   },
+   "same_law_created": false,
+   "verdict": "future_effect_restoration",
+   "batch1_adjudicated": true
+  }
+ ],
+ "i2882_probe": {
+  "target": "I-2882",
+  "genuine_rows": 156,
+  "classes": {
+   "genuine_part_absent_at_date": 140,
+   "genuine_absent_at_date": 16
+  },
+  "sample_rows_read": 14,
+  "verdict": "unnumbered_paragraph_convention",
+  "evidence": "all sampled articles have parts=[] in current extraction and in every suvestine edition; citing instructions amend ordinal \"dalys\" (\"Pakeisti 3 straipsnio 2 dalį...\") — I-2223-class convention"
+ }
+}

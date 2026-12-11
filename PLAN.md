@@ -26,9 +26,10 @@ act, e-TAR links, Lean theorem name — see `rezultatai/errori.json` (12 entries
   sample-9 resolver regression must stay 1817 ok / 25 resolved / 3 flags / 1910 refs).
 - Full corpora resolved (post-fix counts): base 2,064 acts / 26,405 articles /
   21,300 refs / 820 raw flags; amending 10,343 acts / 69,472 articles / 92,332 refs /
-  12,317 raw flags. Temporal recheck over 12,847 candidates: 4,368 temporal artefacts,
-  3,619 decimal artefacts, **2,894 genuine candidates** (1,639 absent + 1,357 part-absent
-  + 118 repealed-before-date incl. already-promoted rows).
+  12,317 raw flags. Temporal recheck over 12,185 candidates: 4,431 temporal artefacts,
+  3,580 decimal artefacts, **2,837 genuine candidates** (1,399 absent + 1,373 part-absent
+  + 65 repealed-before-date incl. already-promoted rows; batch-5 placeholder-part fix,
+  see `docs/BATCH5_REPORT.md`).
 - Semantic pilot: 626 dead-definition candidates (~40–50% precision, stemmer-limited),
   1 verified impossible date (XI-1924, in `docs/SEMANTIC_REPORT.md`, not in errori.json).
 
@@ -50,10 +51,21 @@ need `decide +kernel +revert`.
 
 ## 4. Workstreams (pick one; in recommended order)
 
-### A. Temporal adjudication, batch 5 (recommended, highest yield per hour)
+### A. Temporal adjudication, batch 5 DONE 2026-12-11 (0 promotions; next: batch 6)
 
-Queue: `data/batch2_verdicts.json` + `data/temporal_summary.json` genuine rows.
-Method (proven in batches 1–4, reports in `docs/BATCH{1,2,3,4}_REPORT.md`):
+Batch 5 (`docs/BATCH5_REPORT.md`): Q1 122 repealed rows → 112 groups adjudicated
+(24 DOCX-artefact, 21 entry-list, 21 repealer, 15 spent, 9 bibliography, …);
+temporal placeholder-part fix (repealed 122 → 65, genuine 2,894 → 2,837);
+I-2882 probe closed as unnumbered-paragraph convention (156 rows). Remaining:
+65 repealed rows (article-level) + Q2 clusters (I-678 multi-target question first, then I-549).
+
+### A6. Temporal adjudication, batch 6 (recommended, highest yield per hour)
+
+Queue: remaining 65 `genuine_repealed_before_date` rows in `data/temporal_summary.json`
+(article-level placeholders; batch-5 verdicts cover the pre-fix 122-row pool) +
+`data/batch2_verdicts.json` genuine rows — note batch2_verdicts predates the chase
+fix, so re-triage on the current temporal pool before manual reads (batch-5 lesson).
+Method (proven in batches 1–5, reports in `docs/BATCH{1,2,3,4,5}_REPORT.md`):
 1. Group rows by (citing act × target provision); rank by target volume.
 2. For each group: read citing sentence in official extracted text; check target
    article status in the edition DOCX valid at **adoption** date (fetch via
@@ -67,13 +79,16 @@ Method (proven in batches 1–4, reports in `docs/BATCH{1,2,3,4}_REPORT.md`):
 4. Promote via `scripts/gen_lean_batch1.py` pattern (new LT-013+): Gen module if needed,
    theorems, `errori.json` entry with quote + repeal law (extract from target DOCX segment:
    heading para “Neteko galios nuo …” + following `Nr.` entry — pick latest Nr. date ≤ repeal date).
-5. Demote with reason codes into `docs/BATCH5_REPORT.md`; commit per ~10 findings.
+5. Demote with reason codes into `docs/BATCH6_REPORT.md`; commit per ~10 findings.
 
 Pitfalls learned (all documented in batch reports): chained amendments (chase to ultimate
 base target — implemented), multi-target amending laws (single-target assumption fails —
 X-273 class), G11 decimal fusions (`2.83` = point 2 + art. 83; temporal filter fooled by
 spurious dot-keys in CPK editions), unnumbered-paragraph ordinal refs (I-2223 class),
-point-structured articles (I-1001 class), hyphenated-article same-law creation (XV-258 class).
+point-structured articles (I-1001 class), hyphenated-article same-law creation (XV-258 class),
+suvestine whole-article placeholder bleed from a repealed part 1 (batch-5: part-listed
+placeholder rows now skipped in `temporal_recheck.py`; `parts=[]` acts like I-2882 are
+unnumbered-paragraph structured).
 
 ### B. Semantic tier hardening
 

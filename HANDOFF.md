@@ -127,6 +127,12 @@ regenerable data above.
    point-structured parts, I-2223 unnumbered-paragraph convention closed as artefact)
    show no safe promotions without per-case manual reads. Next: manual cluster reads
    (top targets I-829, XIII-1162, IX-743 in `data/batch2_verdicts.json`).
+   Batch 5 DONE (2026-12-11, `docs/BATCH5_REPORT.md`): Q1 repealed pool (122 rows →
+   112 groups) adjudicated, **0 promotions** (24 DOCX-artefact groups: suvestine
+   whole-article placeholder bleed); temporal placeholder-part fix applied
+   (repealed 122 → 65, genuine 2,894 → 2,837); I-2882 probe closed as
+   unnumbered-paragraph convention (156 rows). Next (batch 6): remaining 65
+   article-level repealed rows + Q2 clusters (I-678 multi-target question first).
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified

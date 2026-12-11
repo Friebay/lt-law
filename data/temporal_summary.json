@@ -2,12 +2,12 @@
  "candidate_rows": 12185,
  "counts": {
   "decimal_artefact": 3580,
-  "temporal_artefact_exists_at_date": 4374,
+  "temporal_artefact_exists_at_date": 4431,
   "no_target_table": 988,
   "extraction_empty_edition": 349,
   "genuine_absent_at_date": 1399,
   "genuine_part_absent_at_date": 1373,
-  "genuine_repealed_before_date": 122
+  "genuine_repealed_before_date": 65
  },
  "genuine_by_target": {
   "I-2223": 281,
@@ -17,22 +17,22 @@
   "IX-743": 79,
   "I-549": 73,
   "VIII-1756": 59,
-  "IX-2206": 57,
   "I-67": 55,
   "I-533": 48,
+  "IX-2206": 48,
   "XIII-1127": 48,
   "XIII-2077": 46,
   "I-1336": 40,
   "IX-1737": 40,
   "I-446": 39,
-  "XI-242": 37,
   "I-857": 36,
   "I-480": 35,
+  "XI-242": 35,
   "X-1024": 34,
   "IX-785": 32
  },
  "genuine_by_source": {
-  "amending": 2795,
+  "amending": 2738,
   "base": 99
  },
  "genuine_sample": [

@@ -74,6 +74,12 @@ def main():
                     cls = ('genuine_part_absent_at_date' if (r.get('part') and k in ed['articles']) else 'genuine_absent_at_date')
                     break
                 if a.get('placeholder'):
+                    # batch5 DOCX evidence (25 groups): suvestine marks the whole
+                    # article placeholder when e.g. part 1 was repealed, while the
+                    # cited part is live in the edition DOCX. If the cited part is
+                    # listed, do not classify as repealed-before-date.
+                    if r.get('part') and (r['part'] in a.get('parts', []) or r['part'].split('-')[0] in a.get('parts', [])):
+                        continue
                     rd = a.get('repeal_date') or ''
                     if ref_date and rd and rd <= ref_date:
                         cls = 'genuine_repealed_before_date'; rec['repeal_date'] = rd; break
