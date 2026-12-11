@@ -1,0 +1,1807 @@
+{
+ "acts_scanned": 2064,
+ "definitions_found": 4010,
+ "definitions_arts1_3": 1729,
+ "dead_definitions_lemma": 60,
+ "dead_definitions_lemma_arts1_3": 28,
+ "forward_uses_lemma": 7,
+ "duplicate_definition_groups": 14,
+ "entry_before_adoption_candidates": 2,
+ "dead_sample": [
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "susijęs juridinis asmuo",
+   "art": "16",
+   "hits_total": 1,
+   "ctx": "alių organų narys, viešosios įstaigos ir su ja susijusio juridinio asmens, kurio dalyvė ar steigėja yra viešoji įstaiga (toliau – susijęs juridinis asmuo), steigėjas, dalyvis, vadovas, valdybos ar kito kolegialaus organo narys, steigėjo, dalyvio, vadovo, valdybos ar kito kolegialaus organo nario art"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "darbinis etalonas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "vieneto etalonams kalibruoti tam tikroje organizacijoje arba tam tikroje vietoje; 4) darbinis matavimo vieneto etalonas (toliau – darbinis etalonas) – matavimo vieneto etalonas, reguliariai naudojamas matavimo priemonėms ar matavimo sistemoms kalibruoti arba jų patikrai atlikti. 18. Matavimo vieneto"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "I-1495",
+   "dok_nr": "I-1495",
+   "term": "poveikį daranti valstybė",
+   "art": "10",
+   "hits_total": 1,
+   "ctx": "jungusios prie Konvencijos, teritorijoje planuojama ūkinė veikla gali daryti reikšmingą tarpvalstybinį poveikį aplinkai (toliau – poveikį daranti valstybė), vadovaudamasi Konvencijos nuostatomis, koordinuojančioji institucija gali prašyti tarpvalstybinių konsultacijų. 14. Koordinuojančioji instituci"
+  },
+  {
+   "act": "I-1534",
+   "dok_nr": "I-1534",
+   "term": "greitaeigiai laivai",
+   "art": "16-1",
+   "hits_total": 1,
+   "ctx": "ivams, skirtiems keleiviams vežti, motoriniams vidaus vandenų laivams, kurie gali plaukti didesniu kaip 40 km/h greičiu (toliau – greitaeigiai laivai), išduodamas Europos Sąjungos vidaus vandenų laivybos sertifikatas galioja penkerius metus, visoms kitoms šio straipsnio 11 dalyje nurodytoms vidaus v"
+  },
+  {
+   "act": "I-1553",
+   "dok_nr": "I-1553",
+   "term": "Vyriausybės nutarimas",
+   "art": "18",
+   "hits_total": 2,
+   "ctx": "me dėl valstybės lygio ekstremaliosios situacijos ir (ar) karantino visoje Lietuvos Respublikos teritorijoje paskelbimo (toliau – Vyriausybės nutarimas) nurodytos vakcinos (toliau – vakcina) yra prieinamos, finansuojami darbuotojo lėšomis arba darbdavio sprendimu – darbdavio lėšomis, išskyrus atveju"
+  },
+  {
+   "act": "I-1613",
+   "dok_nr": "I-1613",
+   "term": "atestuojamieji",
+   "art": "50-1",
+   "hits_total": 1,
+   "ctx": "ų darbo patirtį radiacinės saugos srityje. 7. Siekiant įsitikinti, ar šio straipsnio 4 dalyje nurodyti fiziniai asmenys (toliau – atestuojamieji) atitinka šio straipsnio 6 dalies 2 ir 3 punktuose nurodytus reikalavimus, vykdomas atestavimo egzaminas. 8. Atestavimo egzaminas organizuojamas ne vėliau "
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "šalinimas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": " transportavimas ir pristatymas į paskirtą asmens sveikatos priežiūros įstaigą. 12. Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas. 13. Audinių, ląstelių, organų transplantacija ("
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "fizinis asmuo ar juridinis asmuo",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą. 15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kit"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "atrankos informacija",
+   "art": "15",
+   "hits_total": 1,
+   "ctx": "ia pasiūlymus dėl informacijos, reikalingos atrankai dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo atlikti (toliau – atrankos informacija), ir (ar) poveikio aplinkai vertinimo. Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nust"
+  },
+  {
+   "act": "I-384",
+   "dok_nr": "I-384",
+   "term": "kilmės duomenys",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "enetinio potencialo nustatymas lyginant su kitais tos pačios rūšies ūkiniais gyvūnais. 4. Ūkinio gyvūno kilmės duomenys (toliau – kilmės duomenys) – duomenys, pagal kuriuos nustatoma ūkinio gyvūno kilmė pagal protėvius ir genetinis potencialas pagal protėvių produktyvumo tyrimų ir (ar) genetinio įve"
+  },
+  {
+   "act": "I-509",
+   "dok_nr": "I-509",
+   "term": "prašymų išduoti Šengeno vizas nagrinėjimas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "-30, paskelbta TAR 2022-07-14, i. k. 2022-15428 18) prašymų išduoti Šengeno vizas priėmimą ir sprendimų dėl jų priėmimą (toliau – prašymų išduoti Šengeno vizas nagrinėjimas), vadovaujantis Reglamentu (EB) Nr. 810/2009 (Vizų kodeksas) (toliau – Vizų kodeksas); 19) prašymų išduoti supaprastinto tranzi"
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "term": "vidutinis darbo užmokestis",
+   "art": "12",
+   "hits_total": 1,
+   "ctx": "ies darbo užmokesčio, taikomo apdraustųjų asmenų atitinkamų metų valstybinio socialinio draudimo įmokų bazei skaičiuoti (toliau – vidutinis darbo užmokestis). Tais atvejais, kai pagal Lietuvos Respublikos tarptautinių sutarčių nuostatas ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo re"
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "term": "maitintojo netekimo pensijos",
+   "art": "58",
+   "hits_total": 5,
+   "ctx": "o netekimo pensijos, paskirtos už mirusius iki 1994 m. gruodžio 31 d. asmenis buvusia iki 1994 m. gruodžio 31 d. tvarka (toliau – maitintojo netekimo pensijos); 2) ištarnauto laiko pensijos, paskirtos iki 1994 m. gruodžio 31 d.; 3) invalidumo pensijos, paskirtos iki 2005 m. liepos 1 d. 2. Našlių pen"
+  },
+  {
+   "act": "I-798",
+   "dok_nr": "I-798",
+   "term": "veikianti bendrija",
+   "art": "5",
+   "hits_total": 1,
+   "ctx": "ą prie kito daugiabučio namo butų ir kitų patalpų savininkų arba kitos paskirties pastatų savininkų įsteigtos bendrijos (toliau – veikianti bendrija), jeigu jie atitinka šio įstatymo 4 straipsnio 2 dalyje nustatytas sąlygas ir yra gavę veikiančios bendrijos valdymo organo pritarimą. 2. Butų ir kitų "
+  },
+  {
+   "act": "IX-1068",
+   "dok_nr": "IX-1068",
+   "term": "įsipareigojimų paketo perleidimas",
+   "art": "9",
+   "hits_total": 1,
+   "ctx": " visus arba dalį kitų finansų įstaigos įsipareigojimų, atsirandančių perleidus išleistų finansinių priemonių apmokėjimą (toliau – įsipareigojimų paketo perleidimas); 10) nebesiversti visų arba dalies finansinių paslaugų teikimu. 6. Lietuvos Respublikos įstatymuose arba Europos Sąjungos teisės aktuos"
+  },
+  {
+   "act": "IX-1565",
+   "dok_nr": "IX-1565",
+   "term": "Šilumos aukciono reglamentas",
+   "art": "10-1",
+   "hits_total": 4,
+   "ctx": "no duomenų valdymo sistemą ir šilumos aukciono informacinę sistemą pagal Tarybos tvirtinamą šilumos aukciono reglamentą (toliau – Šilumos aukciono reglamentas). 2. Šilumos tiekėjai Tarybos nustatyta tvarka pateikia energijos išteklių biržos operatoriui prognozuojamą gaminti ir (ar) supirkti šilumos "
+  },
+  {
+   "act": "IX-1597",
+   "dok_nr": "IX-1597",
+   "term": "Finansų įstaigų įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "likos finansinio užtikrinimo susitarimų įstatymą. 10. Finansinis turtas – Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas) apibūdintas turtas. 11. Finansų maklerio įmonė – kaip apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme, taip pat kitos valsty"
+  },
+  {
+   "act": "IX-1672",
+   "dok_nr": "IX-1672",
+   "term": "su asbesto poveikiu susiję statybos darbai",
+   "art": "18",
+   "hits_total": 1,
+   "ctx": "ukcijos, kuriose yra asbesto ar asbesto turinčių medžiagų, ir (ar) pašalinamas asbestas ar asbesto turinčios medžiagos, (toliau – su asbesto poveikiu susiję statybos darbai) vykdyti darbdavys turi turėti galiojantį Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europo"
+  },
+  {
+   "act": "IX-1905",
+   "dok_nr": "IX-1905",
+   "term": "perkančioji organizacija",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "lamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 su visais pakeitimais nuostatas sudarančios kompetentingos institucijos (toliau – perkančioji organizacija); 7) juridiniai ir fiziniai asmenys, kurie savo vardu arba per trečiuosius asmenis siunčia prekes, tai yra siuntėjai; 8) juridiniai ir fiziniai a"
+  },
+  {
+   "act": "IX-2135",
+   "dok_nr": "IX-2135",
+   "term": "Tarybos pirmininką pavaduojantis asmuo",
+   "art": "6",
+   "hits_total": 1,
+   "ctx": "ko ir Tarybos pirmininko pavaduotojo, jį pavaduoja vienas iš Tarybos narių pagal Tarybos pirmininko nustatytą eiliškumą (toliau – Tarybos pirmininką pavaduojantis asmuo). 8. Ministras Pirmininkas iki Tarybos nario kadencijos pabaigos likus ne mažiau kaip 30 kalendorinių dienų pateikia Respublikos Pr"
+  },
+  {
+   "act": "IX-2152",
+   "dok_nr": "IX-2152",
+   "term": "tarpstotis",
+   "art": "14",
+   "hits_total": 2,
+   "ctx": "ikacijų įrenginiai, įrengti geležinkelio kelyje, geležinkelio stotyse ir geležinkelio keliuose tarp geležinkelio stočių (toliau – tarpstotis), taip pat tik signalizacijai ir telekomunikacijoms reikalingos elektros srovės gamybos, transformavimo ir skirstymo įrenginiai ir statiniai iki suderintos su "
+  },
+  {
+   "act": "IX-547",
+   "dok_nr": "IX-547",
+   "term": "VSDF biudžeto struktūrinio rezultato rodiklis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "bta TAR 2023-12-23, i. k. 2023-25313 14. Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklis (toliau – VSDF biudžeto struktūrinio rezultato rodiklis) – pagal ekonominį ciklą patikslintas Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklis, parodantis, koks bū"
+  },
+  {
+   "act": "IX-602",
+   "dok_nr": "IX-602",
+   "term": "Taisyklės",
+   "art": "7",
+   "hits_total": 2,
+   "ctx": "ymėjimo išdavimo, jo pakeitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, galiojimo panaikinimo taisykles (toliau – Taisyklės). Pažymėjime nurodoma (-os) atestuoto dauginamosios medžiagos tiekėjo veiklos sritis (-ys) ir augalų grupė (-ės). 3. Pažymėjimus išduoda Vyriausybės įgaliota in"
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "įsigyjantieji vienetai",
+   "art": "41",
+   "hits_total": 3,
+   "ctx": "riai proporcingai priskirtų turto, nuosavo kapitalo ir įsipareigojimų pagrindu sukuriamas vienas ar keli nauji vienetai (toliau – įsigyjantieji vienetai); 9) vienetas (Europos bendrovė ar Europos kooperatinė bendrovė), kuris nėra likviduojamas ar nėra sukuriamas naujas vienetas, perkelia registruotą"
+  },
+  {
+   "act": "IX-884",
+   "dok_nr": "IX-884",
+   "term": "Tarybos pirmininką pavaduojantis asmuo",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "rybos pirmininko pavaduotojų, jį pavaduoja vienas iš Tarybos narių pagal Tarybos pirmininko įsakymu nustatytą eiliškumą (toliau – Tarybos pirmininką pavaduojantis asmuo). Tarybos pirmininkas ir (ar) jos nariai, kurių kadencija pasibaigusi, jeigu jie sutinka, savo pareigas eina tol, kol bus paskirti "
+  },
+  {
+   "act": "IX-986",
+   "dok_nr": "IX-986",
+   "term": "valstybės lėšomis",
+   "art": "13",
+   "hits_total": 4,
+   "ctx": "tyta tvarka. 1. Atsargos kaupiamos ir tvarkomos Agentūros, įpareigotųjų įmonių lėšomis, valstybės biudžeto asignavimais (toliau – valstybės lėšomis), kitomis teisėtai gautomis lėšomis. 2. Įpareigotosios įmonės savo lėšomis apmoka visas išlaidas, susijusias su joms šio įstatymo nustatyta tvarka apska"
+  },
+  {
+   "act": "VIII-1099",
+   "dok_nr": "VIII-1099",
+   "term": "tikslinis patikrinimas",
+   "art": "38",
+   "hits_total": 1,
+   "ctx": "kęs pakankamus įrodymus, leidžiančius atlikti patikrinimą, numatytą šio įstatymo 25 straipsnio 1 dalies 1 arba 2 punkte (toliau – tikslinis patikrinimas), arba konstatuoti pažeidimą, tačiau tik tuo atveju, jeigu iki ūkio subjekto prašymo atleisti nuo baudos pateikimo momento Konkurencijos taryba net"
+  },
+  {
+   "act": "VIII-1183",
+   "dok_nr": "VIII-1183",
+   "term": "dokumentas",
+   "art": "9",
+   "hits_total": 14,
+   "ctx": "ojų organizacijos tariamai išrašytą gaminių ir (ar) pakuočių atliekų sutvarkymą įrodantį dokumentą ir (ar) patvirtinimą (toliau – dokumentas), kuriuo remiantis buvo pasinaudota mokesčio lengvata, ir sutvarkytą gaminių ir (ar) pakuočių atliekų kiekį, – Lietuvos Respublikos vidaus rinkai tiektą gamini"
+  },
+  {
+   "act": "VIII-1316",
+   "dok_nr": "VIII-1316",
+   "term": "tarptautinė institucija",
+   "art": "33",
+   "hits_total": 1,
+   "ctx": "ungos valstybių narių bendrai įsteigtoje organizacijoje (konsorciume), civilinėje tarptautinėje operacijoje ar misijoje (toliau – tarptautinė institucija) arba užsienio valstybės institucijoje – per 3 mėnesius nuo darbo pabaigos; 3) išvykimo kartu su pagal šį įstatymą ir kitus teisės aktus priimtu, "
+  },
+  {
+   "act": "VIII-1666",
+   "dok_nr": "VIII-1666",
+   "term": "bazinė linija",
+   "art": "2",
+   "hits_total": 5,
+   "ctx": "tinai pripažintais tarptautinės teisės principais bei normomis. 6. Lietuvos Respublikos teritorinės jūros bazinė linija (toliau – bazinė linija) – Lietuvos Respublikos Vyriausybės nustatytų koordinačių taškus jūroje jungianti linija, nuo kurios matuojamas Lietuvos Respublikos teritorinės jūros ploti"
+  },
+  {
+   "act": "VIII-1881",
+   "dok_nr": "VIII-1881",
+   "term": "elektros biržos dalyvis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "nergija sistema, organizuojama paskirtojo elektros energijos rinkos operatoriaus. 33. Elektros energijos biržos dalyvis (toliau – elektros biržos dalyvis) – paskirtojo elektros energijos rinkos operatoriaus duomenų bazėje įregistruotas elektros energijos rinkos dalyvis, kuris vykdo prekybą elektros "
+  },
+  {
+   "act": "VIII-1908",
+   "dok_nr": "VIII-1908",
+   "term": "preliminariosios sutarys",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "pimo terminus ir valstybės rezervo atsakinguosius saugotojus, pagal preliminariąsias viešojo pirkimo–pardavimo sutartis (toliau – preliminariosios sutarys) ir (arba) valstybės rezervo materialinių išteklių atsargų rezervavimo sutartis (toliau – rezervavimo sutartys) planuojamų prireikus įsigyti mate"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "priverstinis sustojimas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": " nustatyta tvarka suteiktą teisę atlikti privalomąją techninę apžiūrą. 59. Priverstinis transporto priemonės sustojimas (toliau – priverstinis sustojimas) – transporto priemonės sustabdymas ar sustojimas, kai toliau važiuoti neįmanoma arba pavojinga. 60. Puspriekabė – su motorine transporto priemone"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "masė be krovinio",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": " žymimos to gamintojo prekės, siekiant išskirti jas iš kitų gamintojų prekių. 76. Transporto priemonės masė be krovinio (toliau – masė be krovinio) – transporto priemonės masė su visa degalų atsarga ir įrankių komplektu be vairuotojo, keleivių ir krovinio. 77. Transporto priemonės masė su kroviniu ("
+  },
+  {
+   "act": "VIII-500",
+   "dok_nr": "VIII-500",
+   "term": "Seimas",
+   "art": "1",
+   "hits_total": 2,
+   "ctx": "nkinimo ir kito neigiamo poveikio ir būtų užtikrintas žmonių saugumas. 2. Tais atvejais, kai Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotos tarptautinės sutartys nustato kitas gyvūnų gerovės ir apsaugos sąlygas, yra taikomos tarptautinių sutarčių sąlygos. 3. Laukinių gyvūnų gerovei ir aps"
+  },
+  {
+   "act": "VIII-512",
+   "dok_nr": "VIII-512",
+   "term": "teritorinė jūra",
+   "art": "3",
+   "hits_total": 5,
+   "ctx": ". Lietuvos Respublikos jūros uostų akvatorijos yra jūros vidaus vandenų dalis. 19. Lietuvos Respublikos teritorinė jūra (toliau – teritorinė jūra) – Lietuvos Respublikos pakrantės 12 jūrmylių pločio Baltijos jūros vandenų juosta, išskiriama nuo bazinės linijos, jungiančios labiausiai į jūrą nutolusi"
+  },
+  {
+   "act": "VIII-529",
+   "dok_nr": "VIII-529",
+   "term": "Leidimų išdavimo taisyklės",
+   "art": "11-1",
+   "hits_total": 1,
+   "ctx": "imas) išdavimo, Leidimų galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, Leidimų galiojimo panaikinimo taisykles (toliau – Leidimų išdavimo taisyklės) tvirtina aplinkos ministras. Leidimus laboratorijoms išduoda, Leidimus atnaujina, įspėjimus apie numatomą Leidimų galiojimo sustabdymą teikia,"
+  },
+  {
+   "act": "VIII-72",
+   "dok_nr": "VIII-72",
+   "term": "nelegaliai išvežti kultūros objektai",
+   "art": "1",
+   "hits_total": 1,
+   "ctx": "vežtų iš Susitariančiosios šalies teritorijos, pažeidžiant jos įstatymus, reglamentuojančius kultūros objektų eksportą, (toliau - nelegaliai išvežti kultūros objektai) grąžinimo, siekiant apsaugoti kultūros paveldą. Pagal šią Konvenciją kultūros objektais laikomi tie objektai, kurie religiniu ar pas"
+  },
+  {
+   "act": "VIII-729",
+   "dok_nr": "VIII-729",
+   "term": "susijęs juridinis asmuo",
+   "art": "23",
+   "hits_total": 1,
+   "ctx": "atronuojančiosios bendrovės ar su jomis susijusio juridinio asmens, kurio dalyvės yra šiame punkte nurodytos bendrovės, (toliau – susijęs juridinis asmuo) vadovas, kolegialaus organo narys, darbuotojas ar akcininkas; 3) neturi būti bendrovės, į kurios kolegialų organą pretenduoja, jos dukterinės arb"
+  },
+  {
+   "act": "VIII-787",
+   "dok_nr": "VIII-787",
+   "term": "organizacijos įkainiai",
+   "art": "32-1",
+   "hits_total": 1,
+   "ctx": "statydama įmokų už gaminių atliekų tvarkymą, kurias organizacijai turi mokėti organizacijos nariai ir pavedimo davėjai, (toliau – organizacijos įkainiai) dydžius, turi juos diferencijuoti, jeigu įmanoma, atsižvelgdama į gaminio ar gaminių grupės patvarumą, pataisomumą, tinkamumą pakartotinai naudoti"
+  },
+  {
+   "act": "X-1262",
+   "dok_nr": "X-1262",
+   "term": "pareiginės algos bazinis dydis",
+   "art": "24",
+   "hits_total": 1,
+   "ctx": "atymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytam pareiginės algos (atlyginimo) baziniam dydžiui (toliau – pareiginės algos bazinis dydis). 3. Deleguotiems kitiems asmenims už darbą, kai yra nukrypimų nuo normalių darbo sąlygų, mokamas padidintas, palyginti su normaliomis darb"
+  },
+  {
+   "act": "X-1313",
+   "dok_nr": "X-1313",
+   "term": "stažas",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "sąlygas: 1) gavo senatvės ar invalidumo pensiją, paskirtą turint būtinąjį valstybinio socialinio pensijų draudimo stažą (toliau – stažas) atitinkamos rūšies pensijai gauti; 2) visą laiką arba atskirais laikotarpiais turėjo draudžiamųjų pajamų, dėl kurių dydžio jiems buvo mokama ne visa paskirta sena"
+  },
+  {
+   "act": "X-296",
+   "dok_nr": "X-296",
+   "term": "išlaikytinis",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "gramą ir atliekanti kitas šiame įstatyme nustatytas funkcijas. 2. Nuo smurtinio nusikaltimo mirusio asmens išlaikytinis (toliau – išlaikytinis) – asmens, kuriam smurtiniu nusikaltimu buvo atimta gyvybė, mirties dieną išlaikomas arba tą dieną turėjęs teisę gauti iš jo išlaikymą asmuo. 3. Nuo smurtini"
+  },
+  {
+   "act": "X-709",
+   "dok_nr": "X-709",
+   "term": "konsiliumas",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "yje neregistruotą vardinį vaistinį preparatą galima skirti tik asmens sveikatos priežiūros įstaigos gydytojų konsiliumo (toliau – konsiliumas) sprendimu gavus rašytinį asmens sveikatos priežiūros įstaigos medicinos etikos komisijos pritarimą ir Pacientų teisių ir žalos sveikatai atlyginimo įstatymo "
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "prijungimo išlaidos",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "statyta kitaip. 26. Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų. 27"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "liekamasis derinys",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ngos valstybė narė ir (ar) Europos ekonominės erdvės valstybė. 47-1. Valstybės narės liekamasis energijos rūšių derinys (toliau – liekamasis derinys) – visas valstybės narės metinis įvairių rūšių energijos kiekis atėmus panaikintose atsinaujinančių išteklių energijos kilmės garantijose nurodytą ener"
+  },
+  {
+   "act": "XI-2053",
+   "dok_nr": "XI-2053",
+   "term": "Energetikos įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Gamtinių dujų įstatyme ir kituose teisės aktuose. 1. Lietuvos Respublikos teritorijoje turi būti įrengtas SGD terminalas ir jo efektyvų veikimą už"
+  },
+  {
+   "act": "XI-2411",
+   "dok_nr": "XI-2411",
+   "term": "juridinis asmuo",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "ministravimu ir sveikatos draudimo įmokų surinkimu. 1. Fizinis arba juridinis asmuo, kita organizacija ar jos padalinys (toliau – juridinis asmuo), kurie gauna žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitą, yra laikomi paslaugų gavėjais. 2. Fizinis asmuo, kuris teikia žemės ūkio ir miš"
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "patronuojamoji įstaiga ES",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ertvarkytinos grupės laikosi šio įstatymo 26 straipsnio 3 dalies nuostatų. 15. Patronuojamoji įstaiga Europos Sąjungoje (toliau – patronuojamoji įstaiga ES) –trečiosios valstybės patronuojančiosios įmonės valstybėje narėje įsteigta patronuojamoji kredito įstaiga arba patronuojamoji finansų maklerio "
+  },
+  {
+   "act": "XII-1869",
+   "dok_nr": "XII-1869",
+   "term": "aplinkos ministras",
+   "art": "684",
+   "hits_total": 14,
+   "ctx": "t medžiotojo bilietą. 2. Medžiotojo bilietų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos aplinkos ministras (toliau – aplinkos ministras). 1. Teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla atėmimas vykdomas panaikinant at"
+  },
+  {
+   "act": "XII-2470",
+   "dok_nr": "XII-2470",
+   "term": "siunčiančioji užsienio įmonė",
+   "art": "56",
+   "hits_total": 1,
+   "ctx": "ramą, lėšas. 6. Darbdavys, jeigu jis yra subrangovas, arba įmonė, atsiuntusi trečiosios šalies pilietį laikinai dirbti, (toliau – siunčiančioji užsienio įmonė), ne vėliau kaip prieš 1 darbo dieną iki trečiosios šalies piliečio darbo Lietuvos Respublikoje pradžios turi raštu informuoti rangovą arba į"
+  },
+  {
+   "act": "XII-2608",
+   "dok_nr": "XII-2608",
+   "term": "autologinis naudojimas",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": "osios valstybės teritoriją. 23. Žmogaus lytinių ląstelių, reprodukcinių audinių ir (ar) embrionų autologinis naudojimas (toliau – autologinis naudojimas) – žmogaus lytinių ląstelių naudojimas pagalbinio apvaisinimo paslaugoms asmeniui, kurio jos yra, teikti, žmogaus reprodukcinių audinių naudojimas "
+  },
+  {
+   "act": "XII-2702",
+   "dok_nr": "XII-2702",
+   "term": "skaičiuojamasis laikotarpis",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "bės energijos vartojimo efektyvumo didinimo veiksmų planų įgyvendinimo rezultatai per paskutinius 4 kalendorinius metus (toliau – skaičiuojamasis laikotarpis) neatitinka savivaldybės energijos vartojimo efektyvumo didinimo veiksmų plane nustatytų energijos vartojimo efektyvumo didinimo pagrįstų plan"
+  },
+  {
+   "act": "XIII-2825",
+   "dok_nr": "XIII-2825",
+   "term": "Policijos departamentas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "nusikalstamų grupių, kurias identifikuoja Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Policijos departamentas), narių sąrašus, sudaromus vadovaujantis įstatyme įtvirtintais kriterijais; 5) kurie yra šios dalies 1, 2, 3 ar 4 punkte nurodyto asmens sutuoktin"
+  },
+  {
+   "act": "XIII-328",
+   "dok_nr": "XIII-328",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "XIV-2297",
+   "dok_nr": "XIV-2297",
+   "term": "gyventojų pajamų mokestis",
+   "art": "2",
+   "hits_total": 10,
+   "ctx": "suoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gaunamas iš veiklos, kuria verčiamasi turint verslo liudijimą (toliau – gyventojų pajamų mokestis), – kuriuo savivaldybės vadovaujasi rengdamos savo biudžetus (5 priedas). 3. Savivaldybėms 2011 ir 2013 metais iš valstybės biudžeto suteiktos p"
+  },
+  {
+   "act": "XIV-352",
+   "dok_nr": "XIV-352",
+   "term": "senatvės pensijos amžius",
+   "art": "8",
+   "hits_total": 5,
+   "ctx": " sukakę Lietuvos Respublikos socialinio draudimo pensijų įstatyme nustatytą socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius).“. 4.2022 m. sausio 1 d. įsigalioja tokia šio įstatymo 3 straipsnio redakcija: „3 straipsnis. Vienišo asmens išmokos dydis Vienišo asmens išmoko"
+  },
+  {
+   "act": "XIV-409",
+   "dok_nr": "XIV-409",
+   "term": "Vertinimo institucija",
+   "art": "8",
+   "hits_total": 2,
+   "ctx": "auja su kitomis Lietuvos Respublikos valstybės institucijomis ir įstaigomis. Valstybinė maisto ir veterinarijos tarnyba (toliau – Vertinimo institucija) pagal Agentūros, Konkurencijos tarybos, tiekėjų ir pirkėjų prašymus: 1) atlieka žemės ūkio ir maisto produktų priskyrimo prie greitai gendančių žem"
+  },
+  {
+   "act": "XV-393",
+   "dok_nr": "XV-393",
+   "term": "leidimo turėtojas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "veiklos sutartį, turinčius leidimą tirti žemės gelmes, suteikiantį teisę atlikti požeminio vandens paiešką ir žvalgybą, (toliau – leidimo turėtojas), kad būtų atlikti aplinkos ministro tvirtinamame tvarkos apraše nurodyti veiksmai, būtini gręžiniui registruoti Žemės gelmių registre, ir parengtas Lie"
+  }
+ ],
+ "dead123_sample": [
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "darbinis etalonas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "vieneto etalonams kalibruoti tam tikroje organizacijoje arba tam tikroje vietoje; 4) darbinis matavimo vieneto etalonas (toliau – darbinis etalonas) – matavimo vieneto etalonas, reguliariai naudojamas matavimo priemonėms ar matavimo sistemoms kalibruoti arba jų patikrai atlikti. 18. Matavimo vieneto"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "šalinimas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": " transportavimas ir pristatymas į paskirtą asmens sveikatos priežiūros įstaigą. 12. Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas. 13. Audinių, ląstelių, organų transplantacija ("
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "fizinis asmuo ar juridinis asmuo",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą. 15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kit"
+  },
+  {
+   "act": "I-384",
+   "dok_nr": "I-384",
+   "term": "kilmės duomenys",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "enetinio potencialo nustatymas lyginant su kitais tos pačios rūšies ūkiniais gyvūnais. 4. Ūkinio gyvūno kilmės duomenys (toliau – kilmės duomenys) – duomenys, pagal kuriuos nustatoma ūkinio gyvūno kilmė pagal protėvius ir genetinis potencialas pagal protėvių produktyvumo tyrimų ir (ar) genetinio įve"
+  },
+  {
+   "act": "I-509",
+   "dok_nr": "I-509",
+   "term": "prašymų išduoti Šengeno vizas nagrinėjimas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "-30, paskelbta TAR 2022-07-14, i. k. 2022-15428 18) prašymų išduoti Šengeno vizas priėmimą ir sprendimų dėl jų priėmimą (toliau – prašymų išduoti Šengeno vizas nagrinėjimas), vadovaujantis Reglamentu (EB) Nr. 810/2009 (Vizų kodeksas) (toliau – Vizų kodeksas); 19) prašymų išduoti supaprastinto tranzi"
+  },
+  {
+   "act": "IX-1597",
+   "dok_nr": "IX-1597",
+   "term": "Finansų įstaigų įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "likos finansinio užtikrinimo susitarimų įstatymą. 10. Finansinis turtas – Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas) apibūdintas turtas. 11. Finansų maklerio įmonė – kaip apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme, taip pat kitos valsty"
+  },
+  {
+   "act": "IX-1905",
+   "dok_nr": "IX-1905",
+   "term": "perkančioji organizacija",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "lamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 su visais pakeitimais nuostatas sudarančios kompetentingos institucijos (toliau – perkančioji organizacija); 7) juridiniai ir fiziniai asmenys, kurie savo vardu arba per trečiuosius asmenis siunčia prekes, tai yra siuntėjai; 8) juridiniai ir fiziniai a"
+  },
+  {
+   "act": "IX-547",
+   "dok_nr": "IX-547",
+   "term": "VSDF biudžeto struktūrinio rezultato rodiklis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "bta TAR 2023-12-23, i. k. 2023-25313 14. Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklis (toliau – VSDF biudžeto struktūrinio rezultato rodiklis) – pagal ekonominį ciklą patikslintas Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklis, parodantis, koks bū"
+  },
+  {
+   "act": "VIII-1666",
+   "dok_nr": "VIII-1666",
+   "term": "bazinė linija",
+   "art": "2",
+   "hits_total": 5,
+   "ctx": "tinai pripažintais tarptautinės teisės principais bei normomis. 6. Lietuvos Respublikos teritorinės jūros bazinė linija (toliau – bazinė linija) – Lietuvos Respublikos Vyriausybės nustatytų koordinačių taškus jūroje jungianti linija, nuo kurios matuojamas Lietuvos Respublikos teritorinės jūros ploti"
+  },
+  {
+   "act": "VIII-1881",
+   "dok_nr": "VIII-1881",
+   "term": "elektros biržos dalyvis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "nergija sistema, organizuojama paskirtojo elektros energijos rinkos operatoriaus. 33. Elektros energijos biržos dalyvis (toliau – elektros biržos dalyvis) – paskirtojo elektros energijos rinkos operatoriaus duomenų bazėje įregistruotas elektros energijos rinkos dalyvis, kuris vykdo prekybą elektros "
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "priverstinis sustojimas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": " nustatyta tvarka suteiktą teisę atlikti privalomąją techninę apžiūrą. 59. Priverstinis transporto priemonės sustojimas (toliau – priverstinis sustojimas) – transporto priemonės sustabdymas ar sustojimas, kai toliau važiuoti neįmanoma arba pavojinga. 60. Puspriekabė – su motorine transporto priemone"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "masė be krovinio",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": " žymimos to gamintojo prekės, siekiant išskirti jas iš kitų gamintojų prekių. 76. Transporto priemonės masė be krovinio (toliau – masė be krovinio) – transporto priemonės masė su visa degalų atsarga ir įrankių komplektu be vairuotojo, keleivių ir krovinio. 77. Transporto priemonės masė su kroviniu ("
+  },
+  {
+   "act": "VIII-500",
+   "dok_nr": "VIII-500",
+   "term": "Seimas",
+   "art": "1",
+   "hits_total": 2,
+   "ctx": "nkinimo ir kito neigiamo poveikio ir būtų užtikrintas žmonių saugumas. 2. Tais atvejais, kai Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotos tarptautinės sutartys nustato kitas gyvūnų gerovės ir apsaugos sąlygas, yra taikomos tarptautinių sutarčių sąlygos. 3. Laukinių gyvūnų gerovei ir aps"
+  },
+  {
+   "act": "VIII-512",
+   "dok_nr": "VIII-512",
+   "term": "teritorinė jūra",
+   "art": "3",
+   "hits_total": 5,
+   "ctx": ". Lietuvos Respublikos jūros uostų akvatorijos yra jūros vidaus vandenų dalis. 19. Lietuvos Respublikos teritorinė jūra (toliau – teritorinė jūra) – Lietuvos Respublikos pakrantės 12 jūrmylių pločio Baltijos jūros vandenų juosta, išskiriama nuo bazinės linijos, jungiančios labiausiai į jūrą nutolusi"
+  },
+  {
+   "act": "VIII-72",
+   "dok_nr": "VIII-72",
+   "term": "nelegaliai išvežti kultūros objektai",
+   "art": "1",
+   "hits_total": 1,
+   "ctx": "vežtų iš Susitariančiosios šalies teritorijos, pažeidžiant jos įstatymus, reglamentuojančius kultūros objektų eksportą, (toliau - nelegaliai išvežti kultūros objektai) grąžinimo, siekiant apsaugoti kultūros paveldą. Pagal šią Konvenciją kultūros objektais laikomi tie objektai, kurie religiniu ar pas"
+  },
+  {
+   "act": "X-1313",
+   "dok_nr": "X-1313",
+   "term": "stažas",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "sąlygas: 1) gavo senatvės ar invalidumo pensiją, paskirtą turint būtinąjį valstybinio socialinio pensijų draudimo stažą (toliau – stažas) atitinkamos rūšies pensijai gauti; 2) visą laiką arba atskirais laikotarpiais turėjo draudžiamųjų pajamų, dėl kurių dydžio jiems buvo mokama ne visa paskirta sena"
+  },
+  {
+   "act": "X-296",
+   "dok_nr": "X-296",
+   "term": "išlaikytinis",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "gramą ir atliekanti kitas šiame įstatyme nustatytas funkcijas. 2. Nuo smurtinio nusikaltimo mirusio asmens išlaikytinis (toliau – išlaikytinis) – asmens, kuriam smurtiniu nusikaltimu buvo atimta gyvybė, mirties dieną išlaikomas arba tą dieną turėjęs teisę gauti iš jo išlaikymą asmuo. 3. Nuo smurtini"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "prijungimo išlaidos",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "statyta kitaip. 26. Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų. 27"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "liekamasis derinys",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ngos valstybė narė ir (ar) Europos ekonominės erdvės valstybė. 47-1. Valstybės narės liekamasis energijos rūšių derinys (toliau – liekamasis derinys) – visas valstybės narės metinis įvairių rūšių energijos kiekis atėmus panaikintose atsinaujinančių išteklių energijos kilmės garantijose nurodytą ener"
+  },
+  {
+   "act": "XI-2053",
+   "dok_nr": "XI-2053",
+   "term": "Energetikos įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Gamtinių dujų įstatyme ir kituose teisės aktuose. 1. Lietuvos Respublikos teritorijoje turi būti įrengtas SGD terminalas ir jo efektyvų veikimą už"
+  },
+  {
+   "act": "XI-2411",
+   "dok_nr": "XI-2411",
+   "term": "juridinis asmuo",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "ministravimu ir sveikatos draudimo įmokų surinkimu. 1. Fizinis arba juridinis asmuo, kita organizacija ar jos padalinys (toliau – juridinis asmuo), kurie gauna žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitą, yra laikomi paslaugų gavėjais. 2. Fizinis asmuo, kuris teikia žemės ūkio ir miš"
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "patronuojamoji įstaiga ES",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ertvarkytinos grupės laikosi šio įstatymo 26 straipsnio 3 dalies nuostatų. 15. Patronuojamoji įstaiga Europos Sąjungoje (toliau – patronuojamoji įstaiga ES) –trečiosios valstybės patronuojančiosios įmonės valstybėje narėje įsteigta patronuojamoji kredito įstaiga arba patronuojamoji finansų maklerio "
+  },
+  {
+   "act": "XII-2608",
+   "dok_nr": "XII-2608",
+   "term": "autologinis naudojimas",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": "osios valstybės teritoriją. 23. Žmogaus lytinių ląstelių, reprodukcinių audinių ir (ar) embrionų autologinis naudojimas (toliau – autologinis naudojimas) – žmogaus lytinių ląstelių naudojimas pagalbinio apvaisinimo paslaugoms asmeniui, kurio jos yra, teikti, žmogaus reprodukcinių audinių naudojimas "
+  },
+  {
+   "act": "XIII-2825",
+   "dok_nr": "XIII-2825",
+   "term": "Policijos departamentas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "nusikalstamų grupių, kurias identifikuoja Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Policijos departamentas), narių sąrašus, sudaromus vadovaujantis įstatyme įtvirtintais kriterijais; 5) kurie yra šios dalies 1, 2, 3 ar 4 punkte nurodyto asmens sutuoktin"
+  },
+  {
+   "act": "XIII-328",
+   "dok_nr": "XIII-328",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "XIV-2297",
+   "dok_nr": "XIV-2297",
+   "term": "gyventojų pajamų mokestis",
+   "art": "2",
+   "hits_total": 10,
+   "ctx": "suoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gaunamas iš veiklos, kuria verčiamasi turint verslo liudijimą (toliau – gyventojų pajamų mokestis), – kuriuo savivaldybės vadovaujasi rengdamos savo biudžetus (5 priedas). 3. Savivaldybėms 2011 ir 2013 metais iš valstybės biudžeto suteiktos p"
+  },
+  {
+   "act": "XV-393",
+   "dok_nr": "XV-393",
+   "term": "leidimo turėtojas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "veiklos sutartį, turinčius leidimą tirti žemės gelmes, suteikiantį teisę atlikti požeminio vandens paiešką ir žvalgybą, (toliau – leidimo turėtojas), kad būtų atlikti aplinkos ministro tvirtinamame tvarkos apraše nurodyti veiksmai, būtini gręžiniui registruoti Žemės gelmių registre, ir parengtas Lie"
+  }
+ ],
+ "dead_all": [
+  {
+   "act": "I-1428",
+   "dok_nr": "I-1428",
+   "term": "susijęs juridinis asmuo",
+   "art": "16",
+   "hits_total": 1,
+   "ctx": "alių organų narys, viešosios įstaigos ir su ja susijusio juridinio asmens, kurio dalyvė ar steigėja yra viešoji įstaiga (toliau – susijęs juridinis asmuo), steigėjas, dalyvis, vadovas, valdybos ar kito kolegialaus organo narys, steigėjo, dalyvio, vadovo, valdybos ar kito kolegialaus organo nario art"
+  },
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "darbinis etalonas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "vieneto etalonams kalibruoti tam tikroje organizacijoje arba tam tikroje vietoje; 4) darbinis matavimo vieneto etalonas (toliau – darbinis etalonas) – matavimo vieneto etalonas, reguliariai naudojamas matavimo priemonėms ar matavimo sistemoms kalibruoti arba jų patikrai atlikti. 18. Matavimo vieneto"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "I-1495",
+   "dok_nr": "I-1495",
+   "term": "poveikį daranti valstybė",
+   "art": "10",
+   "hits_total": 1,
+   "ctx": "jungusios prie Konvencijos, teritorijoje planuojama ūkinė veikla gali daryti reikšmingą tarpvalstybinį poveikį aplinkai (toliau – poveikį daranti valstybė), vadovaudamasi Konvencijos nuostatomis, koordinuojančioji institucija gali prašyti tarpvalstybinių konsultacijų. 14. Koordinuojančioji instituci"
+  },
+  {
+   "act": "I-1534",
+   "dok_nr": "I-1534",
+   "term": "greitaeigiai laivai",
+   "art": "16-1",
+   "hits_total": 1,
+   "ctx": "ivams, skirtiems keleiviams vežti, motoriniams vidaus vandenų laivams, kurie gali plaukti didesniu kaip 40 km/h greičiu (toliau – greitaeigiai laivai), išduodamas Europos Sąjungos vidaus vandenų laivybos sertifikatas galioja penkerius metus, visoms kitoms šio straipsnio 11 dalyje nurodytoms vidaus v"
+  },
+  {
+   "act": "I-1553",
+   "dok_nr": "I-1553",
+   "term": "Vyriausybės nutarimas",
+   "art": "18",
+   "hits_total": 2,
+   "ctx": "me dėl valstybės lygio ekstremaliosios situacijos ir (ar) karantino visoje Lietuvos Respublikos teritorijoje paskelbimo (toliau – Vyriausybės nutarimas) nurodytos vakcinos (toliau – vakcina) yra prieinamos, finansuojami darbuotojo lėšomis arba darbdavio sprendimu – darbdavio lėšomis, išskyrus atveju"
+  },
+  {
+   "act": "I-1613",
+   "dok_nr": "I-1613",
+   "term": "atestuojamieji",
+   "art": "50-1",
+   "hits_total": 1,
+   "ctx": "ų darbo patirtį radiacinės saugos srityje. 7. Siekiant įsitikinti, ar šio straipsnio 4 dalyje nurodyti fiziniai asmenys (toliau – atestuojamieji) atitinka šio straipsnio 6 dalies 2 ir 3 punktuose nurodytus reikalavimus, vykdomas atestavimo egzaminas. 8. Atestavimo egzaminas organizuojamas ne vėliau "
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "šalinimas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": " transportavimas ir pristatymas į paskirtą asmens sveikatos priežiūros įstaigą. 12. Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas. 13. Audinių, ląstelių, organų transplantacija ("
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "fizinis asmuo ar juridinis asmuo",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą. 15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kit"
+  },
+  {
+   "act": "I-2223",
+   "dok_nr": "I-2223",
+   "term": "atrankos informacija",
+   "art": "15",
+   "hits_total": 1,
+   "ctx": "ia pasiūlymus dėl informacijos, reikalingos atrankai dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo atlikti (toliau – atrankos informacija), ir (ar) poveikio aplinkai vertinimo. Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nust"
+  },
+  {
+   "act": "I-384",
+   "dok_nr": "I-384",
+   "term": "kilmės duomenys",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "enetinio potencialo nustatymas lyginant su kitais tos pačios rūšies ūkiniais gyvūnais. 4. Ūkinio gyvūno kilmės duomenys (toliau – kilmės duomenys) – duomenys, pagal kuriuos nustatoma ūkinio gyvūno kilmė pagal protėvius ir genetinis potencialas pagal protėvių produktyvumo tyrimų ir (ar) genetinio įve"
+  },
+  {
+   "act": "I-509",
+   "dok_nr": "I-509",
+   "term": "prašymų išduoti Šengeno vizas nagrinėjimas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "-30, paskelbta TAR 2022-07-14, i. k. 2022-15428 18) prašymų išduoti Šengeno vizas priėmimą ir sprendimų dėl jų priėmimą (toliau – prašymų išduoti Šengeno vizas nagrinėjimas), vadovaujantis Reglamentu (EB) Nr. 810/2009 (Vizų kodeksas) (toliau – Vizų kodeksas); 19) prašymų išduoti supaprastinto tranzi"
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "term": "vidutinis darbo užmokestis",
+   "art": "12",
+   "hits_total": 1,
+   "ctx": "ies darbo užmokesčio, taikomo apdraustųjų asmenų atitinkamų metų valstybinio socialinio draudimo įmokų bazei skaičiuoti (toliau – vidutinis darbo užmokestis). Tais atvejais, kai pagal Lietuvos Respublikos tarptautinių sutarčių nuostatas ar Europos Sąjungos socialinės apsaugos sistemų koordinavimo re"
+  },
+  {
+   "act": "I-549",
+   "dok_nr": "I-549",
+   "term": "maitintojo netekimo pensijos",
+   "art": "58",
+   "hits_total": 5,
+   "ctx": "o netekimo pensijos, paskirtos už mirusius iki 1994 m. gruodžio 31 d. asmenis buvusia iki 1994 m. gruodžio 31 d. tvarka (toliau – maitintojo netekimo pensijos); 2) ištarnauto laiko pensijos, paskirtos iki 1994 m. gruodžio 31 d.; 3) invalidumo pensijos, paskirtos iki 2005 m. liepos 1 d. 2. Našlių pen"
+  },
+  {
+   "act": "I-798",
+   "dok_nr": "I-798",
+   "term": "veikianti bendrija",
+   "art": "5",
+   "hits_total": 1,
+   "ctx": "ą prie kito daugiabučio namo butų ir kitų patalpų savininkų arba kitos paskirties pastatų savininkų įsteigtos bendrijos (toliau – veikianti bendrija), jeigu jie atitinka šio įstatymo 4 straipsnio 2 dalyje nustatytas sąlygas ir yra gavę veikiančios bendrijos valdymo organo pritarimą. 2. Butų ir kitų "
+  },
+  {
+   "act": "IX-1068",
+   "dok_nr": "IX-1068",
+   "term": "įsipareigojimų paketo perleidimas",
+   "art": "9",
+   "hits_total": 1,
+   "ctx": " visus arba dalį kitų finansų įstaigos įsipareigojimų, atsirandančių perleidus išleistų finansinių priemonių apmokėjimą (toliau – įsipareigojimų paketo perleidimas); 10) nebesiversti visų arba dalies finansinių paslaugų teikimu. 6. Lietuvos Respublikos įstatymuose arba Europos Sąjungos teisės aktuos"
+  },
+  {
+   "act": "IX-1565",
+   "dok_nr": "IX-1565",
+   "term": "Šilumos aukciono reglamentas",
+   "art": "10-1",
+   "hits_total": 4,
+   "ctx": "no duomenų valdymo sistemą ir šilumos aukciono informacinę sistemą pagal Tarybos tvirtinamą šilumos aukciono reglamentą (toliau – Šilumos aukciono reglamentas). 2. Šilumos tiekėjai Tarybos nustatyta tvarka pateikia energijos išteklių biržos operatoriui prognozuojamą gaminti ir (ar) supirkti šilumos "
+  },
+  {
+   "act": "IX-1597",
+   "dok_nr": "IX-1597",
+   "term": "Finansų įstaigų įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "likos finansinio užtikrinimo susitarimų įstatymą. 10. Finansinis turtas – Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas) apibūdintas turtas. 11. Finansų maklerio įmonė – kaip apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme, taip pat kitos valsty"
+  },
+  {
+   "act": "IX-1672",
+   "dok_nr": "IX-1672",
+   "term": "su asbesto poveikiu susiję statybos darbai",
+   "art": "18",
+   "hits_total": 1,
+   "ctx": "ukcijos, kuriose yra asbesto ar asbesto turinčių medžiagų, ir (ar) pašalinamas asbestas ar asbesto turinčios medžiagos, (toliau – su asbesto poveikiu susiję statybos darbai) vykdyti darbdavys turi turėti galiojantį Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europo"
+  },
+  {
+   "act": "IX-1905",
+   "dok_nr": "IX-1905",
+   "term": "perkančioji organizacija",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "lamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 su visais pakeitimais nuostatas sudarančios kompetentingos institucijos (toliau – perkančioji organizacija); 7) juridiniai ir fiziniai asmenys, kurie savo vardu arba per trečiuosius asmenis siunčia prekes, tai yra siuntėjai; 8) juridiniai ir fiziniai a"
+  },
+  {
+   "act": "IX-2135",
+   "dok_nr": "IX-2135",
+   "term": "Tarybos pirmininką pavaduojantis asmuo",
+   "art": "6",
+   "hits_total": 1,
+   "ctx": "ko ir Tarybos pirmininko pavaduotojo, jį pavaduoja vienas iš Tarybos narių pagal Tarybos pirmininko nustatytą eiliškumą (toliau – Tarybos pirmininką pavaduojantis asmuo). 8. Ministras Pirmininkas iki Tarybos nario kadencijos pabaigos likus ne mažiau kaip 30 kalendorinių dienų pateikia Respublikos Pr"
+  },
+  {
+   "act": "IX-2152",
+   "dok_nr": "IX-2152",
+   "term": "tarpstotis",
+   "art": "14",
+   "hits_total": 2,
+   "ctx": "ikacijų įrenginiai, įrengti geležinkelio kelyje, geležinkelio stotyse ir geležinkelio keliuose tarp geležinkelio stočių (toliau – tarpstotis), taip pat tik signalizacijai ir telekomunikacijoms reikalingos elektros srovės gamybos, transformavimo ir skirstymo įrenginiai ir statiniai iki suderintos su "
+  },
+  {
+   "act": "IX-547",
+   "dok_nr": "IX-547",
+   "term": "VSDF biudžeto struktūrinio rezultato rodiklis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "bta TAR 2023-12-23, i. k. 2023-25313 14. Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklis (toliau – VSDF biudžeto struktūrinio rezultato rodiklis) – pagal ekonominį ciklą patikslintas Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklis, parodantis, koks bū"
+  },
+  {
+   "act": "IX-602",
+   "dok_nr": "IX-602",
+   "term": "Taisyklės",
+   "art": "7",
+   "hits_total": 2,
+   "ctx": "ymėjimo išdavimo, jo pakeitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, galiojimo panaikinimo taisykles (toliau – Taisyklės). Pažymėjime nurodoma (-os) atestuoto dauginamosios medžiagos tiekėjo veiklos sritis (-ys) ir augalų grupė (-ės). 3. Pažymėjimus išduoda Vyriausybės įgaliota in"
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "įsigyjantieji vienetai",
+   "art": "41",
+   "hits_total": 3,
+   "ctx": "riai proporcingai priskirtų turto, nuosavo kapitalo ir įsipareigojimų pagrindu sukuriamas vienas ar keli nauji vienetai (toliau – įsigyjantieji vienetai); 9) vienetas (Europos bendrovė ar Europos kooperatinė bendrovė), kuris nėra likviduojamas ar nėra sukuriamas naujas vienetas, perkelia registruotą"
+  },
+  {
+   "act": "IX-884",
+   "dok_nr": "IX-884",
+   "term": "Tarybos pirmininką pavaduojantis asmuo",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "rybos pirmininko pavaduotojų, jį pavaduoja vienas iš Tarybos narių pagal Tarybos pirmininko įsakymu nustatytą eiliškumą (toliau – Tarybos pirmininką pavaduojantis asmuo). Tarybos pirmininkas ir (ar) jos nariai, kurių kadencija pasibaigusi, jeigu jie sutinka, savo pareigas eina tol, kol bus paskirti "
+  },
+  {
+   "act": "IX-986",
+   "dok_nr": "IX-986",
+   "term": "valstybės lėšomis",
+   "art": "13",
+   "hits_total": 4,
+   "ctx": "tyta tvarka. 1. Atsargos kaupiamos ir tvarkomos Agentūros, įpareigotųjų įmonių lėšomis, valstybės biudžeto asignavimais (toliau – valstybės lėšomis), kitomis teisėtai gautomis lėšomis. 2. Įpareigotosios įmonės savo lėšomis apmoka visas išlaidas, susijusias su joms šio įstatymo nustatyta tvarka apska"
+  },
+  {
+   "act": "VIII-1099",
+   "dok_nr": "VIII-1099",
+   "term": "tikslinis patikrinimas",
+   "art": "38",
+   "hits_total": 1,
+   "ctx": "kęs pakankamus įrodymus, leidžiančius atlikti patikrinimą, numatytą šio įstatymo 25 straipsnio 1 dalies 1 arba 2 punkte (toliau – tikslinis patikrinimas), arba konstatuoti pažeidimą, tačiau tik tuo atveju, jeigu iki ūkio subjekto prašymo atleisti nuo baudos pateikimo momento Konkurencijos taryba net"
+  },
+  {
+   "act": "VIII-1183",
+   "dok_nr": "VIII-1183",
+   "term": "dokumentas",
+   "art": "9",
+   "hits_total": 14,
+   "ctx": "ojų organizacijos tariamai išrašytą gaminių ir (ar) pakuočių atliekų sutvarkymą įrodantį dokumentą ir (ar) patvirtinimą (toliau – dokumentas), kuriuo remiantis buvo pasinaudota mokesčio lengvata, ir sutvarkytą gaminių ir (ar) pakuočių atliekų kiekį, – Lietuvos Respublikos vidaus rinkai tiektą gamini"
+  },
+  {
+   "act": "VIII-1316",
+   "dok_nr": "VIII-1316",
+   "term": "tarptautinė institucija",
+   "art": "33",
+   "hits_total": 1,
+   "ctx": "ungos valstybių narių bendrai įsteigtoje organizacijoje (konsorciume), civilinėje tarptautinėje operacijoje ar misijoje (toliau – tarptautinė institucija) arba užsienio valstybės institucijoje – per 3 mėnesius nuo darbo pabaigos; 3) išvykimo kartu su pagal šį įstatymą ir kitus teisės aktus priimtu, "
+  },
+  {
+   "act": "VIII-1666",
+   "dok_nr": "VIII-1666",
+   "term": "bazinė linija",
+   "art": "2",
+   "hits_total": 5,
+   "ctx": "tinai pripažintais tarptautinės teisės principais bei normomis. 6. Lietuvos Respublikos teritorinės jūros bazinė linija (toliau – bazinė linija) – Lietuvos Respublikos Vyriausybės nustatytų koordinačių taškus jūroje jungianti linija, nuo kurios matuojamas Lietuvos Respublikos teritorinės jūros ploti"
+  },
+  {
+   "act": "VIII-1881",
+   "dok_nr": "VIII-1881",
+   "term": "elektros biržos dalyvis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "nergija sistema, organizuojama paskirtojo elektros energijos rinkos operatoriaus. 33. Elektros energijos biržos dalyvis (toliau – elektros biržos dalyvis) – paskirtojo elektros energijos rinkos operatoriaus duomenų bazėje įregistruotas elektros energijos rinkos dalyvis, kuris vykdo prekybą elektros "
+  },
+  {
+   "act": "VIII-1908",
+   "dok_nr": "VIII-1908",
+   "term": "preliminariosios sutarys",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "pimo terminus ir valstybės rezervo atsakinguosius saugotojus, pagal preliminariąsias viešojo pirkimo–pardavimo sutartis (toliau – preliminariosios sutarys) ir (arba) valstybės rezervo materialinių išteklių atsargų rezervavimo sutartis (toliau – rezervavimo sutartys) planuojamų prireikus įsigyti mate"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "priverstinis sustojimas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": " nustatyta tvarka suteiktą teisę atlikti privalomąją techninę apžiūrą. 59. Priverstinis transporto priemonės sustojimas (toliau – priverstinis sustojimas) – transporto priemonės sustabdymas ar sustojimas, kai toliau važiuoti neįmanoma arba pavojinga. 60. Puspriekabė – su motorine transporto priemone"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "masė be krovinio",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": " žymimos to gamintojo prekės, siekiant išskirti jas iš kitų gamintojų prekių. 76. Transporto priemonės masė be krovinio (toliau – masė be krovinio) – transporto priemonės masė su visa degalų atsarga ir įrankių komplektu be vairuotojo, keleivių ir krovinio. 77. Transporto priemonės masė su kroviniu ("
+  },
+  {
+   "act": "VIII-500",
+   "dok_nr": "VIII-500",
+   "term": "Seimas",
+   "art": "1",
+   "hits_total": 2,
+   "ctx": "nkinimo ir kito neigiamo poveikio ir būtų užtikrintas žmonių saugumas. 2. Tais atvejais, kai Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotos tarptautinės sutartys nustato kitas gyvūnų gerovės ir apsaugos sąlygas, yra taikomos tarptautinių sutarčių sąlygos. 3. Laukinių gyvūnų gerovei ir aps"
+  },
+  {
+   "act": "VIII-512",
+   "dok_nr": "VIII-512",
+   "term": "teritorinė jūra",
+   "art": "3",
+   "hits_total": 5,
+   "ctx": ". Lietuvos Respublikos jūros uostų akvatorijos yra jūros vidaus vandenų dalis. 19. Lietuvos Respublikos teritorinė jūra (toliau – teritorinė jūra) – Lietuvos Respublikos pakrantės 12 jūrmylių pločio Baltijos jūros vandenų juosta, išskiriama nuo bazinės linijos, jungiančios labiausiai į jūrą nutolusi"
+  },
+  {
+   "act": "VIII-529",
+   "dok_nr": "VIII-529",
+   "term": "Leidimų išdavimo taisyklės",
+   "art": "11-1",
+   "hits_total": 1,
+   "ctx": "imas) išdavimo, Leidimų galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, Leidimų galiojimo panaikinimo taisykles (toliau – Leidimų išdavimo taisyklės) tvirtina aplinkos ministras. Leidimus laboratorijoms išduoda, Leidimus atnaujina, įspėjimus apie numatomą Leidimų galiojimo sustabdymą teikia,"
+  },
+  {
+   "act": "VIII-72",
+   "dok_nr": "VIII-72",
+   "term": "nelegaliai išvežti kultūros objektai",
+   "art": "1",
+   "hits_total": 1,
+   "ctx": "vežtų iš Susitariančiosios šalies teritorijos, pažeidžiant jos įstatymus, reglamentuojančius kultūros objektų eksportą, (toliau - nelegaliai išvežti kultūros objektai) grąžinimo, siekiant apsaugoti kultūros paveldą. Pagal šią Konvenciją kultūros objektais laikomi tie objektai, kurie religiniu ar pas"
+  },
+  {
+   "act": "VIII-729",
+   "dok_nr": "VIII-729",
+   "term": "susijęs juridinis asmuo",
+   "art": "23",
+   "hits_total": 1,
+   "ctx": "atronuojančiosios bendrovės ar su jomis susijusio juridinio asmens, kurio dalyvės yra šiame punkte nurodytos bendrovės, (toliau – susijęs juridinis asmuo) vadovas, kolegialaus organo narys, darbuotojas ar akcininkas; 3) neturi būti bendrovės, į kurios kolegialų organą pretenduoja, jos dukterinės arb"
+  },
+  {
+   "act": "VIII-787",
+   "dok_nr": "VIII-787",
+   "term": "organizacijos įkainiai",
+   "art": "32-1",
+   "hits_total": 1,
+   "ctx": "statydama įmokų už gaminių atliekų tvarkymą, kurias organizacijai turi mokėti organizacijos nariai ir pavedimo davėjai, (toliau – organizacijos įkainiai) dydžius, turi juos diferencijuoti, jeigu įmanoma, atsižvelgdama į gaminio ar gaminių grupės patvarumą, pataisomumą, tinkamumą pakartotinai naudoti"
+  },
+  {
+   "act": "X-1262",
+   "dok_nr": "X-1262",
+   "term": "pareiginės algos bazinis dydis",
+   "art": "24",
+   "hits_total": 1,
+   "ctx": "atymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytam pareiginės algos (atlyginimo) baziniam dydžiui (toliau – pareiginės algos bazinis dydis). 3. Deleguotiems kitiems asmenims už darbą, kai yra nukrypimų nuo normalių darbo sąlygų, mokamas padidintas, palyginti su normaliomis darb"
+  },
+  {
+   "act": "X-1313",
+   "dok_nr": "X-1313",
+   "term": "stažas",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "sąlygas: 1) gavo senatvės ar invalidumo pensiją, paskirtą turint būtinąjį valstybinio socialinio pensijų draudimo stažą (toliau – stažas) atitinkamos rūšies pensijai gauti; 2) visą laiką arba atskirais laikotarpiais turėjo draudžiamųjų pajamų, dėl kurių dydžio jiems buvo mokama ne visa paskirta sena"
+  },
+  {
+   "act": "X-296",
+   "dok_nr": "X-296",
+   "term": "išlaikytinis",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "gramą ir atliekanti kitas šiame įstatyme nustatytas funkcijas. 2. Nuo smurtinio nusikaltimo mirusio asmens išlaikytinis (toliau – išlaikytinis) – asmens, kuriam smurtiniu nusikaltimu buvo atimta gyvybė, mirties dieną išlaikomas arba tą dieną turėjęs teisę gauti iš jo išlaikymą asmuo. 3. Nuo smurtini"
+  },
+  {
+   "act": "X-709",
+   "dok_nr": "X-709",
+   "term": "konsiliumas",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "yje neregistruotą vardinį vaistinį preparatą galima skirti tik asmens sveikatos priežiūros įstaigos gydytojų konsiliumo (toliau – konsiliumas) sprendimu gavus rašytinį asmens sveikatos priežiūros įstaigos medicinos etikos komisijos pritarimą ir Pacientų teisių ir žalos sveikatai atlyginimo įstatymo "
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "prijungimo išlaidos",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "statyta kitaip. 26. Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų. 27"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "liekamasis derinys",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ngos valstybė narė ir (ar) Europos ekonominės erdvės valstybė. 47-1. Valstybės narės liekamasis energijos rūšių derinys (toliau – liekamasis derinys) – visas valstybės narės metinis įvairių rūšių energijos kiekis atėmus panaikintose atsinaujinančių išteklių energijos kilmės garantijose nurodytą ener"
+  },
+  {
+   "act": "XI-2053",
+   "dok_nr": "XI-2053",
+   "term": "Energetikos įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Gamtinių dujų įstatyme ir kituose teisės aktuose. 1. Lietuvos Respublikos teritorijoje turi būti įrengtas SGD terminalas ir jo efektyvų veikimą už"
+  },
+  {
+   "act": "XI-2411",
+   "dok_nr": "XI-2411",
+   "term": "juridinis asmuo",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "ministravimu ir sveikatos draudimo įmokų surinkimu. 1. Fizinis arba juridinis asmuo, kita organizacija ar jos padalinys (toliau – juridinis asmuo), kurie gauna žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitą, yra laikomi paslaugų gavėjais. 2. Fizinis asmuo, kuris teikia žemės ūkio ir miš"
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "patronuojamoji įstaiga ES",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ertvarkytinos grupės laikosi šio įstatymo 26 straipsnio 3 dalies nuostatų. 15. Patronuojamoji įstaiga Europos Sąjungoje (toliau – patronuojamoji įstaiga ES) –trečiosios valstybės patronuojančiosios įmonės valstybėje narėje įsteigta patronuojamoji kredito įstaiga arba patronuojamoji finansų maklerio "
+  },
+  {
+   "act": "XII-1869",
+   "dok_nr": "XII-1869",
+   "term": "aplinkos ministras",
+   "art": "684",
+   "hits_total": 14,
+   "ctx": "t medžiotojo bilietą. 2. Medžiotojo bilietų paėmimo ir grąžinimo tvarką nustato Lietuvos Respublikos aplinkos ministras (toliau – aplinkos ministras). 1. Teisės naudoti elektroninių ryšių išteklius, teisės užsiimti radijo mėgėjų ir kitų radijo stočių naudotojų veikla atėmimas vykdomas panaikinant at"
+  },
+  {
+   "act": "XII-2470",
+   "dok_nr": "XII-2470",
+   "term": "siunčiančioji užsienio įmonė",
+   "art": "56",
+   "hits_total": 1,
+   "ctx": "ramą, lėšas. 6. Darbdavys, jeigu jis yra subrangovas, arba įmonė, atsiuntusi trečiosios šalies pilietį laikinai dirbti, (toliau – siunčiančioji užsienio įmonė), ne vėliau kaip prieš 1 darbo dieną iki trečiosios šalies piliečio darbo Lietuvos Respublikoje pradžios turi raštu informuoti rangovą arba į"
+  },
+  {
+   "act": "XII-2608",
+   "dok_nr": "XII-2608",
+   "term": "autologinis naudojimas",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": "osios valstybės teritoriją. 23. Žmogaus lytinių ląstelių, reprodukcinių audinių ir (ar) embrionų autologinis naudojimas (toliau – autologinis naudojimas) – žmogaus lytinių ląstelių naudojimas pagalbinio apvaisinimo paslaugoms asmeniui, kurio jos yra, teikti, žmogaus reprodukcinių audinių naudojimas "
+  },
+  {
+   "act": "XII-2702",
+   "dok_nr": "XII-2702",
+   "term": "skaičiuojamasis laikotarpis",
+   "art": "8",
+   "hits_total": 1,
+   "ctx": "bės energijos vartojimo efektyvumo didinimo veiksmų planų įgyvendinimo rezultatai per paskutinius 4 kalendorinius metus (toliau – skaičiuojamasis laikotarpis) neatitinka savivaldybės energijos vartojimo efektyvumo didinimo veiksmų plane nustatytų energijos vartojimo efektyvumo didinimo pagrįstų plan"
+  },
+  {
+   "act": "XIII-2825",
+   "dok_nr": "XIII-2825",
+   "term": "Policijos departamentas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "nusikalstamų grupių, kurias identifikuoja Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Policijos departamentas), narių sąrašus, sudaromus vadovaujantis įstatyme įtvirtintais kriterijais; 5) kurie yra šios dalies 1, 2, 3 ar 4 punkte nurodyto asmens sutuoktin"
+  },
+  {
+   "act": "XIII-328",
+   "dok_nr": "XIII-328",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "XIV-2297",
+   "dok_nr": "XIV-2297",
+   "term": "gyventojų pajamų mokestis",
+   "art": "2",
+   "hits_total": 10,
+   "ctx": "suoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gaunamas iš veiklos, kuria verčiamasi turint verslo liudijimą (toliau – gyventojų pajamų mokestis), – kuriuo savivaldybės vadovaujasi rengdamos savo biudžetus (5 priedas). 3. Savivaldybėms 2011 ir 2013 metais iš valstybės biudžeto suteiktos p"
+  },
+  {
+   "act": "XIV-352",
+   "dok_nr": "XIV-352",
+   "term": "senatvės pensijos amžius",
+   "art": "8",
+   "hits_total": 5,
+   "ctx": " sukakę Lietuvos Respublikos socialinio draudimo pensijų įstatyme nustatytą socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius).“. 4.2022 m. sausio 1 d. įsigalioja tokia šio įstatymo 3 straipsnio redakcija: „3 straipsnis. Vienišo asmens išmokos dydis Vienišo asmens išmoko"
+  },
+  {
+   "act": "XIV-409",
+   "dok_nr": "XIV-409",
+   "term": "Vertinimo institucija",
+   "art": "8",
+   "hits_total": 2,
+   "ctx": "auja su kitomis Lietuvos Respublikos valstybės institucijomis ir įstaigomis. Valstybinė maisto ir veterinarijos tarnyba (toliau – Vertinimo institucija) pagal Agentūros, Konkurencijos tarybos, tiekėjų ir pirkėjų prašymus: 1) atlieka žemės ūkio ir maisto produktų priskyrimo prie greitai gendančių žem"
+  },
+  {
+   "act": "XV-393",
+   "dok_nr": "XV-393",
+   "term": "leidimo turėtojas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "veiklos sutartį, turinčius leidimą tirti žemės gelmes, suteikiantį teisę atlikti požeminio vandens paiešką ir žvalgybą, (toliau – leidimo turėtojas), kad būtų atlikti aplinkos ministro tvirtinamame tvarkos apraše nurodyti veiksmai, būtini gręžiniui registruoti Žemės gelmių registre, ir parengtas Lie"
+  }
+ ],
+ "dead123_all": [
+  {
+   "act": "I-1452",
+   "dok_nr": "I-1452",
+   "term": "darbinis etalonas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "vieneto etalonams kalibruoti tam tikroje organizacijoje arba tam tikroje vietoje; 4) darbinis matavimo vieneto etalonas (toliau – darbinis etalonas) – matavimo vieneto etalonas, reguliariai naudojamas matavimo priemonėms ar matavimo sistemoms kalibruoti arba jų patikrai atlikti. 18. Matavimo vieneto"
+  },
+  {
+   "act": "I-1491",
+   "dok_nr": "I-1491",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "I-1626",
+   "dok_nr": "I-1626",
+   "term": "šalinimas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": " transportavimas ir pristatymas į paskirtą asmens sveikatos priežiūros įstaigą. 12. Audinių, ląstelių, organų šalinimas (toliau – šalinimas) – transplantuoti nepanaudotų (arba dėl atmetimo reakcijos neprigijusių) audinių, ląstelių, organų sunaikinimas. 13. Audinių, ląstelių, organų transplantacija ("
+  },
+  {
+   "act": "I-1863",
+   "dok_nr": "I-1863",
+   "term": "fizinis asmuo ar juridinis asmuo",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą. 15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kit"
+  },
+  {
+   "act": "I-384",
+   "dok_nr": "I-384",
+   "term": "kilmės duomenys",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "enetinio potencialo nustatymas lyginant su kitais tos pačios rūšies ūkiniais gyvūnais. 4. Ūkinio gyvūno kilmės duomenys (toliau – kilmės duomenys) – duomenys, pagal kuriuos nustatoma ūkinio gyvūno kilmė pagal protėvius ir genetinis potencialas pagal protėvių produktyvumo tyrimų ir (ar) genetinio įve"
+  },
+  {
+   "act": "I-509",
+   "dok_nr": "I-509",
+   "term": "prašymų išduoti Šengeno vizas nagrinėjimas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "-30, paskelbta TAR 2022-07-14, i. k. 2022-15428 18) prašymų išduoti Šengeno vizas priėmimą ir sprendimų dėl jų priėmimą (toliau – prašymų išduoti Šengeno vizas nagrinėjimas), vadovaujantis Reglamentu (EB) Nr. 810/2009 (Vizų kodeksas) (toliau – Vizų kodeksas); 19) prašymų išduoti supaprastinto tranzi"
+  },
+  {
+   "act": "IX-1597",
+   "dok_nr": "IX-1597",
+   "term": "Finansų įstaigų įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "likos finansinio užtikrinimo susitarimų įstatymą. 10. Finansinis turtas – Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas) apibūdintas turtas. 11. Finansų maklerio įmonė – kaip apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme, taip pat kitos valsty"
+  },
+  {
+   "act": "IX-1905",
+   "dok_nr": "IX-1905",
+   "term": "perkančioji organizacija",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "lamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 su visais pakeitimais nuostatas sudarančios kompetentingos institucijos (toliau – perkančioji organizacija); 7) juridiniai ir fiziniai asmenys, kurie savo vardu arba per trečiuosius asmenis siunčia prekes, tai yra siuntėjai; 8) juridiniai ir fiziniai a"
+  },
+  {
+   "act": "IX-547",
+   "dok_nr": "IX-547",
+   "term": "VSDF biudžeto struktūrinio rezultato rodiklis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "bta TAR 2023-12-23, i. k. 2023-25313 14. Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklis (toliau – VSDF biudžeto struktūrinio rezultato rodiklis) – pagal ekonominį ciklą patikslintas Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklis, parodantis, koks bū"
+  },
+  {
+   "act": "VIII-1666",
+   "dok_nr": "VIII-1666",
+   "term": "bazinė linija",
+   "art": "2",
+   "hits_total": 5,
+   "ctx": "tinai pripažintais tarptautinės teisės principais bei normomis. 6. Lietuvos Respublikos teritorinės jūros bazinė linija (toliau – bazinė linija) – Lietuvos Respublikos Vyriausybės nustatytų koordinačių taškus jūroje jungianti linija, nuo kurios matuojamas Lietuvos Respublikos teritorinės jūros ploti"
+  },
+  {
+   "act": "VIII-1881",
+   "dok_nr": "VIII-1881",
+   "term": "elektros biržos dalyvis",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "nergija sistema, organizuojama paskirtojo elektros energijos rinkos operatoriaus. 33. Elektros energijos biržos dalyvis (toliau – elektros biržos dalyvis) – paskirtojo elektros energijos rinkos operatoriaus duomenų bazėje įregistruotas elektros energijos rinkos dalyvis, kuris vykdo prekybą elektros "
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "priverstinis sustojimas",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": " nustatyta tvarka suteiktą teisę atlikti privalomąją techninę apžiūrą. 59. Priverstinis transporto priemonės sustojimas (toliau – priverstinis sustojimas) – transporto priemonės sustabdymas ar sustojimas, kai toliau važiuoti neįmanoma arba pavojinga. 60. Puspriekabė – su motorine transporto priemone"
+  },
+  {
+   "act": "VIII-2043",
+   "dok_nr": "VIII-2043",
+   "term": "masė be krovinio",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": " žymimos to gamintojo prekės, siekiant išskirti jas iš kitų gamintojų prekių. 76. Transporto priemonės masė be krovinio (toliau – masė be krovinio) – transporto priemonės masė su visa degalų atsarga ir įrankių komplektu be vairuotojo, keleivių ir krovinio. 77. Transporto priemonės masė su kroviniu ("
+  },
+  {
+   "act": "VIII-500",
+   "dok_nr": "VIII-500",
+   "term": "Seimas",
+   "art": "1",
+   "hits_total": 2,
+   "ctx": "nkinimo ir kito neigiamo poveikio ir būtų užtikrintas žmonių saugumas. 2. Tais atvejais, kai Lietuvos Respublikos Seimo (toliau – Seimas) ratifikuotos tarptautinės sutartys nustato kitas gyvūnų gerovės ir apsaugos sąlygas, yra taikomos tarptautinių sutarčių sąlygos. 3. Laukinių gyvūnų gerovei ir aps"
+  },
+  {
+   "act": "VIII-512",
+   "dok_nr": "VIII-512",
+   "term": "teritorinė jūra",
+   "art": "3",
+   "hits_total": 5,
+   "ctx": ". Lietuvos Respublikos jūros uostų akvatorijos yra jūros vidaus vandenų dalis. 19. Lietuvos Respublikos teritorinė jūra (toliau – teritorinė jūra) – Lietuvos Respublikos pakrantės 12 jūrmylių pločio Baltijos jūros vandenų juosta, išskiriama nuo bazinės linijos, jungiančios labiausiai į jūrą nutolusi"
+  },
+  {
+   "act": "VIII-72",
+   "dok_nr": "VIII-72",
+   "term": "nelegaliai išvežti kultūros objektai",
+   "art": "1",
+   "hits_total": 1,
+   "ctx": "vežtų iš Susitariančiosios šalies teritorijos, pažeidžiant jos įstatymus, reglamentuojančius kultūros objektų eksportą, (toliau - nelegaliai išvežti kultūros objektai) grąžinimo, siekiant apsaugoti kultūros paveldą. Pagal šią Konvenciją kultūros objektais laikomi tie objektai, kurie religiniu ar pas"
+  },
+  {
+   "act": "X-1313",
+   "dok_nr": "X-1313",
+   "term": "stažas",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "sąlygas: 1) gavo senatvės ar invalidumo pensiją, paskirtą turint būtinąjį valstybinio socialinio pensijų draudimo stažą (toliau – stažas) atitinkamos rūšies pensijai gauti; 2) visą laiką arba atskirais laikotarpiais turėjo draudžiamųjų pajamų, dėl kurių dydžio jiems buvo mokama ne visa paskirta sena"
+  },
+  {
+   "act": "X-296",
+   "dok_nr": "X-296",
+   "term": "išlaikytinis",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "gramą ir atliekanti kitas šiame įstatyme nustatytas funkcijas. 2. Nuo smurtinio nusikaltimo mirusio asmens išlaikytinis (toliau – išlaikytinis) – asmens, kuriam smurtiniu nusikaltimu buvo atimta gyvybė, mirties dieną išlaikomas arba tą dieną turėjęs teisę gauti iš jo išlaikymą asmuo. 3. Nuo smurtini"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "prijungimo išlaidos",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "statyta kitaip. 26. Energijos iš atsinaujinančių išteklių gamybos įrenginių prijungimo prie energetikos tinklų išlaidos (toliau – prijungimo išlaidos) – pinigų suma, reikalinga energijos iš atsinaujinančių išteklių gamybos įrenginiams prijungti prie energetikos tinklų operatoriaus valdomų tinklų. 27"
+  },
+  {
+   "act": "XI-1375",
+   "dok_nr": "XI-1375",
+   "term": "liekamasis derinys",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ngos valstybė narė ir (ar) Europos ekonominės erdvės valstybė. 47-1. Valstybės narės liekamasis energijos rūšių derinys (toliau – liekamasis derinys) – visas valstybės narės metinis įvairių rūšių energijos kiekis atėmus panaikintose atsinaujinančių išteklių energijos kilmės garantijose nurodytą ener"
+  },
+  {
+   "act": "XI-2053",
+   "dok_nr": "XI-2053",
+   "term": "Energetikos įstatymas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas), Gamtinių dujų įstatyme ir kituose teisės aktuose. 1. Lietuvos Respublikos teritorijoje turi būti įrengtas SGD terminalas ir jo efektyvų veikimą už"
+  },
+  {
+   "act": "XI-2411",
+   "dok_nr": "XI-2411",
+   "term": "juridinis asmuo",
+   "art": "3",
+   "hits_total": 2,
+   "ctx": "ministravimu ir sveikatos draudimo įmokų surinkimu. 1. Fizinis arba juridinis asmuo, kita organizacija ar jos padalinys (toliau – juridinis asmuo), kurie gauna žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitą, yra laikomi paslaugų gavėjais. 2. Fizinis asmuo, kuris teikia žemės ūkio ir miš"
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "patronuojamoji įstaiga ES",
+   "art": "2",
+   "hits_total": 1,
+   "ctx": "ertvarkytinos grupės laikosi šio įstatymo 26 straipsnio 3 dalies nuostatų. 15. Patronuojamoji įstaiga Europos Sąjungoje (toliau – patronuojamoji įstaiga ES) –trečiosios valstybės patronuojančiosios įmonės valstybėje narėje įsteigta patronuojamoji kredito įstaiga arba patronuojamoji finansų maklerio "
+  },
+  {
+   "act": "XII-2608",
+   "dok_nr": "XII-2608",
+   "term": "autologinis naudojimas",
+   "art": "2",
+   "hits_total": 3,
+   "ctx": "osios valstybės teritoriją. 23. Žmogaus lytinių ląstelių, reprodukcinių audinių ir (ar) embrionų autologinis naudojimas (toliau – autologinis naudojimas) – žmogaus lytinių ląstelių naudojimas pagalbinio apvaisinimo paslaugoms asmeniui, kurio jos yra, teikti, žmogaus reprodukcinių audinių naudojimas "
+  },
+  {
+   "act": "XIII-2825",
+   "dok_nr": "XIII-2825",
+   "term": "Policijos departamentas",
+   "art": "2",
+   "hits_total": 2,
+   "ctx": "nusikalstamų grupių, kurias identifikuoja Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Policijos departamentas), narių sąrašus, sudaromus vadovaujantis įstatyme įtvirtintais kriterijais; 5) kurie yra šios dalies 1, 2, 3 ar 4 punkte nurodyto asmens sutuoktin"
+  },
+  {
+   "act": "XIII-328",
+   "dok_nr": "XIII-328",
+   "term": "NACE",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "EB) Nr. 2195/2002.2. Jeigu apibrėžtys BVPŽ ir Europos Bendrijos statistiniame ekonominės veiklos rūšių klasifikatoriuje (toliau – NACE), nustatytame 1990 m. spalio 9 d. Tarybos reglamentu (EEB) Nr. 3037/90 dėl statistinio Europos Bendrijos ekonominės veiklos rūšių klasifikatoriaus (OL 1990 L 293, p."
+  },
+  {
+   "act": "XIV-2297",
+   "dok_nr": "XIV-2297",
+   "term": "gyventojų pajamų mokestis",
+   "art": "2",
+   "hits_total": 10,
+   "ctx": "suoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gaunamas iš veiklos, kuria verčiamasi turint verslo liudijimą (toliau – gyventojų pajamų mokestis), – kuriuo savivaldybės vadovaujasi rengdamos savo biudžetus (5 priedas). 3. Savivaldybėms 2011 ir 2013 metais iš valstybės biudžeto suteiktos p"
+  },
+  {
+   "act": "XV-393",
+   "dok_nr": "XV-393",
+   "term": "leidimo turėtojas",
+   "art": "3",
+   "hits_total": 1,
+   "ctx": "veiklos sutartį, turinčius leidimą tirti žemės gelmes, suteikiantį teisę atlikti požeminio vandens paiešką ir žvalgybą, (toliau – leidimo turėtojas), kad būtų atlikti aplinkos ministro tvirtinamame tvarkos apraše nurodyti veiksmai, būtini gręžiniui registruoti Žemės gelmių registre, ir parengtas Lie"
+  }
+ ],
+ "dead_terms_top": [
+  [
+   "susijęs juridinis asmuo",
+   2
+  ],
+  [
+   "NACE",
+   2
+  ],
+  [
+   "Tarybos pirmininką pavaduojantis asmuo",
+   2
+  ],
+  [
+   "darbinis etalonas",
+   1
+  ],
+  [
+   "poveikį daranti valstybė",
+   1
+  ],
+  [
+   "greitaeigiai laivai",
+   1
+  ],
+  [
+   "Vyriausybės nutarimas",
+   1
+  ],
+  [
+   "atestuojamieji",
+   1
+  ],
+  [
+   "šalinimas",
+   1
+  ],
+  [
+   "fizinis asmuo ar juridinis asmuo",
+   1
+  ],
+  [
+   "atrankos informacija",
+   1
+  ],
+  [
+   "kilmės duomenys",
+   1
+  ],
+  [
+   "prašymų išduoti Šengeno vizas nagrinėjimas",
+   1
+  ],
+  [
+   "vidutinis darbo užmokestis",
+   1
+  ],
+  [
+   "maitintojo netekimo pensijos",
+   1
+  ],
+  [
+   "veikianti bendrija",
+   1
+  ],
+  [
+   "įsipareigojimų paketo perleidimas",
+   1
+  ],
+  [
+   "Šilumos aukciono reglamentas",
+   1
+  ],
+  [
+   "Finansų įstaigų įstatymas",
+   1
+  ],
+  [
+   "su asbesto poveikiu susiję statybos darbai",
+   1
+  ]
+ ],
+ "dead123_terms_top": [
+  [
+   "NACE",
+   2
+  ],
+  [
+   "darbinis etalonas",
+   1
+  ],
+  [
+   "šalinimas",
+   1
+  ],
+  [
+   "fizinis asmuo ar juridinis asmuo",
+   1
+  ],
+  [
+   "kilmės duomenys",
+   1
+  ],
+  [
+   "prašymų išduoti Šengeno vizas nagrinėjimas",
+   1
+  ],
+  [
+   "Finansų įstaigų įstatymas",
+   1
+  ],
+  [
+   "perkančioji organizacija",
+   1
+  ],
+  [
+   "VSDF biudžeto struktūrinio rezultato rodiklis",
+   1
+  ],
+  [
+   "bazinė linija",
+   1
+  ],
+  [
+   "elektros biržos dalyvis",
+   1
+  ],
+  [
+   "priverstinis sustojimas",
+   1
+  ],
+  [
+   "masė be krovinio",
+   1
+  ],
+  [
+   "Seimas",
+   1
+  ],
+  [
+   "teritorinė jūra",
+   1
+  ],
+  [
+   "nelegaliai išvežti kultūros objektai",
+   1
+  ],
+  [
+   "stažas",
+   1
+  ],
+  [
+   "išlaikytinis",
+   1
+  ],
+  [
+   "prijungimo išlaidos",
+   1
+  ],
+  [
+   "liekamasis derinys",
+   1
+  ]
+ ],
+ "forward_sample": [
+  {
+   "act": "IX-1691",
+   "dok_nr": "IX-1691",
+   "term": "VSDF",
+   "before_hits": 15,
+   "ctx": "stre. 10. VSDF valdyba kiekvienais kalendoriniais metais iki sausio 31 dienos per Valstybinio socialinio draudimo fondo (toliau – VSDF) elektroninę gyventojų aptarnavimo sistemą informuoja pilnamečius asmenis, kurie tų metų sausio 1 dieną yra jaunesni kaip 40 metų ir apie kurių draustumą tų metų sau"
+  },
+  {
+   "act": "IX-569",
+   "dok_nr": "IX-569",
+   "term": "KN",
+   "before_hits": 1,
+   "ctx": "ermentuoti gėrimai ir tarpiniai produktai, kaip tai apibrėžta šiame straipsnyje. 8. Alus – Kombinuotosios nomenklatūros (toliau – KN) 2203 pozicijoje klasifikuojamas alkoholinis gėrimas, kurio faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 0,5 procento, taip pat bet koks gėrimas,"
+  },
+  {
+   "act": "VIII-1183",
+   "dok_nr": "VIII-1183",
+   "term": "PET",
+   "before_hits": 4,
+   "ctx": "očių atliekomis už tą gaminių ir (ar) pripildytų pakuočių, išskyrus kombinuotas, plastikines ir polietileno tereftalato (toliau – PET) pakuotes, kiekį, kuris proporcingas įvykdytos gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties daliai. Mokesčio mokėtojai atleidžiami nuo moke"
+  },
+  {
+   "act": "VIII-1897",
+   "dok_nr": "VIII-1897",
+   "term": "ISO",
+   "before_hits": 1,
+   "ctx": "yra nustatyti, ir (ar) tarptautinius saugios laivybos reikalavimus, ir (ar) Tarptautinės standartizacijos organizacijos (toliau – ISO) standartus; 3) turėti įdarbintų specialistų, gamintojo darbuotojų ar ne trumpesnę kaip 2 metų darbo patirtį turinčių ūkio subjekto darbuotojų, apmokytų atlikti gelbė"
+  },
+  {
+   "act": "X-1567",
+   "dok_nr": "X-1567",
+   "term": "ETBG",
+   "before_hits": 1,
+   "ctx": "Reglamentas), nurodyto šio įstatymo priede, taikymą. 2. Įstatymas taikomas Europos teritorinio bendradarbiavimo grupėms (toliau – ETBG), kurių buveinė yra Lietuvos Respublikoje, ir ETBG, kurių buveinė nėra Lietuvos Respublikoje, nariams, taip pat juridiniams asmenims, siekiantiems jais tapti, jeigu "
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "ES",
+   "before_hits": 6,
+   "ctx": "s sistema – sistema, nustatyta Sutarties dėl Europos Sąjungos veikimo 107, 108 bei 109 straipsniais ir Europos Sąjungos (toliau – ES) teisės aktais, įskaitant gaires, komunikatus ir pranešimus, priimtais pagal Sutarties dėl Europos Sąjungos veikimo 108 straipsnio 4 dalį arba 109 straipsnį. 5. Finans"
+  },
+  {
+   "act": "XIV-196",
+   "dok_nr": "XIV-196",
+   "term": "TEN-T",
+   "before_hits": 2,
+   "ctx": "uvos didžiuosiuose miestuose, taip pat šalia valstybinės reikšmės kelių, priklausančių transeuropinio transporto tinklo (toliau – TEN-T) pagrindiniam tinklui ir TEN-T visuotiniam tinklui. 3. Įrengtos viešai prieinamos įkrovimo stotelės, skirtos elektromobiliams įkrauti, turi atitikti elektromobilių "
+  }
+ ],
+ "duplicate_groups": [
+  {
+   "act": "I-796",
+   "dok_nr": "I-796",
+   "term": "įsigyjantis asmuo",
+   "count": 2,
+   "sentences": [
+    "Atšaukus licenciją, kredito unija neturi teisės teikti finansinių paslaugų, išskyrus atsiskaitymą su kredito unijos kreditoriais, atliekant indėlių draudimo išmokų mokėjimus pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 1",
+    "Kredito unijos turto ir teisių perleidimo šiame skirsnyje nustatyta tvarka (toliau šiame skirsnyje – turto ir teisių perleidimas) kredito įstaigos licenciją turinčiam įsigyjančiam asmeniui (toliau – įsigyjantis asmuo) taikymo galutinis tiks"
+   ]
+  },
+  {
+   "act": "IX-1565",
+   "dok_nr": "IX-1565",
+   "term": "Šilumos kainų nustatymo metodika",
+   "count": 2,
+   "sentences": [
+    "Pasibaigus šio straipsnio 3 dalyje įtvirtintam šilumos aukciono dalyvio konkurencinės šilumos gamybos veiklos reguliavimo laikotarpiui ir šilumos aukciono dalyvio konkurencinei šilumos gamybos veiklai tapus nereguliuojama, Tarybos tvirtinam",
+    "Šilumos tiekėjo ekonomiškai pagrįstos atliekinę šilumą tiekiančių įrenginių prijungimo prie šilumos perdavimo tinklų sąnaudos įvertinamos Tarybos tvirtinamoje šilumos kainų nustatymo metodikoje (toliau – Šilumos kainų nustatymo metodika) nu"
+   ]
+  },
+  {
+   "act": "IX-1709",
+   "dok_nr": "IX-1709",
+   "term": "finansuojamasis subjektas",
+   "count": 2,
+   "sentences": [
+    "Finansuojamasis kolektyvinio investavimo subjektas (toliau – finansuojamasis subjektas) – kolektyvinio investavimo subjektas arba jo subfondas, atitinkantis šias sąlygas: 1) jo investicinių vienetų ar akcijų yra įsigijęs bent vienas finansu",
+    "Finansuojantysis kolektyvinio investavimo subjektas (toliau – finansuojantysis subjektas) – kolektyvinio investavimo subjektas arba jo subfondas, kuris ne mažiau kaip 85 procentus savo grynųjų aktyvų investuoja į finansuojamąjį subjektą, la"
+   ]
+  },
+  {
+   "act": "IX-352",
+   "dok_nr": "IX-352",
+   "term": "paraiška",
+   "count": 3,
+   "sentences": [
+    "Už patento paraiškos (toliau – paraiška) padavimą 86 1.1.",
+    "Už paraiškos įregistruoti dizainą (toliau – paraiška) padavimą 69 1.1.",
+    "Paraiškos įregistruoti prekių ženklą (toliau – paraiška) mokestis 180 1.1."
+   ]
+  },
+  {
+   "act": "IX-375",
+   "dok_nr": "IX-375",
+   "term": "produktas",
+   "count": 2,
+   "sentences": [
+    "Genetiškai modifikuotas produktas (toliau – produktas) – preparatas, kurio sudėtyje yra ar kuris susideda iš genetiškai modifikuotų organizmų ar genetiškai modifikuotų organizmų kombinacijų ir kuris tiekiamas rinkai.",
+    "Fiziniai ir juridiniai asmenys, planuojantys pirmą kartą vykdyti genetiškai modifikuoto organizmo, kaip produkto ar esančio kituose produktuose (toliau – produktas), tiekimo rinkai veiklą, turi: 1) pateikti Aplinkos ministerijai pranešimą a"
+   ]
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "Direktyva 2003/49/EB",
+   "count": 2,
+   "sentences": [
+    "Tarybos direktyvos 2003/49/EB dėl bendros apmokestinimo sistemos, taikomos palūkanų ir autorinių atlyginimų mokėjimams tarp skirtingų valstybių narių asocijuotų bendrovių (toliau – Direktyva 2003/49/EB) priede, ir esantis Direktyvos 2003/49",
+    "Tarybos direktyvos 90/434/EB dėl bendros mokesčių sistemos, taikomos įvairių valstybių narių įmonių jungimui, skaidymui, turto perleidimui ir keitimuisi akcijomis, (toliau – Direktyva 90/434/EB) priede, ir esančių Direktyvos 90/434/EB 3 str"
+   ]
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "įsigyjamieji vienetai",
+   "count": 4,
+   "sentences": [
+    "vienas ar keli vienetai, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), prijungiami prie kito, jau esančio, vieneto (toliau – įsigyjantysis vienetas) ir prijungimo momentu visas įsigyjamųjų vienetų turtas, teisės i",
+    "du ar daugiau vienetų, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), sujungiami į naują vienetą (toliau – įsigyjantysis vienetas) ir sujungimo momentu įsigyjamųjų vienetų turtas, teisės ir pareigos pereina įsigyja",
+    "du ar daugiau vienetų, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), sujungiami į naują vienetą (toliau – įsigyjantysis vienetas) ir sujungimo momentu įsigyjamųjų vienetų turtas, teisės ir pareigos pereina įsigyja",
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria"
+   ]
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "įsigyjantysis vienetas",
+   "count": 5,
+   "sentences": [
+    "vienas ar keli vienetai, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), prijungiami prie kito, jau esančio, vieneto (toliau – įsigyjantysis vienetas) ir prijungimo momentu visas įsigyjamųjų vienetų turtas, teisės i",
+    "du ar daugiau vienetų, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), sujungiami į naują vienetą (toliau – įsigyjantysis vienetas) ir sujungimo momentu įsigyjamųjų vienetų turtas, teisės ir pareigos pereina įsigyja",
+    "du ar daugiau vienetų, baigę veiklą be likvidavimo procedūros (toliau – įsigyjamieji vienetai), sujungiami į naują vienetą (toliau – įsigyjantysis vienetas) ir sujungimo momentu įsigyjamųjų vienetų turtas, teisės ir pareigos pereina įsigyja",
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria",
+    "turėti daugiau kaip 1/2 to vieneto akcijų suteikiamų balsų) (toliau – įsigyjantysis vienetas) ar turėdamas daugumą balsų (t."
+   ]
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "įsigyjantieji vienetai",
+   "count": 3,
+   "sentences": [
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria",
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria",
+    "daugiau kaip 1/2 to vieneto akcijų suteikiamų balsų) ir siekdamas įsigyti daugiau to vieneto akcijų, perleidžia išleidžiamas savo akcijas (dalis, pajus) mainais įsigyjamojo vieneto dalyviams už jų turimas įsigyjamojo vieneto akcijas; jei, k"
+   ]
+  },
+  {
+   "act": "IX-675",
+   "dok_nr": "IX-675",
+   "term": "perleidžiantysis vienetas",
+   "count": 3,
+   "sentences": [
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria",
+    "vienetas, baigiantis veiklą be likvidavimo procedūros (toliau – įsigyjamasis vienetas), išdalija ar išskaido savo turtą, teises ir pareigas į dvi ar daugiau dalių ir tuo pačiu momentu jos pereina dviem ar daugiau jau esančių ar naujai kuria",
+    "daugiau kaip 1/2 to vieneto akcijų suteikiamų balsų) ir siekdamas įsigyti daugiau to vieneto akcijų, perleidžia išleidžiamas savo akcijas (dalis, pajus) mainais įsigyjamojo vieneto dalyviams už jų turimas įsigyjamojo vieneto akcijas; jei, k"
+   ]
+  },
+  {
+   "act": "VIII-275",
+   "dok_nr": "VIII-275",
+   "term": "Finansinių nusikaltimų tyrimo tarnyba",
+   "count": 2,
+   "sentences": [
+    "Finansinė informacija – Finansinių nusikaltimų tyrimo tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Finansinių nusikaltimų tyrimo tarnyba) jau turima įgyvendinant pinigų plovimo ir (ar) teroristų finansavimo preve",
+    "ANTRASIS SKIRSNIS UŽ PINIGŲ PLOVIMO IR (ar) TERORISTŲ FINANSAVIMO PREVENCIJĄ ATSAKINGOS INSTITUCIJOS Lietuvos Respublikos Vyriausybė, Finansinių nusikaltimų tyrimo tarnyba prie Vidaus reikalų ministerijos (toliau – Finansinių nusikaltimų ty"
+   ]
+  },
+  {
+   "act": "VIII-602",
+   "dok_nr": "VIII-602",
+   "term": "pareiškėjas",
+   "count": 2,
+   "sentences": [
+    "Valstybinė vaistų kontrolės tarnyba, nustačiusi, kad gauta paraiška nevisiškai ar netaisyklingai užpildyta arba joje pateikti neteisingi duomenys, arba pateikti ne visi dokumentai, kurių reikia licencijai išduoti, arba jie neatitinka Licenc",
+    "Vyriausybės įgaliota institucija, įvertinusi prašymą išduoti specialųjį leidimą pateikusio juridinio asmens (toliau – pareiškėjas) atitiktį šio įstatymo 21-8straipsnyje nustatytiems reikalavimams, per 45 kalendorines dienas nuo prašymo išdu"
+   ]
+  },
+  {
+   "act": "XI-1491",
+   "dok_nr": "XI-1491",
+   "term": "komisija",
+   "count": 2,
+   "sentences": [
+    "Viešųjų pirkimų tarnyba turi teisę: 1) savarankiškai pasirinkti tikrinimo objektą, būdą, mastą ir laiką; 2) gauti perkančiosios organizacijos, pirkimo komisijos (toliau – komisija) ar jos narių, pirkimo procedūrose dalyvaujančių ekspertų, k",
+    "Perkančioji organizacija pirkimui (pirkimams) organizuoti ir atlikti sudaro viešojo pirkimo komisiją (toliau – komisija), nustato jai užduotis ir suteikia visus įgaliojimus atlikti nustatytas užduotis."
+   ]
+  },
+  {
+   "act": "XI-393",
+   "dok_nr": "XI-393",
+   "term": "pertvarkytinas subjektas",
+   "count": 2,
+   "sentences": [
+    "Pertvarkytinas finansų sektoriaus subjektas (toliau – pertvarkytinas subjektas): 1) ES įsteigtas juridinis asmuo, kurį pertvarkymo institucija pagal šio įstatymo 16 straipsnį nurodė kaip subjektą, kuriam pagal grupės pertvarkymo planą numat",
+    "Pertvarkomas finansų sektoriaus subjektas (toliau – pertvarkomas subjektas) – bankas, centrinė kredito unija, finansų maklerio įmonė, finansų įmonė, finansų kontroliuojančioji bendrovė, mišrios veiklos finansų kontroliuojančioji įmonė arba "
+   ]
+  }
+ ],
+ "date_candidates": [
+  {
+   "act": "XI-1923",
+   "dok_nr": "XI-1923",
+   "priimtas": "2012-03-13",
+   "entry": "2012-01-01",
+   "ctx": "galiojimo priima šio įstatymo įgyvendinamuosius teisės aktus. Šis įstatymas, išskyrus 12 straipsnį, įsigalioja 2012 m. sausio 1 d. Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą. RESPUBLIKOS PREZIDENTĖ DALIA GRYB"
+  },
+  {
+   "act": "XI-1924",
+   "dok_nr": "XI-1924",
+   "priimtas": "2012-03-13",
+   "entry": "2012-01-01",
+   "ctx": "galiojimo priima šio įstatymo įgyvendinamuosius teisės aktus. Šis įstatymas, išskyrus 12 straipsnį, įsigalioja 2012 m. sausio 1 d. Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą. RESPUBLIKOS PREZIDENTĖ DALIA GRYB"
+  }
+ ]
+}

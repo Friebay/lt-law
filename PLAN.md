@@ -96,7 +96,13 @@ suvestine whole-article placeholder bleed from a repealed part 1 (batch-5: part-
 placeholder rows now skipped in `temporal_recheck.py`; `parts=[]` acts like I-2882 are
 unnumbered-paragraph structured).
 
-### B. Semantic tier hardening
+### B. Semantic tier hardening — DONE 2026-12-12 (`docs/SEMANTIC_REPORT.md` §Workstream B)
+
+simplemma LT lemmatizer + window/dual-mode matching (`scripts/semantic_pilot4.py`):
+dead candidates 626 → 60 (arts. 1–3 subset: 28, exhaustive manual precision 22/28 = 79%,
+just under the 80% publish target — counts published as candidates with measured
+precision); sentence-aligned duplicates: 14 groups, 0 verified conflicts;
+deadline arithmetic: +1 verified impossible date S-002 XI-1923 (Kėdainių LEZ).
 
 1. Replace stemmer with lemmatizer-grade LT morphology (or e-Kalba lemmas) in
    `scripts/semantic_pilot2.py` usage matching; re-measure dead-definition precision

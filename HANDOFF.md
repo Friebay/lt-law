@@ -150,6 +150,13 @@ regenerable data above.
    per-row adjudication (step 1) + repealer grouping for promoted rows.
 5. **Semantic tier (V2, Lexifina-style):** conflicting/circular definitions, figure-vs-list
    mismatches, conflicting deadlines — needs double-read rule extraction; not promised.
+   Workstream B DONE (2026-12-12, `docs/SEMANTIC_REPORT.md`): simplemma lemmatizer +
+   window/dual-mode matching (`scripts/semantic_pilot4.py`, needs `pip install simplemma`
+   + Python314 interpreter): dead-definition candidates 626 → 60 (arts. 1–3: 28,
+   exhaustive manual precision 79%); duplicates 14 groups/0 verified conflicts;
+   deadline arithmetic +S-002 XI-1923. Note: lemmatizer does NOT fix resolver
+   banko/bankų shadowing (both lemmatize to *bankas*) — resolver needs phrase-level
+   disambiguation if pursued.
 6. **Bill linting demo:** run tiers 1–2 on a draft law (Lexifina H.R. 930 analogue).
 
 ## Disk budget (full scale)
