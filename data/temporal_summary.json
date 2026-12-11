@@ -1,38 +1,38 @@
 {
- "candidate_rows": 12847,
+ "candidate_rows": 12185,
  "counts": {
-  "decimal_artefact": 3619,
-  "temporal_artefact_exists_at_date": 4368,
-  "no_target_table": 1014,
-  "extraction_empty_edition": 732,
-  "genuine_absent_at_date": 1639,
-  "genuine_part_absent_at_date": 1357,
-  "genuine_repealed_before_date": 118
+  "decimal_artefact": 3580,
+  "temporal_artefact_exists_at_date": 4374,
+  "no_target_table": 988,
+  "extraction_empty_edition": 349,
+  "genuine_absent_at_date": 1399,
+  "genuine_part_absent_at_date": 1373,
+  "genuine_repealed_before_date": 122
  },
  "genuine_by_target": {
   "I-2223": 281,
-  "I-678": 203,
-  "I-2882": 151,
-  "IX-743": 78,
+  "I-678": 204,
+  "I-2882": 156,
+  "XII-1869": 85,
+  "IX-743": 79,
   "I-549": 73,
-  "XII-1869": 73,
-  "XIV-598": 61,
   "VIII-1756": 59,
   "IX-2206": 57,
   "I-67": 55,
+  "I-533": 48,
   "XIII-1127": 48,
-  "I-533": 46,
   "XIII-2077": 46,
-  "XIV-2662": 45,
   "I-1336": 40,
+  "IX-1737": 40,
   "I-446": 39,
-  "IX-1737": 39,
   "XI-242": 37,
   "I-857": 36,
-  "X-1024": 34
+  "I-480": 35,
+  "X-1024": 34,
+  "IX-785": 32
  },
  "genuine_by_source": {
-  "amending": 3015,
+  "amending": 2795,
   "base": 99
  },
  "genuine_sample": [
@@ -3437,42 +3437,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-2162",
-   "dok_nr": "IX-2162",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "2",
-   "target_dok": "I-1558",
-   "target_did": "TAR.46364C481EE7",
-   "ref_date": "2004-04-22",
-   "ctx": "2 straipsnio 2 dalyje išbraukti žodžius „Lietuvos Respublikos ",
-   "edition_from": "1996-10-23T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-2162",
-   "dok_nr": "IX-2162",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:4",
-   "keys": [
-    "4"
-   ],
-   "part": "2",
-   "target_dok": "I-1558",
-   "target_did": "TAR.46364C481EE7",
-   "ref_date": "2004-04-22",
-   "ctx": "s Respublikos administracinių teisės pažeidimų kodekso papildymo projektą, susijusį su šio Įstatymo 4 straipsnio 2 dalies normų pažeidimu, bei“ ir šią dalį išdė",
-   "edition_from": "1996-10-23T00:00:00",
-   "edition_to": "",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-2171",
    "dok_nr": "IX-2171",
    "from_article": "6",
@@ -3667,6 +3631,42 @@
    "ctx": "nantis asmuo) neatitinka šio Įstatymo 4 straipsnio 2 ir 3 dalių reikalavimų ar nevykdo šio Įstatymo 22 straipsnio 1 dalies 4 punkte ir 2 dalyje nustatytų pareig",
    "edition_from": "2003-12-30T00:00:00",
    "edition_to": "",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2229",
+   "dok_nr": "IX-2229",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_part_missing:52",
+   "keys": [
+    "52"
+   ],
+   "part": "3",
+   "target_dok": "I-549",
+   "target_did": "TAR.A7F77DF94F5D",
+   "ref_date": "2004-05-11",
+   "ctx": "e ir batalionuose), taip pat būtinosios karinės tarnybos sovietinėje armijoje laikas;“. 3. Pakeisti 52 straipsnio 3 dalį ir ją išdėstyti taip: „Asmens valstybin",
+   "edition_from": "2004-05-11T00:00:00",
+   "edition_to": "2004-07-14T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2240",
+   "dok_nr": "IX-2240",
+   "from_article": "5",
+   "result": "resolved_target_in_force|prov_missing:69-1",
+   "keys": [
+    "69-1"
+   ],
+   "part": "2",
+   "target_dok": "I-480",
+   "target_did": "TAR.522B3E415B52",
+   "ref_date": "2004-05-18",
+   "ctx": "69-1 straipsnio 2 dalyje po žodžių „habilituoti daktarai“ įrašyti",
+   "edition_from": "2004-05-18T00:00:00",
+   "edition_to": "2005-11-21T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   }
  ]
