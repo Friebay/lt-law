@@ -119,11 +119,11 @@ class TarIndex:
             attempts.append((phrase, 'fuzzy_title'))
             for n in range(min(6, len(toks)), 0, -1):
                 attempts.append((' '.join(toks[-n:]), 'fuzzy_title'))
+        best = None; best_score = -1; best_how = None
         for text, how in attempts:
             if not text: continue
             want = content_stems(text)
             if len(want) < 2: continue
-            best = None; best_score = -1
             # candidates via inverted index: rows containing either of the two rarest
             # want stems (superset matches contain all want stems; subset matches
             # contain at least one -- two stems covers virtually all jac>=0.5 cases)
@@ -137,9 +137,11 @@ class TarIndex:
                 jac = inter / union if union else 0
                 if jac < 0.5: continue
                 rusis_bonus = 5 if (r.get('rusis') or '') in ('Įstatymas', 'Konstitucinis įstatymas', 'Kodeksas') else 0
-                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1 + tbonus(r) + rusis_bonus
-                if score > best_score: best_score = score; best = r
-            if best: return best, how
+                # implementation acts ("Dėl X įgyvendinimo") shadow base acts in fuzzy ties
+                del_bonus = -5 if (r.get('pavadinimas') or '').startswith('Dėl ') else 0
+                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1 + tbonus(r) + rusis_bonus + del_bonus
+                if score > best_score: best_score = score; best = r; best_how = how
+        if best: return best, best_how
         return None, None
 
 DOKNR_RE = re.compile(r'\b(?:XIV|XV|IX|XI|XII|XIII|VIII|VII|VI|III|IV|II|I)-\d{1,4}\b')

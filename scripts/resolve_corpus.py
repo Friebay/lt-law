@@ -114,6 +114,7 @@ def target_phrase_from_title(t):
     s = (t or '').strip()
     s = re.split(r'\s+Nr\.\s*', s)[0]
     s = re.split(r'\s+\d+(?:-\d+)?(?:\s*,\s*\d+(?:-\d+)?)+\s+', s)[0]
+    s = re.split(r'\s+\d+(?:-\d+)?\s+straipsni', s)[0]
     s = re.sub(r'\s*(pakeitimo|papildymo)\s+įstatymas\s*$', '', s, flags=re.I)
     s = re.sub(r'\s*pripažinimo netekusiu galios\s+įstatymas\s*$', '', s, flags=re.I)
     pats = [r'\s+\d+(?:\.\d+)?(?:-\d+)?\s+straipsni\w*$', r'\s+straipsnių\s*$', r'\s+straipsnio\s*$',
