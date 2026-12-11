@@ -1,17 +1,16 @@
 {
- "candidate_rows": 12185,
+ "candidate_rows": 12101,
  "counts": {
-  "decimal_artefact": 3580,
-  "temporal_artefact_exists_at_date": 4431,
-  "no_target_table": 988,
-  "extraction_empty_edition": 349,
-  "genuine_absent_at_date": 1399,
-  "genuine_part_absent_at_date": 1373,
-  "genuine_repealed_before_date": 65
+  "decimal_artefact": 3492,
+  "temporal_artefact_exists_at_date": 4452,
+  "no_target_table": 1266,
+  "extraction_empty_edition": 317,
+  "genuine_absent_at_date": 1247,
+  "genuine_part_absent_at_date": 1273,
+  "genuine_repealed_before_date": 54
  },
  "genuine_by_target": {
-  "I-2223": 281,
-  "I-678": 204,
+  "I-2223": 266,
   "I-2882": 156,
   "XII-1869": 85,
   "IX-743": 79,
@@ -22,18 +21,19 @@
   "IX-2206": 48,
   "XIII-1127": 48,
   "XIII-2077": 46,
-  "I-1336": 40,
-  "IX-1737": 40,
   "I-446": 39,
-  "I-857": 36,
+  "I-1336": 35,
   "I-480": 35,
   "XI-242": 35,
+  "I-857": 34,
   "X-1024": 34,
-  "IX-785": 32
+  "IX-785": 32,
+  "IX-1007": 30,
+  "VIII-1234": 29
  },
  "genuine_by_source": {
-  "amending": 2738,
-  "base": 99
+  "amending": 2517,
+  "base": 57
  },
  "genuine_sample": [
   {
@@ -178,42 +178,6 @@
    "ctx": "58 straipsnio 1 dalyje vietoj žodžio „sausio“ įrašyti žodį „lie",
    "edition_from": "2000-09-12T00:00:00",
    "edition_to": "2004-11-03T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1193",
-   "dok_nr": "IX-1193",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:21",
-   "keys": [
-    "21"
-   ],
-   "part": "8",
-   "target_dok": "I-1338",
-   "target_did": "TAR.D4A66ACB9F97",
-   "ref_date": "2002-11-12",
-   "ctx": "21 straipsnio 8 dalyje vietoj žodžių „Mokesčių policijos depart",
-   "edition_from": "2002-06-26T00:00:00",
-   "edition_to": "2002-12-05T00:00:00",
-   "temporal_class": "genuine_absent_at_date"
-  },
-  {
-   "source_file": "amending",
-   "act": "IX-1193",
-   "dok_nr": "IX-1193",
-   "from_article": "2",
-   "result": "resolved_target_in_force|prov_missing:23",
-   "keys": [
-    "23"
-   ],
-   "part": "7",
-   "target_dok": "I-1338",
-   "target_did": "TAR.D4A66ACB9F97",
-   "ref_date": "2002-11-12",
-   "ctx": "23 straipsnio 7 dalyje vietoj žodžių „Mokesčių policijos depart",
-   "edition_from": "2002-06-26T00:00:00",
-   "edition_to": "2002-12-05T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   },
   {
@@ -1464,24 +1428,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-1566",
-   "dok_nr": "IX-1566",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_missing:2",
-   "keys": [
-    "2"
-   ],
-   "part": "1",
-   "target_dok": "I-130",
-   "target_did": "TAR.55B9E4E382B3",
-   "ref_date": "2003-05-20",
-   "ctx": "Pakeisti bei papildyti 2 straipsnio 1 dalį ir visą straipsnį išdėstyti taip: „2 strai",
-   "edition_from": "2003-05-20T00:00:00",
-   "edition_to": "2008-04-18T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-1568",
    "dok_nr": "IX-1568",
    "from_article": "1",
@@ -2350,6 +2296,24 @@
    "edition_from": "2003-12-09T00:00:00",
    "edition_to": "2004-01-25T00:00:00",
    "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-190",
+   "dok_nr": "IX-190",
+   "from_article": "1",
+   "result": "resolved_target_in_force|prov_missing:20",
+   "keys": [
+    "20"
+   ],
+   "part": "1",
+   "target_dok": "I-2237",
+   "target_did": "TAR.DCBDC82E26CD",
+   "ref_date": "2001-02-22",
+   "ctx": "20 straipsnio 1 dalyje vietoj datos „2001 m. kovo 1 d.“ įrašyti",
+   "edition_from": "1999-06-01T00:00:00",
+   "edition_to": "2004-05-13T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
   },
   {
    "source_file": "amending",
@@ -3401,24 +3365,6 @@
   },
   {
    "source_file": "amending",
-   "act": "IX-2139",
-   "dok_nr": "IX-2139",
-   "from_article": "1",
-   "result": "resolved_target_in_force|prov_part_missing:4",
-   "keys": [
-    "4"
-   ],
-   "part": "6",
-   "target_dok": "I-678",
-   "target_did": "TAR.1B4D7B687895",
-   "ref_date": "2017-01-01",
-   "ctx": "Papildyti 4 straipsnio 6 dalį 10 punktu: „10) Lietuvos bankas.“ 3 skirsn",
-   "edition_from": "2017-01-01T00:00:00",
-   "edition_to": "2017-06-30T00:00:00",
-   "temporal_class": "genuine_part_absent_at_date"
-  },
-  {
-   "source_file": "amending",
    "act": "IX-2161",
    "dok_nr": "IX-2161",
    "from_article": "6",
@@ -3667,6 +3613,60 @@
    "ctx": "69-1 straipsnio 2 dalyje po žodžių „habilituoti daktarai“ įrašyti",
    "edition_from": "2004-05-18T00:00:00",
    "edition_to": "2005-11-21T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2252",
+   "dok_nr": "IX-2252",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:58",
+   "keys": [
+    "58"
+   ],
+   "part": "16",
+   "target_dok": "VIII-729",
+   "target_did": "TAR.D5496D69DF98",
+   "ref_date": "2004-06-01",
+   "ctx": "1. Pakeisti 58 straipsnio 16 dalies pirmąją pastraipą ir ją išdėstyti taip:",
+   "edition_from": "2004-06-01T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
+   "temporal_class": "genuine_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2252",
+   "dok_nr": "IX-2252",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_part_missing:5",
+   "keys": [
+    "5"
+   ],
+   "part": "5",
+   "target_dok": "VIII-729",
+   "target_did": "TAR.D5496D69DF98",
+   "ref_date": "2004-06-01",
+   "ctx": "s ūkio veikloje, laisvųjų ekonominių zonų įmonių, juridinių asmenų (išskyrus nurodytus šio Įstatymo 5 straipsnio 5 dalyje), kuriuose dirba riboto darbingumo asm",
+   "edition_from": "2004-06-01T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
+   "temporal_class": "genuine_part_absent_at_date"
+  },
+  {
+   "source_file": "amending",
+   "act": "IX-2252",
+   "dok_nr": "IX-2252",
+   "from_article": "2",
+   "result": "resolved_target_in_force|prov_missing:58",
+   "keys": [
+    "58"
+   ],
+   "part": "16",
+   "target_dok": "VIII-729",
+   "target_did": "TAR.D5496D69DF98",
+   "ref_date": "2004-06-01",
+   "ctx": " kredito unijos apmokestinamasis pelnas apmokestinamas šioje dalyje nustatyta tvarka:“. 2. Pakeisti 58 straipsnio 16 dalies 3 punktą ir jį išdėstyti taip: „3 ) ",
+   "edition_from": "2004-06-01T00:00:00",
+   "edition_to": "2004-11-03T00:00:00",
    "temporal_class": "genuine_absent_at_date"
   }
  ]

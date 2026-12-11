@@ -42,6 +42,8 @@ def tokens_stem(text):
     return [stem(t) for t in re.findall(r'[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž]+', text or '')]
 def content_stems(text):
     return {t for t in tokens_stem(text) if t not in STOP and len(t) >= 4}
+def raw_tokens(text):
+    return set(re.findall(r'[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž]+', (text or '').lower()))
 
 def base_title(pavadinimas):
     t = (pavadinimas or '').strip()
@@ -109,6 +111,9 @@ class TarIndex:
                     if (r.get('rusis') or '') in ('Įstatymas', 'Konstitucinis įstatymas'): s += 2
                     if phrase:
                         s += len(content_stems(phrase) & content_stems(r.get('pavadinimas') or ''))
+                        # raw-token tie-breaker (stem-identical titles differ in word forms,
+                        # e.g. "bankų įstatymas" vs "Lietuvos banko įstatymas")
+                        s += 0.5 * len(raw_tokens(phrase) & raw_tokens(r.get('pavadinimas') or ''))
                     return s + tbonus(r)
                 return max(cands, key=score), 'dok_nr'
         # 2) quoted title exact-ish (token subset both ways), then fuzzy phrase suffixes
@@ -139,7 +144,11 @@ class TarIndex:
                 rusis_bonus = 5 if (r.get('rusis') or '') in ('Įstatymas', 'Konstitucinis įstatymas', 'Kodeksas') else 0
                 # implementation acts ("Dėl X įgyvendinimo") shadow base acts in fuzzy ties
                 del_bonus = -5 if (r.get('pavadinimas') or '').startswith('Dėl ') else 0
-                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1 + tbonus(r) + rusis_bonus + del_bonus
+                # raw-token overlap breaks stem-identical ties (banko/bankų):
+                # 0.5/token stays below the -3 amending penalty, so it cannot
+                # flip a base act to its amending act.
+                raw_bonus = 0.5 * len(raw_tokens(text) & raw_tokens(r.get('pavadinimas') or ''))
+                score = jac * 10 - (3 if amending else 0) - abs(len(stems) - len(want)) * 0.1 + tbonus(r) + rusis_bonus + del_bonus + raw_bonus
                 if score > best_score: best_score = score; best = r; best_how = how
         if best: return best, best_how
         return None, None

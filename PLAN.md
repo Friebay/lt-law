@@ -25,11 +25,11 @@ act, e-TAR links, Lean theorem name — see `rezultatai/errori.json` (12 entries
 - Python pipeline classifier v2 (`scripts/test_classify_v2.py` 22/22 + G10 must pass;
   sample-9 resolver regression must stay 1817 ok / 25 resolved / 3 flags / 1910 refs).
 - Full corpora resolved (post-fix counts): base 2,064 acts / 26,405 articles /
-  21,300 refs / 820 raw flags; amending 10,343 acts / 69,472 articles / 92,332 refs /
-  12,317 raw flags. Temporal recheck over 12,185 candidates: 4,431 temporal artefacts,
-  3,580 decimal artefacts, **2,837 genuine candidates** (1,399 absent + 1,373 part-absent
-  + 65 repealed-before-date incl. already-promoted rows; batch-5 placeholder-part fix,
-  see `docs/BATCH5_REPORT.md`).
+  21,300 refs / 771 raw flags; amending 10,343 acts / 69,472 articles / 92,332 refs /
+  12,281 raw flags. Temporal recheck over 12,101 candidates: 4,452 temporal artefacts,
+  3,492 decimal artefacts, **2,574 genuine candidates** (1,247 absent + 1,273 part-absent
+  + 54 repealed-before-date incl. already-promoted rows; batch-5 placeholder-part fix +
+  resolver phrase-disambiguation fix, see `docs/BATCH5_REPORT.md`, `docs/RESOLVER_FIX_REPORT.md`).
 - Semantic pilot: 626 dead-definition candidates (~40–50% precision, stemmer-limited),
   1 verified impossible date (XI-1924, in `docs/SEMANTIC_REPORT.md`, not in errori.json).
 

@@ -136,6 +136,10 @@ regenerable data above.
    batch-5-adjudicated; Q2 re-triaged (805 survivors, 497 genuine_docx), 211 rows
    demoted by cluster (IX-743 G11, I-678 bankų/banko stemmer shadowing — fix
    deferred to lemmatizer), 286 pending.
+   Resolver phrase fix DONE (2026-12-12, `docs/RESOLVER_FIX_REPORT.md`): raw-token
+   overlap tie-breaker in `TarIndex.lookup` (banko/bankų discrimination works both
+   ways; sample-9 A/B row-identical 1817/3). Re-resolved: base flags 820→771,
+   amending 12,317→12,281, temporal genuine 2,837→2,574 (I-678 genuine 204→4).
    Batch 7 DONE (2026-12-11, `docs/BATCH7_REPORT.md`): 80 pending rows demoted
    (treaty refs ×37, parallel-ABĮ I-528 ×16 — I-528 never exceeds 51 arts in
    suvestine/DOCX; generic-draudimo ×8; IX-2538 multi-act ×6; fusions ×5);
