@@ -12,9 +12,12 @@ BASE = os.environ.get('LT_LAW_DATA', os.path.dirname(os.path.dirname(os.path.abs
 URL = 'https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine/:format/csv'
 OUT = os.path.join(BASE, 'suvestine_targets.json')
 
+SUP_LIT = {'⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9'}
 def html_to_text(h):
     if not h: return ''
     h = re.sub(r'<sup[^>]*>(.*?)</sup>', r'-\1', h, flags=re.I | re.S)
+    # literal Unicode superscript digits fused to a preceding digit (26¹ -> 26-1)
+    h = re.sub(r'(\d)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)', lambda m: m.group(1) + '-' + ''.join(SUP_LIT[c] for c in m.group(2)), h)
     h = re.sub(r'<(br|/p|/div|/tr)[^>]*>', '\n', h, flags=re.I)
     h = re.sub(r'<[^>]+>', '', h)
     return html.unescape(h)

@@ -27,10 +27,10 @@ act, e-TAR links, Lean theorem name — see `rezultatai/errori.json` (12 entries
 - Full corpora resolved (post-fix counts): base 2,064 acts / 26,405 articles /
   21,308 refs / 767 raw flags; amending 10,343 acts / 69,473 articles / 92,332 refs /
   12,265 raw flags. Temporal recheck over 12,083 candidates: 4,451 temporal artefacts,
-  3,492 decimal artefacts, **2,557 genuine candidates** (1,230 absent + 1,273 part-absent
-  + 54 repealed-before-date incl. already-promoted rows; batch-5 placeholder-part fix +
-  resolver phrase fix + extractor superscript fix, see `docs/RESOLVER_FIX_REPORT.md`,
-  `docs/EXTRACTOR_FIX_REPORT.md`).
+  3,492 decimal artefacts, **2,409 genuine candidates** (995 absent + 1,357 part-absent
+  + 57 repealed-before-date incl. already-promoted rows; batch-5 placeholder-part fix +
+  resolver phrase fix + extractor & suvestine superscript fixes, see
+  `docs/RESOLVER_FIX_REPORT.md`, `docs/EXTRACTOR_FIX_REPORT.md`, `docs/SUVESTINE_FIX_REPORT.md`).
 - Semantic pilot: 626 dead-definition candidates (~40–50% precision, stemmer-limited),
   1 verified impossible date (XI-1924, in `docs/SEMANTIC_REPORT.md`, not in errori.json).
 
