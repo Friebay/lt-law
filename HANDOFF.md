@@ -148,6 +148,10 @@ regenerable data above.
    (746 survivors, 440 genuine_docx); VIII-1835 phantom resolved — arts. 26¹/26²
    superscript headings (XI-354, 2009) missed by parser/suvestine, 12 rows demoted.
    199 genuine pending in small clusters (long tail). Promotions: 0.
+   Batch 9 DONE (2026-12-12, `docs/BATCH9_REPORT.md`): 79 more demoted
+   (chained ×15, G11 ×13, treaty ×10, register-shadowing ×8, parts-repr ×6…);
+   120 pending ≤5-row clusters. **Workstream A closed** — tail in
+   `data/batch9_verdicts.json`.
 2. ~~**Resolve IX-1565 candidate**~~ **Done (hour 0): retracted** — IX-884 art. 16¹ exists live (see open items).
 3. ~~**Scale run**~~ **Done:** all in-force base (2,064) + amending (10,343) acts resolved.
    Density so far: codes 5/5,184 articles; clean base subset 0/738; corpus-wide verified

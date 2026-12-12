@@ -70,8 +70,10 @@ fix deferred to lemmatizer), 286 pending. Batch 7 DONE (`docs/BATCH7_REPORT.md`)
 Post-fix re-triage 2,520 → 746 survivors → 440 genuine_docx; 241 demoted (incl.
 VIII-1835 superscript-numbering artefact ×12 — 26¹/26² headings missed by
 parser/suvestine). 199 genuine pending in small clusters (top ×8) =
-`data/batch8_verdicts.json`. Batch 9 would be long-tail only; queue effectively
-exhausted. B, C (DK scope), D also done — see sections below.
+`data/batch8_verdicts.json`. Batch 9 DONE (`docs/BATCH9_REPORT.md`): 79 more
+demoted (chained-amending ×15, G11 ×13, treaty ×10, register-shadowing ×8, …);
+120 pending in ≤5-row clusters (heading/parts representation). **Workstream A
+closed here** — tail in `data/batch9_verdicts.json`. B, C (DK scope), D also done.
 Method (proven in batches 1–8, reports in `docs/BATCH{1,2,3,4,5,6,7,8}_REPORT.md`):
 1. Group rows by (citing act × target provision); rank by target volume.
 2. For each group: read citing sentence in official extracted text; check target
