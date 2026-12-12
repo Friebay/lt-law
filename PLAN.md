@@ -130,7 +130,9 @@ Only after A/B precision is known. Do NOT attempt all acts.
 ### D. Bill-linting demo — DONE 2026-12-12 (`docs/BILL_LINT_DEMO.md`)
 
 XVP-1818(2) linted (`scripts/bill_lint.py`): 20 refs, 16 clean, 4 tier-1+tier-2 flags
-— draft cites I-2223 art. 17(3)–(5), repealed 2017-11-01 (XIII-530). Demo artifact only.
+— draft cites I-2223 art. 17(3)–(5), repealed 2017-11-01 (XIII-530). Scale run
+(2026-12-12): +4 bills (XVP-2039/2002/1231(2)/965(2)), 86 refs, 0 flags —
+106 refs/5 bills, flags only in XVP-1818(2).
 
 Run tiers 1–2 (mechanical + temporal) on a current Seimas draft bill PDF/DOCX:
 fetch from Seimas teisės aktų projektų registras, extract with corpus extractor,

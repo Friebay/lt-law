@@ -1,0 +1,1109 @@
+{
+ "bill": "XVP-1231(2)",
+ "title": "Lietuvos Respublikos darbo kodekso 33, 36, 40, 41, 49, 52, 58, 59, 60, 112, 113, 118, 119, 127, 133 straipsnių pakeitimo įstatymas",
+ "ref_date": "2026-06-04",
+ "source_url": "https://e-seimas.lrs.lt/rs/legalact/TAP/536fdee0601b11f1b20fcb7db81bf4bd/format/MSO2010_DOCX/",
+ "amending_target": {
+  "dok_nr": "XII-2603",
+  "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+ },
+ "articles_parsed": 39,
+ "refs": 64,
+ "counts_prefix": {
+  "resolved_target_in_force|sample9prov_ok": 53,
+  "ok_sample9": 11
+ },
+ "flag_count": 0,
+ "temporal_counts": {
+  "temporal_artefact_exists_at_date": 53
+ },
+ "results": [
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "33"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "Pakeisti 33 straipsnio 4 dalį ir ją išdėstyti taip: „4. Darbo sutartyje,",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "2",
+   "kind": "single",
+   "keys": [
+    "36"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 36 straipsnio 2 dalį ir ją išdėstyti taip: „2. Išbandymo termin",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "40"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "Pakeisti 40 straipsnio 5 dalį ir ją išdėstyti taip: „5. Šio straipsnio 4",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "4",
+   "kind": "single",
+   "keys": [
+    "41"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 41 straipsnio 3 dalį ir ją išdėstyti taip: „3. Darbuotojui pari",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "49"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 49 straipsnio 3 dalį ir ją išdėstyti taip: „3. Darbdavys, tirda",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "52"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "1. Pakeisti 52 straipsnio 2 dalį ir ją išdėstyti taip: „2. Dirbti nuotolini",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "52"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "anizavimo ar gamybos proceso ypatumų, nebent kolektyvinėje sutartyje susitarta kitaip.“ 2. Pakeisti 52 straipsnio 4 dalį ir ją išdėstyti taip: „4. Jeigu dirbdamas ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "58"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "1. Pakeisti 58 straipsnio 4 dalį ir ją išdėstyti taip: „4. Prieš priimdamas",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "58"
+   ],
+   "target": "TARGET",
+   "part": "6",
+   "points": [],
+   "ctx": "rbingumo ar atostogų, darbuotoją įspėjo apie galimą atleidimą už antrą tokį pažeidimą.“ 2. Pakeisti 58 straipsnio 6 dalį ir ją išdėstyti taip: „6. Sprendimą nutrau",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "8",
+   "kind": "single",
+   "keys": [
+    "59"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 59 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbdavys, išsky",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "9",
+   "kind": "single",
+   "keys": [
+    "60"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 60 straipsnio 1 dalies 2 punktą ir jį išdėstyti taip: „2) jeigu",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "9",
+   "kind": "single",
+   "keys": [
+    "60"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "s neatitinka jam taikomų įstatyme nustatytų nepriekaištingos reputacijos reikalavimų;“. 2. Pakeisti 60 straipsnio 3 dalį ir ją išdėstyti taip: „3. Šio straipsnio 1",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "10",
+   "kind": "single",
+   "keys": [
+    "112"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "1. Pakeisti 112 straipsnio 5 dalį ir ją išdėstyti taip: „5. Biudžetinių įsta",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "10",
+   "kind": "single",
+   "keys": [
+    "112"
+   ],
+   "target": "TARGET",
+   "part": "6",
+   "points": [],
+   "ctx": "oma vienam iš tėvų (įtėvių) ar globėjų jų pasirinkimu, iki vaikui sukanka treji metai.“ 2. Pakeisti 112 straipsnio 6 dalį ir ją išdėstyti taip: „6. Švenčių dienų iš",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "11",
+   "kind": "single",
+   "keys": [
+    "113"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 113 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbo laiko reži",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "12",
+   "kind": "single",
+   "keys": [
+    "118"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "1. Pakeisti 118 straipsnio 4 dalį ir ją išdėstyti taip: „4. Darbuotojo buvim",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "12",
+   "kind": "single",
+   "keys": [
+    "118"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": " tą dieną, kurią jis nepertraukiamai dirbo ne mažiau kaip vienuolika valandų iš eilės.“ 2. Pakeisti 118 straipsnio 5 dalį ir ją išdėstyti taip: „5. Pasyviai budėti ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "13",
+   "kind": "single",
+   "keys": [
+    "119"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "Pakeisti 119 straipsnio 5 dalį ir ją išdėstyti taip: „5. Darbuotojai su n",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "14",
+   "kind": "single",
+   "keys": [
+    "127"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "1. Pakeisti 127 straipsnio 5 dalį ir ją išdėstyti taip: „5. Teisė pasinaudot",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "14",
+   "kind": "single",
+   "keys": [
+    "126"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": " metų, taip pat numatyta piniginė kompensacija už kasmetinių atostogų dalį, viršijančią šio kodekso 126 straipsnio 2 dalyje nustatytą kasmetinių atostogų už dvejus ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "14",
+   "kind": "single",
+   "keys": [
+    "127"
+   ],
+   "target": "TARGET",
+   "part": "6",
+   "points": [],
+   "ctx": " darbo metus trukmę, nustatant šios kompensacijos apskaičiavimo ir mokėjimo taisykles.“ 2. Pakeisti 127 straipsnio 6 dalį ir ją išdėstyti taip: „6. Kasmetines atost",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "15",
+   "kind": "single",
+   "keys": [
+    "133"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 133 straipsnio 2 dalį ir ją išdėstyti taip: „2. Per vieną mėnesį",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "16",
+   "kind": "single",
+   "keys": [
+    "140"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "Pakeisti 140 straipsnio 4 dalį ir ją išdėstyti taip: „4. Biudžetinių įsta",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "17",
+   "kind": "single",
+   "keys": [
+    "146"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 146 straipsnio 2 dalį ir ją išdėstyti taip: „2. Darbo sutarčiai ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "18",
+   "kind": "single",
+   "keys": [
+    "147"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 147 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbo santykiams",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "19",
+   "kind": "single",
+   "keys": [
+    "156"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 156 straipsnio 3 dalį ir ją išdėstyti taip: „3. Darbdavio darbuo",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "20",
+   "kind": "single",
+   "keys": [
+    "166"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 166 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbuotojų atsto",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "20",
+   "kind": "single",
+   "keys": [
+    "30"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "smurto ir priekabiavimo, nukreipto prieš darbuotojų atstovus, mutatis mutandis taikomas šio kodekso 30 straipsnio nuostatos.“ 2. Pakeisti 166 straipsnio 2 dalį ir ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "20",
+   "kind": "single",
+   "keys": [
+    "166"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "eš darbuotojų atstovus, mutatis mutandis taikomas šio kodekso 30 straipsnio nuostatos.“ 2. Pakeisti 166 straipsnio 2 dalį ir ją išdėstyti taip: „2. Darbuotojų atsto",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "21",
+   "kind": "single",
+   "keys": [
+    "175"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 175 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbdavys ir dar",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "22",
+   "kind": "single",
+   "keys": [
+    "181"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "1. Pakeisti 181 straipsnio 2 dalį ir ją išdėstyti taip: „2. Socialinėje part",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "22",
+   "kind": "single",
+   "keys": [
+    "181"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "nėms įmonėms – atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.“ 2. Pakeisti 181 straipsnio 3 dalį ir ją išdėstyti taip: „3. Socialinėje part",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "23",
+   "kind": "single",
+   "keys": [
+    "192"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "Pakeisti 192 straipsnio 4 dalį ir ją išdėstyti taip: „4. Šakos (gamybos, ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "24",
+   "kind": "single",
+   "keys": [
+    "193"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 193 straipsnio 3 dalį ir ją išdėstyti taip: „3. Kolektyvinėse su",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "25",
+   "kind": "single",
+   "keys": [
+    "194"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 194 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbdaviams ‒ bi",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "26",
+   "kind": "single",
+   "keys": [
+    "197"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 197 straipsnio 1 dalį ir ją išdėstyti taip: „1. Kolektyvinės sut",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "26",
+   "kind": "single",
+   "keys": [
+    "140"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "ės sutartys taikomos darbuotojams – jas sudariusių profesinių sąjungų nariams, išskyrus šio kodekso 140 straipsnio 3 dalyje nurodytą atvejį, kai darbo apmokėjimo si",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "28",
+   "kind": "single",
+   "keys": [
+    "211"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 211 straipsnio 1 dalį ir ją išdėstyti taip: „1. Teisę būti paski",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "28",
+   "kind": "single",
+   "keys": [
+    "211"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "iu, šakos ar teritoriniu lygmeniu veikiančių profesinių sąjungų organizacijų atstovai.“ 2. Pakeisti 211 straipsnio 5 dalį ir ją išdėstyti taip: „5. Jeigu darbuotojų",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "29",
+   "kind": "single",
+   "keys": [
+    "217"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 217 straipsnio 2 dalį ir ją išdėstyti taip: „2. Nagrinėdamas kol",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "30",
+   "kind": "single",
+   "keys": [
+    "236"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "1. Pakeisti 236 straipsnio 2 dalį ir ją išdėstyti taip: „2. Ginčo komisijos ",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "30",
+   "kind": "single",
+   "keys": [
+    "236"
+   ],
+   "target": "TARGET",
+   "part": "4",
+   "points": [],
+   "ctx": "kaip penkis narius. Šalių sutarimu ginčo komisijos narių skaičius gali būti ir kitoks.“ 2. Pakeisti 236 straipsnio 4 dalį ir ją išdėstyti taip: „4. Ginčo komisija k",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "31",
+   "kind": "single",
+   "keys": [
+    "237"
+   ],
+   "target": "TARGET",
+   "part": "5",
+   "points": [],
+   "ctx": "Pakeisti 237 straipsnio 5 dalį ir ją išdėstyti taip: „5. Tarpininkų darba",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "32",
+   "kind": "single",
+   "keys": [
+    "244"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 244 straipsnio 2 dalies 1 punktą ir jį išdėstyti taip: „1) įspėj",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "33",
+   "kind": "single",
+   "keys": [
+    "245"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "Pakeisti 245 straipsnio 3 dalies 5 punktą ir jį išdėstyti taip: „5) prita",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "34",
+   "kind": "single",
+   "keys": [
+    "247"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "1. Pakeisti 247 straipsnio 2 dalį ir ją išdėstyti taip: „2. Minimalias teikt",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "34",
+   "kind": "single",
+   "keys": [
+    "247"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "vienos iš šalių kreipimosi dienos šias minimalias teiktinas paslaugas nustato teismas.“ 2. Pakeisti 247 straipsnio 3 dalį ir ją išdėstyti taip: „3. Minimalių paslau",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "35",
+   "kind": "single",
+   "keys": [
+    "250"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "1. Pakeisti 250 straipsnio 2 dalį ir ją išdėstyti taip: „2. Streike dalyvauj",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "35",
+   "kind": "single",
+   "keys": [
+    "250"
+   ],
+   "target": "TARGET",
+   "part": "7",
+   "points": [],
+   "ctx": "inosiomis darbo sutarties sąlygomis, prieš tai raštu neinformavus profesinės sąjungos.“ 2. Pakeisti 250 straipsnio 7 dalį ir ją išdėstyti taip: „7. Streiko metu dar",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "36",
+   "kind": "single",
+   "keys": [
+    "251"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "1. Pakeisti 251 straipsnio 1 dalį ir ją išdėstyti taip: „1. Darbdavys ar dar",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "36",
+   "kind": "single",
+   "keys": [
+    "251"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "ąsias apsaugos priemones, išskyrus nustatytas šio kodekso 252 straipsnyje, draudžiama.“ 2. Pakeisti 251 straipsnio 2 dalį ir ją išdėstyti taip: „2. Teismas bylą dėl",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "37",
+   "kind": "single",
+   "keys": [
+    "252"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 252 straipsnio 1 dalį ir ją išdėstyti taip: „1. Jeigu kyla tiesi",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "38",
+   "kind": "single",
+   "keys": [
+    "253"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 253 straipsnio 1 dalies 3 punktą ir jį išdėstyti taip: „3) profe",
+   "target_row": {
+    "dok_nr": "XII-2603",
+    "pavadinimas": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+    "how": "title:fuzzy_title:Lietuvos Respublikos darbo kodekso"
+   },
+   "result": "resolved_target_in_force|sample9prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "36"
+   ],
+   "target": "DK",
+   "part": "2",
+   "points": [],
+   "ctx": "teisės aktus. 3. Išbandymo terminas, kuris buvo nustatytas pagal Lietuvos Respublikos darbo kodekso 36 straipsnio 2 dalies nuostatas, galiojusias iki 2026 m. spali",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "59"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": "usios Darbo kodekso nuostatos. 5. Darbo sutarčių nutraukimo procedūroms, kurios pagal Darbo kodekso 59 straipsnio nuostatas buvo pradėtos iki 2026 m. spalio 31 d.,",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "59"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": "buvo pradėtos iki 2026 m. spalio 31 d., taikomos iki 2026 m. spalio 31 d. galiojusios Darbo kodekso 59 straipsnio nuostatos. 6. Darbo sutarčių nutraukimo procedūro",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "60"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": "dekso 59 straipsnio nuostatos. 6. Darbo sutarčių nutraukimo procedūroms, kurios pagal Darbo kodekso 60 straipsnio nuostatas buvo pradėtos iki 2026 m. spalio 31 d.,",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "60"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": "buvo pradėtos iki 2026 m. spalio 31 d., taikomos iki 2026 m. spalio 31 d. galiojusios Darbo kodekso 60 straipsnio nuostatos. 7. Šalių susitarimu iki 2026 m. spalio",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "146"
+   ],
+   "target": "DK",
+   "part": "2",
+   "points": [],
+   "ctx": "o 31 d., atveju atsiskaitant su darbuotoju taikoma iki 2026 m. spalio 31 d. galiojusi Darbo kodekso 146 straipsnio 2 dalies nuostata. 10. Dėl darbdavio kaltės pavėl",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "147"
+   ],
+   "target": "DK",
+   "part": "1",
+   "points": [],
+   "ctx": "026 m. spalio 31 d., nustatomi delspinigiai, apskaičiuoti pagal taisykles, nustatytas Darbo kodekso 147 straipsnio 1 dalyje ir galiojusias iki 2026 m. spalio 31 d. ",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "211"
+   ],
+   "target": "DK",
+   "part": "1",
+   "points": [],
+   "ctx": "ldymo ar priežiūros organo sudėčiai netaikomos šio įstatymo 28 straipsnyje išdėstytos Darbo kodekso 211 straipsnio 1 dalies nuostatos. 12. Už Darbo kodekso 217 stra",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "217"
+   ],
+   "target": "DK",
+   "part": "2",
+   "points": [],
+   "ctx": "ymo 28 straipsnyje išdėstytos Darbo kodekso 211 straipsnio 1 dalies nuostatos. 12. Už Darbo kodekso 217 straipsnio 2 dalyje nurodytus pažeidimus, padarytus iki 2026",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "single",
+   "keys": [
+    "236"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": "liavimą, galiojusį iki 2026 m. spalio 31 d. 13. Šio įstatymo 30 straipsnyje išdėstytų Darbo kodekso 236 straipsnio 2 ir 4 dalių nuostatos netaikomos iki 2026 m. spa",
+   "result": "ok_sample9"
+  },
+  {
+   "from_article": "39",
+   "kind": "pair",
+   "keys": [
+    "252",
+    "253"
+   ],
+   "target": "DK",
+   "part": null,
+   "points": [],
+   "ctx": " spalio 31 d., taikomos iki 2026 m. spalio 31 d. galiojusios Darbo kodekso 244, 245, 247, 250, 251, 252 ir 253 straipsnių nuostatos. Skelbiu šį Lietuvos Respublikos Seimo ",
+   "result": "ok_sample9"
+  }
+ ]
+}

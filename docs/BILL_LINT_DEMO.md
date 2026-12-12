@@ -36,3 +36,21 @@ the `errori.json` sense (no Lean theorem; the draft is not law). Tier-1 `prov_ok
 uses current corpus tables (classifier v2 contracts unchanged: 22/22+G10).
 Reproduce: `python scripts/bill_lint.py` (needs `tar_index.jsonl`, corpus tables,
 `suvestine_targets.json` in BASE/parent as usual).
+
+## Scale run (2026-12-12): 4 more bills, all clean
+
+`bill_lint.py` generalised (`--docx/--regnr/--title/--ref-date/--guid/--out`);
+DOCXs from `https://e-seimas.lrs.lt/rs/legalact/TAP/<guid>/format/MSO2010_DOCX/`:
+
+| Bill | Ref date | Articles | Refs | Flags |
+|---|---|---:|---:|---:|
+| XVP-2039 Rinkliavų (VIII-1725) — first variant | 2026-11-05 | 2 | 1 | 0 |
+| XVP-2002 Specialiųjų žemės naudojimo sąlygų (XIII-2166) | 2026-12-09 | 6 | 6 | 0 |
+| XVP-1231(2) Darbo kodekso pakeitimas (→ XII-2603 via fuzzy title; adopted as XV-1058) | 2026-06-04 | 39 | 64 | 0 |
+| XVP-965(2) Klimato kaitos (XI-329; adopted as XV-919) | 2026-02-04 | 10 | 15 | 0 |
+
+Combined with the demo bill: **106 references across 5 bills, 4 flags — all in
+XVP-1818(2), all the same stale I-2223 art. 17 target.** Drafts prepared through
+normal committee/ministerial channels lint clean; the stale reference in
+XVP-1818(2) came from a member-tabled committee draft reusing pre-2017
+screening-condition references. Evidence: `data/bill_lint_xvp{2039,2002,1231,965}.json`.

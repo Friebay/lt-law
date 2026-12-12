@@ -1,0 +1,39 @@
+{
+ "bill": "XVP-2039",
+ "title": "Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio ir priedo pakeitimo įstatymas",
+ "ref_date": "2026-11-05",
+ "source_url": "https://e-seimas.lrs.lt/rs/legalact/TAP/1de52ec2d8e711f1a41b93970e21a366/format/MSO2010_DOCX/",
+ "amending_target": {
+  "dok_nr": "VIII-1725",
+  "how": "title_nr:VIII-1725"
+ },
+ "articles_parsed": 2,
+ "refs": 1,
+ "counts_prefix": {
+  "resolved_target_in_force|prov_ok": 1
+ },
+ "flag_count": 0,
+ "temporal_counts": {
+  "temporal_artefact_exists_at_date": 1
+ },
+ "results": [
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "11"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "Pakeisti 11 straipsnio 1 dalies 6 punktą ir jį išdėstyti taip: „6) naudo",
+   "target_row": {
+    "dok_nr": "VIII-1725",
+    "pavadinimas": "Lietuvos Respublikos rinkliavų įstatymas",
+    "how": "title_nr:VIII-1725"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  }
+ ]
+}

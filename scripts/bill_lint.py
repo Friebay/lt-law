@@ -26,10 +26,19 @@ def find(rel):
             return cand
     return os.path.join(BASE, rel)
 
-TITLE = ('Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo '
-         'įstatymo Nr. I-1495 1, 2, 3, 5, 7, 8 straipsnių, 1 ir 2 priedų pakeitimo įstatymas')
-REF_DATE_ISO = '2026-11-12'  # XVP-1818(2) registration date (portal metadata)
-DOCX = os.path.join(BASE, 'bill_xvp1818.docx')
+import argparse
+_ap = argparse.ArgumentParser()
+_ap.add_argument('--docx', required=True)
+_ap.add_argument('--regnr', required=True)
+_ap.add_argument('--title', required=True)
+_ap.add_argument('--ref-date', required=True, help='registration/variant date YYYY-MM-DD')
+_ap.add_argument('--out', required=True)
+_ap.add_argument('--guid', default='')
+_args = _ap.parse_args()
+TITLE = _args.title
+REF_DATE_ISO = _args.ref_date
+DOCX = _args.docx
+REGNR = _args.regnr
 
 # --- load resolver machinery (resolve_corpus head: occurrences, check_provision,
 # amending_target_row, TarIndex, identifiers, classify_at, ACTS9/sample9 names) ---
@@ -136,7 +145,7 @@ def main():
     for a in arts_list:
         s = a['norm_text']
         for st, en, kind, keys in occurrences(s):
-            target = classify_at(s, st, 'XVP-1818(2)', cctx)
+            target = classify_at(s, st, REGNR, cctx)
             pm = PART_RE.match(s, en)
             part = f"{pm.group(1)}-{pm.group(2)}" if pm and pm.group(2) else (pm.group(1) if pm else None)
             pts = []
@@ -148,7 +157,7 @@ def main():
             rec = {'from_article': a['key'], 'kind': kind, 'keys': keys, 'target': target,
                    'part': part, 'points': pts, 'ctx': ctx}
             tdok = None
-            if target == 'XVP-1818(2)':
+            if target == REGNR:
                 bad = None
                 for k in keys:
                     r = check_provision(arts, k, part, pts)
@@ -184,7 +193,8 @@ def main():
                                 bad = (k, r)
                                 break
                         rec['result'] += f'|{tkind}_{bad[1]}:{bad[0]}' if bad else f'|{tkind}_ok'
-                    rec['temporal'] = temporal_class(trow.get('atv_dokumentas') or trow.get('dokumento_id') or idx.by_id.get((trow.get('tar_id') or ''), {}).get('dokumento_id'), keys, part, REF_DATE_ISO) if trow else None
+                    _tdid = (man_by_dok.get(tdok) or {}).get('dokumento_id') or trow.get('dokumento_id')
+                    rec['temporal'] = temporal_class(_tdid, keys, part, REF_DATE_ISO) if trow else None
             elif target in sample9:
                 bad = None
                 for k in keys:
@@ -237,14 +247,14 @@ def main():
         return not res.startswith(('ok_self', 'ok_sample9', 'ok_constitution'))
     flags = [r for r in results if is_flag(r)]
     counts = Counter(r.get('result', '?').split(':')[0] for r in results)
-    out = {'bill': 'XVP-1818(2)', 'title': TITLE, 'ref_date': REF_DATE_ISO,
-           'source_url': 'https://e-seimas.lrs.lt/rs/legalact/TAP/00eef630de9511f1a41b93970e21a366/format/MSO2010_DOCX/',
+    out = {'bill': REGNR, 'title': TITLE, 'ref_date': REF_DATE_ISO,
+           'source_url': f'https://e-seimas.lrs.lt/rs/legalact/TAP/{_args.guid}/format/MSO2010_DOCX/' if _args.guid else '',
            'amending_target': {'dok_nr': (trow or {}).get('atv_dok_nr'), 'how': thow} if trow else thow,
            'articles_parsed': len(arts_list), 'refs': len(results),
            'counts_prefix': dict(counts), 'flag_count': len(flags),
            'temporal_counts': dict(Counter(r.get('temporal') for r in results if r.get('temporal'))),
            'results': results}
-    json.dump(out, open(os.path.join(BASE, 'data', 'bill_lint_xvp1818.json'), 'w', encoding='utf-8'),
+    json.dump(out, open(os.path.join(BASE, 'data', _args.out), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
     print(f"refs={len(results)} flags={len(flags)}")
     for k, c in counts.most_common():
@@ -252,7 +262,7 @@ def main():
     print('temporal:', out['temporal_counts'])
     for r in flags:
         print('FLAG', r.get('result'), '| art', r['from_article'], '->', r['target'], r['keys'], 'part', r.get('part'), '|', r['ctx'][:160])
-    print('wrote data/bill_lint_xvp1818.json')
+    print('wrote data/' + _args.out)
 
 if __name__ == '__main__':
     main()

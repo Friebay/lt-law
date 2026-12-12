@@ -1,0 +1,292 @@
+{
+ "bill": "XVP-965(2)",
+ "title": "Lietuvos Respublikos klimato kaitos valdymo įstatymo Nr. XI-329 23, 24, 25, 26, 27, 28, 29, 30 ir 31 straipsnių pakeitimo įstatymas",
+ "ref_date": "2026-02-04",
+ "source_url": "https://e-seimas.lrs.lt/rs/legalact/TAP/f737f16001d011f1b9baf24db8ed7e40/format/MSO2010_DOCX/",
+ "amending_target": {
+  "dok_nr": "XI-329",
+  "how": "title_nr:XI-329"
+ },
+ "articles_parsed": 10,
+ "refs": 15,
+ "counts_prefix": {
+  "resolved_target_in_force|prov_ok": 15
+ },
+ "flag_count": 0,
+ "temporal_counts": {
+  "temporal_artefact_exists_at_date": 15
+ },
+ "results": [
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "23"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "1. Pakeisti 23 straipsnio pavadinimą ir jį išdėstyti taip: „23 straipsnis. ",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "23"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "tyti taip: „23 straipsnis. Veikos, už kurias skiriamos ekonominės piniginės sankcijos“. 2. Pakeisti 23 straipsnio nuostatą iki dvitaškio ir ją išdėstyti taip: „Ski",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "25"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "1. Pakeisti 25 straipsnio pavadinimą ir jį išdėstyti taip: „25 straipsnis. ",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "25"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": " taip: „25 straipsnis. Bylų dėl ekonominių piniginių sankcijų skyrimo iškėlimo tvarka“. 2. Pakeisti 25 straipsnio 1 dalį ir ją išdėstyti taip: „1. Aplinkos apsaugo",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "3",
+   "kind": "single",
+   "keys": [
+    "23"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": " asmens kodas, nuolatinė gyvenamoji vieta); 2) pažeidimo esmė ir pažeidimą nustatantis šio įstatymo 23 straipsnio punktas; 3) skirtinos įtariamam padariusiam pažei",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "27"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "1. Pakeisti 27 straipsnio pavadinimą ir jį išdėstyti taip: „27 straipsnis. ",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "27"
+   ],
+   "target": "TARGET",
+   "part": "3",
+   "points": [],
+   "ctx": "yti taip: „27 straipsnis. Ekonominių piniginių sankcijų skyrimo bylų proceso dalyviai“. 2. Pakeisti 27 straipsnio 3 dalį ir ją išdėstyti taip: „3. Įtariamas padarę",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "29"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "1. Pakeisti 29 straipsnio pavadinimą ir jį išdėstyti taip: „29 straipsnis. ",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "29"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "imami išnagrinėjus bylą dėl ekonominės piniginės sankcijos skyrimo, ir jų apskundimas“. 2. Pakeisti 29 straipsnio 1 dalį ir ją išdėstyti taip: „1. Aplinkos apsaugo",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "29"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": " terminams; 4) ekonominės piniginės sankcijos skyrimo byloje atlikti papildomą tyrimą.“ 3. Pakeisti 29 straipsnio 2 dalies 2 punktą ir jį išdėstyti taip: „2) bylos",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "7",
+   "kind": "single",
+   "keys": [
+    "29"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "„2) bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimo vieta, data, laikas;“. 4. Pakeisti 29 straipsnio 2 dalies 8 punktą ir jį išdėstyti taip: „8) aplin",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "8",
+   "kind": "single",
+   "keys": [
+    "29"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "s sankcijos skyrimo 1. Jeigu aplinkos apsaugos valstybinės kontrolės pareigūnas priima šio įstatymo 29 straipsnio 1 dalies 4 punkte nurodytą nutarimą, papildomas t",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "8",
+   "kind": "range",
+   "keys": [
+    "25",
+    "29"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": ". 2. Atlikus papildomą tyrimą, ekonominės piniginės sankcijos skyrimo byla nagrinėjama šio įstatymo 25–29 straipsniuose nustatyta tvarka.“",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "9",
+   "kind": "single",
+   "keys": [
+    "14"
+   ],
+   "target": "TARGET",
+   "part": "1",
+   "points": [],
+   "ctx": "ių piniginių sankcijų sumokėjimas ir išieškojimas 1. Asmenys paskirtas baudas sumoka į šio įstatymo 14 straipsnio 1 dalyje nurodytą valstybės iždo sąskaitą ne vėli",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "9",
+   "kind": "single",
+   "keys": [
+    "23"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": " kodekse nustatyta tvarka. 3. Asmenys, kuriems paskirta ekonominė piniginė sankcija už šio įstatymo 23 straipsnio 3 punkte nurodytas veikas, neatleidžiami nuo įsip",
+   "target_row": {
+    "dok_nr": "XI-329",
+    "pavadinimas": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+    "how": "title_nr:XI-329"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  }
+ ]
+}

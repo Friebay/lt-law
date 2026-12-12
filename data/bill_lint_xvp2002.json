@@ -1,0 +1,130 @@
+{
+ "bill": "XVP-2002",
+ "title": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2, 23, 24 straipsnių pakeitimo įstatymas",
+ "ref_date": "2026-12-09",
+ "source_url": "https://e-seimas.lrs.lt/rs/legalact/TAP/5b8d0420cde111f1a660f4c5849bb525/format/MSO2010_DOCX/",
+ "amending_target": {
+  "dok_nr": "XIII-2166",
+  "how": "title_nr:XIII-2166"
+ },
+ "articles_parsed": 6,
+ "refs": 6,
+ "counts_prefix": {
+  "resolved_target_in_force|prov_ok": 4,
+  "resolved_otherlaw_in_force|prov_ok": 2
+ },
+ "flag_count": 0,
+ "temporal_counts": {
+  "temporal_artefact_exists_at_date": 6
+ },
+ "results": [
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "2"
+   ],
+   "target": "TARGET",
+   "part": "35",
+   "points": [],
+   "ctx": "elektros įrenginiai, skirti palaikyti reikiamiems įtampos parametrams elektros tinkle.“ 2. Pakeisti 2 straipsnio 35 dalį ir ją išdėstyti taip: „35. Skirstykla – t",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "title_nr:XIII-2166"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "1",
+   "kind": "single",
+   "keys": [
+    "2"
+   ],
+   "target": "TARGET",
+   "part": "50",
+   "points": [],
+   "ctx": "umuliatorius ir kt.), taip pat apsaugos ir automatikos įtaisus ir matavimo prietaisus.“ 3. Pakeisti 2 straipsnio 50 dalį ir ją išdėstyti taip: „50. Transformatori",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "title_nr:XIII-2166"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "2",
+   "kind": "single",
+   "keys": [
+    "23"
+   ],
+   "target": "TARGET",
+   "part": null,
+   "points": [],
+   "ctx": "Pakeisti 23 straipsnio 5 punktą ir jį išdėstyti taip: „5) transformatori",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "title_nr:XIII-2166"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "5",
+   "kind": "single",
+   "keys": [
+    "25"
+   ],
+   "target": "TARGET",
+   "part": "2",
+   "points": [],
+   "ctx": "Pakeisti 25 straipsnio 2 dalies 13 punktą ir jį išdėstyti taip: „13) pla",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "title_nr:XIII-2166"
+   },
+   "result": "resolved_target_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "9"
+   ],
+   "target": "OTHERLAW",
+   "part": "2",
+   "points": [],
+   "ctx": "tymo 24 straipsnyje nurodytos teritorijos nustatomos ir Specialiųjų žemės naudojimo sąlygų įstatymo 9 straipsnio 2 dalyje nurodyti prašymai Nekilnojamojo turto re",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  },
+  {
+   "from_article": "6",
+   "kind": "single",
+   "keys": [
+    "25"
+   ],
+   "target": "OTHERLAW",
+   "part": null,
+   "points": [],
+   "ctx": "vininko ar valdytojo procedūros, vykdomos vadovaujantis Specialiųjų žemės naudojimo sąlygų įstatymo 25 straipsnio 3 dalimi, turi atitikti šio įstatymo reikalavimus",
+   "target_row": {
+    "dok_nr": "XIII-2166",
+    "pavadinimas": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+    "how": "fuzzy_title"
+   },
+   "result": "resolved_otherlaw_in_force|prov_ok",
+   "temporal": "temporal_artefact_exists_at_date"
+  }
+ ]
+}

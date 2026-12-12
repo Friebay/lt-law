@@ -182,7 +182,9 @@ regenerable data above.
    XVP-1818(2) DOCX from e-seimas (`/rs/legalact/TAP/<guid>/format/MSO2010_DOCX/` —
    the JSF portal's documentSearch/download needs session handling; direct DOCX
    pattern above works with cookies). 20 refs: 16 clean, 4 flags on I-2223 art. 17
-   (repealed 2017-11-01) cited operatively in draft art. 3.
+   (repealed 2017-11-01) cited operatively in draft art. 3. Scale run 2026-12-12:
+   +4 bills linted clean (86 refs, 0 flags) — `scripts/bill_lint.py` generalised
+   with --docx/--regnr/--title/--ref-date/--guid/--out args.
 
 ## Disk budget (full scale)
 
