@@ -148,6 +148,10 @@ regenerable data above.
    (746 survivors, 440 genuine_docx); VIII-1835 phantom resolved — arts. 26¹/26²
    superscript headings (XI-354, 2009) missed by parser/suvestine, 12 rows demoted.
    199 genuine pending in small clusters (long tail). Promotions: 0.
+   Extractor fix DONE (2026-12-12, `docs/EXTRACTOR_FIX_REPORT.md`): literal
+   superscript headings (26¹ → 26-1) + asterisk parts now parse; sample-9
+   row-identical; corpus re-extracted/re-resolved (flags 771→767 base,
+   12,281→12,265 amending, temporal genuine 2,574→2,557).
    Batch 9 DONE (2026-12-12, `docs/BATCH9_REPORT.md`): 79 more demoted
    (chained ×15, G11 ×13, treaty ×10, register-shadowing ×8, parts-repr ×6…);
    120 pending ≤5-row clusters. **Workstream A closed** — tail in

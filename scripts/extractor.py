@@ -73,8 +73,38 @@ def display(runs):
             out.append(txt)
     return ''.join(out).strip()
 
+SUP_LIT = {'⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9'}
+def _expand_sup_literal(runs):
+    """Literal Unicode superscript digits (e.g. '26¹') -> separate sup runs,
+    so superscript-numbered articles parse like vertAlign runs (26-1)."""
+    out = []
+    for txt_r, is_sup in runs:
+        if is_sup or not any(c in SUP_LIT for c in txt_r):
+            out.append((txt_r, is_sup))
+            continue
+        buf = ''
+        i = 0
+        while i < len(txt_r):
+            c = txt_r[i]
+            if c in SUP_LIT:
+                if buf:
+                    out.append((buf, False))
+                    buf = ''
+                digs = ''
+                while i < len(txt_r) and txt_r[i] in SUP_LIT:
+                    digs += SUP_LIT[txt_r[i]]
+                    i += 1
+                out.append((digs, True))
+                continue
+            buf += c
+            i += 1
+        if buf:
+            out.append((buf, False))
+    return out
+
 def heading_key(runs):
     """Run-aware article-heading parse. Returns normalised key or None."""
+    runs = _expand_sup_literal(runs)
     # must contain 'straipsnis' in first ~4 runs / first 40 chars of plain text
     txt = plain(runs)
     if 'straipsnis' not in txt[:60]:
@@ -106,7 +136,7 @@ def heading_key(runs):
     return f'{base}-{sub}' if sub else base
 
 def is_part_start(txt):
-    m = re.match(r'^(\d+)(?:\s*\((\d+)\)|\s+(\d+))?\s*\.\s', txt) or re.match(r'^(\d+)\s+\.\s', txt) or re.match(r'^(\d+)\.\s', txt)
+    m = re.match(r'^\*?(\d+)(?:\s*\((\d+)\)|\s+(\d+))?\s*\.\s', txt) or re.match(r'^\*?(\d+)\s+\.\s', txt) or re.match(r'^\*?(\d+)\.\s', txt)
     if m:
         sub = m.group(2) or m.group(3)
         return f'{m.group(1)}-{sub}' if sub else m.group(1)

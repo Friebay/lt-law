@@ -1,15 +1,15 @@
 {
  "acts": 2064,
- "articles": 26405,
- "refs": 21300,
+ "articles": 26408,
+ "refs": 21308,
  "acts_with_suvestine": 556,
  "counts_prefix": {
-  "ok_self": 14381,
-  "resolved_otherlaw_in_force": 1972,
-  "ok_constitution": 1773,
+  "ok_self": 14387,
+  "resolved_otherlaw_in_force": 1975,
+  "ok_constitution": 1774,
   "eu_external": 1734,
   "ok_sample9": 773,
-  "self_missing": 482,
+  "self_missing": 480,
   "self_part_missing": 65,
   "unresolved_otherlaw": 47,
   "sample9_missing": 44,
@@ -19,11 +19,11 @@
   "other_not_yet_in_force": 3,
   "sample9_repealed_placeholder": 2
  },
- "flags_total": 771,
+ "flags_total": 767,
  "flags_by_prefix": {
-  "self_missing": 482,
+  "self_missing": 480,
   "self_part_missing": 65,
-  "resolved_otherlaw_in_force|prov_missing": 65,
+  "resolved_otherlaw_in_force|prov_missing": 63,
   "unresolved_otherlaw": 47,
   "sample9_missing": 44,
   "resolved_otherlaw_in_force|prov_part_missing": 35,
@@ -36,10 +36,10 @@
   "other_not_yet_in_force|prov_missing": 1
  },
  "flags_by_source": {
-  "suvestine": 309,
-  "legalact": 462
+  "suvestine": 302,
+  "legalact": 465
  },
- "flags_bibliography_ctx": 22,
+ "flags_bibliography_ctx": 23,
  "flags_in_suspect_amending_base_acts": 148,
  "suspect_amending_base_acts": 171,
  "flags_top_acts": {

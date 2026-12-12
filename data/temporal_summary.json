@@ -1,11 +1,11 @@
 {
- "candidate_rows": 12101,
+ "candidate_rows": 12083,
  "counts": {
   "decimal_artefact": 3492,
-  "temporal_artefact_exists_at_date": 4452,
+  "temporal_artefact_exists_at_date": 4451,
   "no_target_table": 1266,
   "extraction_empty_edition": 317,
-  "genuine_absent_at_date": 1247,
+  "genuine_absent_at_date": 1230,
   "genuine_part_absent_at_date": 1273,
   "genuine_repealed_before_date": 54
  },
@@ -32,8 +32,8 @@
   "VIII-1234": 29
  },
  "genuine_by_source": {
-  "amending": 2517,
-  "base": 57
+  "amending": 2502,
+  "base": 55
  },
  "genuine_sample": [
   {

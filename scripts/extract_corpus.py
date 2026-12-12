@@ -86,7 +86,7 @@ def parse_docx(path):
             d = display(paras[pi])
             if t.lower().startswith(FOOT) or re.match(r'(?i)^straipsnio\s+(?:dalies\s+|punkto\s+)?pakeitimai\s*:', t):
                 in_foot = True; continue
-            pm = re.match(r'^(\d+(?:-\d+)?)\s*\.\s', d)
+            pm = re.match(r'^\*?(\d+(?:-\d+)?)\s*\.\s', d)
             if in_foot and not pm and not re.match(r'^\d+\)\s', d):
                 continue
             in_foot = False
